@@ -45,15 +45,5 @@ source id or schema, change `dataSourceTableId` in [`ldm.json`](./workspaces/goo
 
 ## Source
 
-The JSON files are generated from the GoodRetail blueprint, which stores the same workspace as GoodData Python SDK
-declarative YAML. `pdm.json` is derived from the LDM, because GoodData Cloud no longer serves the physical model.
-Do not edit the JSON by hand. Change the blueprint, and generate the files again:
-
-```
-python3 scripts/layouts-to-json.py <blueprint>/gooddata_layouts/<org id>/workspaces/goodretail_demo goodretail goodretail_demo \
-  --wdf wdf_store_id:STORE_ID:FCT_EMPLOYEE_SNAPSHOT=HOME_STORE_ID
-```
-
-The script needs PyYAML. It removes `createdAt`, `createdBy`, `modifiedAt` and `modifiedBy`. The blueprint does not
-hold the workspace data filter, so `--wdf` adds it to the LDM. The child workspaces and their filter values are not
-generated: change them by hand.
+`ldm.json`, `workspaceAnalytics.json` and `pdm.json` are generated from an internal GoodRetail blueprint. Do not edit
+them by hand. The child workspaces and their filter values are maintained by hand.

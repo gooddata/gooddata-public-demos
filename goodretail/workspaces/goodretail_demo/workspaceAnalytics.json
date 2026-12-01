@@ -11760,36 +11760,6 @@
           "attributes": [
             {
               "identifier": {
-                "id": "BRAND_TYPE",
-                "type": "attribute"
-              }
-            },
-            {
-              "identifier": {
-                "id": "BRAND_NAME",
-                "type": "attribute"
-              }
-            },
-            {
-              "identifier": {
-                "id": "PRODUCT_NAME",
-                "type": "attribute"
-              }
-            }
-          ]
-        },
-        "description": "Own Brand, Third-Party Resale or Pop-up Partner, then the brand, then the article. This is the comparison axis of the whole model: the three streams have structurally different economics, and most margin movements at group level are a shift between them rather than a change inside one. Remember that Gross Margin % reads 100% on Pop-up Partner because there is no cost of goods to record; use Net Margin % when drilling across brand types.",
-        "id": "hier_brand",
-        "tags": [
-          "Product"
-        ],
-        "title": "Brand"
-      },
-      {
-        "content": {
-          "attributes": [
-            {
-              "identifier": {
                 "id": "FISCAL_YEAR",
                 "type": "attribute"
               }
@@ -11934,42 +11904,6 @@
           "attributes": [
             {
               "identifier": {
-                "id": "MERCH_DEPARTMENT",
-                "type": "attribute"
-              }
-            },
-            {
-              "identifier": {
-                "id": "CATEGORY_NAME",
-                "type": "attribute"
-              }
-            },
-            {
-              "identifier": {
-                "id": "SUBCATEGORY_NAME",
-                "type": "attribute"
-              }
-            },
-            {
-              "identifier": {
-                "id": "PRODUCT_NAME",
-                "type": "attribute"
-              }
-            }
-          ]
-        },
-        "description": "The buying structure: merchandise department down to the article. This is the hierarchy a category manager's span of control is defined on, and the path a margin question has to travel before it becomes an assortment decision. Drilling it also resolves the mix effect — a large residual at department level breaks into real price and volume movements once you are looking at subcategories.",
-        "id": "hier_merchandise",
-        "tags": [
-          "Product"
-        ],
-        "title": "Merchandise"
-      },
-      {
-        "content": {
-          "attributes": [
-            {
-              "identifier": {
                 "id": "MECHANIC",
                 "type": "attribute"
               }
@@ -12038,37 +11972,6 @@
           "Warehouse & Inventory"
         ],
         "title": "Merchandise Product Drill-Down"
-      },
-      {
-        "content": {
-          "attributes": [
-            {
-              "identifier": {
-                "id": "DIM_STORE.SALES_REGION",
-                "type": "attribute"
-              }
-            },
-            {
-              "identifier": {
-                "id": "DISTRICT_NAME",
-                "type": "attribute"
-              }
-            },
-            {
-              "identifier": {
-                "id": "STORE_NAME",
-                "type": "attribute"
-              }
-            }
-          ]
-        },
-        "description": "Operational location drill path from sales region to district and individual store. Used by Warehouse & Inventory visualizations that contain one of these location attributes.",
-        "id": "store_location_drilldown",
-        "tags": [
-          "Store",
-          "Warehouse & Inventory"
-        ],
-        "title": "Store Location Drill-Down"
       },
       {
         "content": {
