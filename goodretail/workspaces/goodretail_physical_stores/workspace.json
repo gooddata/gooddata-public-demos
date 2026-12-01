@@ -1,0 +1,17 @@
+{
+  "data": {
+    "attributes": {
+      "name": "GoodRetail / Physical Stores (Child)"
+    },
+    "id": "goodretail_physical_stores",
+    "type": "workspace",
+    "relationships": {
+      "parent": {
+        "data": {
+          "id": "goodretail_demo",
+          "type": "workspace"
+        }
+      }
+    }
+  }
+}

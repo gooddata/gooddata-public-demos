@@ -1,0 +1,71 @@
+{
+  "workspaceDataFilterSettings": [
+    {
+      "data": {
+        "type": "workspaceDataFilterSetting",
+        "id": "goodretail_physical_stores_wdfSettings_store_id",
+        "attributes": {
+          "title": "Physical Stores STORE_ID scope",
+          "filterValues": [
+            "ST00001",
+            "ST00002",
+            "ST00003",
+            "ST00004",
+            "ST00005",
+            "ST00006",
+            "ST00007",
+            "ST00008",
+            "ST00009",
+            "ST00010",
+            "ST00011",
+            "ST00012",
+            "ST00013",
+            "ST00014",
+            "ST00015",
+            "ST00016",
+            "ST00017",
+            "ST00018",
+            "ST00019",
+            "ST00020",
+            "ST00021",
+            "ST00022",
+            "ST00023",
+            "ST00024",
+            "ST00025",
+            "ST00026",
+            "ST00027",
+            "ST00028",
+            "ST00029",
+            "ST00030",
+            "ST00031",
+            "ST00032",
+            "ST00033",
+            "ST00034",
+            "ST00035",
+            "ST00036",
+            "ST00037",
+            "ST00038",
+            "ST00039",
+            "ST00040",
+            "ST00041",
+            "ST00042",
+            "ST00043",
+            "ST00044",
+            "ST00045",
+            "ST00046",
+            "ST00047",
+            "ST00048"
+          ]
+        },
+        "relationships": {
+          "workspaceDataFilter": {
+            "data": {
+              "id": "wdf_store_id",
+              "type": "workspaceDataFilter"
+            }
+          }
+        }
+      }
+    }
+  ]
+}

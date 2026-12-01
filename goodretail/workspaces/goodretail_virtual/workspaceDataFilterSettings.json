@@ -1,0 +1,27 @@
+{
+  "workspaceDataFilterSettings": [
+    {
+      "data": {
+        "type": "workspaceDataFilterSetting",
+        "id": "goodretail_virtual_wdfSettings_store_id",
+        "attributes": {
+          "title": "Virtual STORE_ID scope",
+          "filterValues": [
+            "APP",
+            "MARKETPLACE",
+            "ONLINE",
+            "UNKNOWN"
+          ]
+        },
+        "relationships": {
+          "workspaceDataFilter": {
+            "data": {
+              "id": "wdf_store_id",
+              "type": "workspaceDataFilter"
+            }
+          }
+        }
+      }
+    }
+  ]
+}

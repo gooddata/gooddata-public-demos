@@ -1,0 +1,14 @@
+{
+  "workspaceDataFilters": [
+    {
+      "data": {
+        "type": "workspaceDataFilter",
+        "id": "wdf_store_id",
+        "attributes": {
+          "columnName": "STORE_ID",
+          "title": "Store channel scope"
+        }
+      }
+    }
+  ]
+}

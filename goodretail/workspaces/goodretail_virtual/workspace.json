@@ -1,0 +1,17 @@
+{
+  "data": {
+    "attributes": {
+      "name": "GoodRetail / Virtual (Child)"
+    },
+    "id": "goodretail_virtual",
+    "type": "workspace",
+    "relationships": {
+      "parent": {
+        "data": {
+          "id": "goodretail_demo",
+          "type": "workspace"
+        }
+      }
+    }
+  }
+}

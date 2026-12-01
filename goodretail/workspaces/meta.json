@@ -1,0 +1,3 @@
+{
+  "workspaces": ["goodretail_demo", "goodretail_distribution_centers", "goodretail_physical_stores", "goodretail_virtual"]
+}

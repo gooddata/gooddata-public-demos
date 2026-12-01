@@ -1,0 +1,26 @@
+{
+  "workspaceDataFilterSettings": [
+    {
+      "data": {
+        "type": "workspaceDataFilterSetting",
+        "id": "goodretail_distribution_centers_wdfSettings_store_id",
+        "attributes": {
+          "title": "Distribution Centers STORE_ID scope",
+          "filterValues": [
+            "DC0001",
+            "DC0002",
+            "DC0003"
+          ]
+        },
+        "relationships": {
+          "workspaceDataFilter": {
+            "data": {
+              "id": "wdf_store_id",
+              "type": "workspaceDataFilter"
+            }
+          }
+        }
+      }
+    }
+  ]
+}
