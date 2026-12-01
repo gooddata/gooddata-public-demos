@@ -1,0 +1,2326 @@
+{
+  "pdm": {
+    "tables": [
+      {
+        "columns": [
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "ALLOCATION_PCT"
+          },
+          {
+            "dataType": "DATE",
+            "isPrimaryKey": false,
+            "name": "ASSIGNMENT_END_DATE"
+          },
+          {
+            "dataType": "DATE",
+            "isPrimaryKey": false,
+            "name": "ASSIGNMENT_START_DATE"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "EMPLOYEE_ID"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": true,
+            "name": "EMPLOYEE_STORE_COVERAGE_ID"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "STORE_ID"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "_BATCH_ID"
+          },
+          {
+            "dataType": "TIMESTAMP",
+            "isPrimaryKey": false,
+            "name": "_LOADED_AT"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "_SRC_SYSTEM"
+          }
+        ],
+        "id": "BRG_EMPLOYEE_STORE_COVERAGE",
+        "path": [
+          "GOODRETAIL",
+          "BRG_EMPLOYEE_STORE_COVERAGE"
+        ],
+        "type": "TABLE"
+      },
+      {
+        "columns": [
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "AGREED_LEAD_TIME_DAYS"
+          },
+          {
+            "dataType": "BOOLEAN",
+            "isPrimaryKey": false,
+            "name": "IS_PRIMARY_SOURCE"
+          },
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "MIN_ORDER_QTY"
+          },
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "NEGOTIATED_UNIT_COST_CHF"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "PRODUCT_ID"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": true,
+            "name": "PRODUCT_SUPPLIER_ID"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "SUPPLIER_ID"
+          },
+          {
+            "dataType": "DATE",
+            "isPrimaryKey": false,
+            "name": "VALID_FROM"
+          },
+          {
+            "dataType": "DATE",
+            "isPrimaryKey": false,
+            "name": "VALID_TO"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "_BATCH_ID"
+          },
+          {
+            "dataType": "TIMESTAMP",
+            "isPrimaryKey": false,
+            "name": "_LOADED_AT"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "_SRC_SYSTEM"
+          }
+        ],
+        "id": "BRG_PRODUCT_SUPPLIER",
+        "path": [
+          "GOODRETAIL",
+          "BRG_PRODUCT_SUPPLIER"
+        ],
+        "type": "TABLE"
+      },
+      {
+        "columns": [
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "PRODUCT_ID"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": true,
+            "name": "PRODUCT_TAG_ID"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "TAG_ID"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "_BATCH_ID"
+          },
+          {
+            "dataType": "TIMESTAMP",
+            "isPrimaryKey": false,
+            "name": "_LOADED_AT"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "_SRC_SYSTEM"
+          }
+        ],
+        "id": "BRG_PRODUCT_TAG",
+        "path": [
+          "GOODRETAIL",
+          "BRG_PRODUCT_TAG"
+        ],
+        "type": "TABLE"
+      },
+      {
+        "columns": [
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "PRODUCT_ID"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "PROMOTION_ID"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": true,
+            "name": "PROMOTION_PRODUCT_ID"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "_BATCH_ID"
+          },
+          {
+            "dataType": "TIMESTAMP",
+            "isPrimaryKey": false,
+            "name": "_LOADED_AT"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "_SRC_SYSTEM"
+          }
+        ],
+        "id": "BRG_PROMOTION_PRODUCT",
+        "path": [
+          "GOODRETAIL",
+          "BRG_PROMOTION_PRODUCT"
+        ],
+        "type": "TABLE"
+      },
+      {
+        "columns": [
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "BUDGET_CHF"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "CAMPAIGN_CHANNEL"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": true,
+            "name": "CAMPAIGN_ID"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "CAMPAIGN_NAME"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "CAMPAIGN_TYPE"
+          },
+          {
+            "dataType": "DATE",
+            "isPrimaryKey": false,
+            "name": "END_DATE"
+          },
+          {
+            "dataType": "DATE",
+            "isPrimaryKey": false,
+            "name": "START_DATE"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "TARGET_SEGMENT"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "_BATCH_ID"
+          },
+          {
+            "dataType": "TIMESTAMP",
+            "isPrimaryKey": false,
+            "name": "_LOADED_AT"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "_SRC_SYSTEM"
+          }
+        ],
+        "id": "DIM_CAMPAIGN",
+        "path": [
+          "GOODRETAIL",
+          "DIM_CAMPAIGN"
+        ],
+        "type": "TABLE"
+      },
+      {
+        "columns": [
+          {
+            "dataType": "DATE",
+            "isPrimaryKey": false,
+            "name": "DATE_ID"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "DAY_NAME"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "DAY_OF_WEEK"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "FISCAL_MONTH"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "FISCAL_QUARTER"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "FISCAL_YEAR"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "ISO_WEEK"
+          },
+          {
+            "dataType": "BOOLEAN",
+            "isPrimaryKey": false,
+            "name": "IS_HOLIDAY"
+          },
+          {
+            "dataType": "BOOLEAN",
+            "isPrimaryKey": false,
+            "name": "IS_WEEKEND"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "MONTH_NAME"
+          },
+          {
+            "dataType": "DATE",
+            "isPrimaryKey": false,
+            "name": "MONTH_START_DATE"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "QUARTER_NUM"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "SEASON"
+          },
+          {
+            "dataType": "DATE",
+            "isPrimaryKey": false,
+            "name": "WEEK_START_DATE"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "YEAR_NUM"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "_BATCH_ID"
+          },
+          {
+            "dataType": "TIMESTAMP",
+            "isPrimaryKey": false,
+            "name": "_LOADED_AT"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "_SRC_SYSTEM"
+          }
+        ],
+        "id": "DIM_DATE",
+        "path": [
+          "GOODRETAIL",
+          "DIM_DATE"
+        ],
+        "type": "TABLE"
+      },
+      {
+        "columns": [
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "CONTRACT_HOURS_PER_WEEK"
+          },
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "CURRENT_ANNUAL_SALARY_CHF"
+          },
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "CURRENT_HOURLY_RATE_CHF"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": true,
+            "name": "EMPLOYEE_ID"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "EMPLOYEE_NAME"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "EMPLOYEE_REF"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "EMPLOYMENT_TYPE"
+          },
+          {
+            "dataType": "DATE",
+            "isPrimaryKey": false,
+            "name": "HIRE_DATE"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "HOME_STORE_ID"
+          },
+          {
+            "dataType": "BOOLEAN",
+            "isPrimaryKey": false,
+            "name": "IS_ACTIVE"
+          },
+          {
+            "dataType": "BOOLEAN",
+            "isPrimaryKey": false,
+            "name": "IS_PEOPLE_MANAGER"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "JOB_LEVEL"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "JOB_ROLE"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "LEAVER_REASON"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "ORG_FUNCTION"
+          },
+          {
+            "dataType": "DATE",
+            "isPrimaryKey": false,
+            "name": "TERMINATION_DATE"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "_BATCH_ID"
+          },
+          {
+            "dataType": "TIMESTAMP",
+            "isPrimaryKey": false,
+            "name": "_LOADED_AT"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "_SRC_SYSTEM"
+          }
+        ],
+        "id": "DIM_EMPLOYEE",
+        "path": [
+          "GOODRETAIL",
+          "DIM_EMPLOYEE"
+        ],
+        "type": "TABLE"
+      },
+      {
+        "columns": [
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "DISCOUNT_RATE"
+          },
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "EARN_RATE"
+          },
+          {
+            "dataType": "BOOLEAN",
+            "isPrimaryKey": false,
+            "name": "IS_ACTIVE"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "POINTS_THRESHOLD"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": true,
+            "name": "TIER_ID"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "TIER_NAME"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "TIER_RANK"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "_BATCH_ID"
+          },
+          {
+            "dataType": "TIMESTAMP",
+            "isPrimaryKey": false,
+            "name": "_LOADED_AT"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "_SRC_SYSTEM"
+          }
+        ],
+        "id": "DIM_LOYALTY_TIER",
+        "path": [
+          "GOODRETAIL",
+          "DIM_LOYALTY_TIER"
+        ],
+        "type": "TABLE"
+      },
+      {
+        "columns": [
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "ACQUISITION_CHANNEL"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "AGE_BAND"
+          },
+          {
+            "dataType": "DATE",
+            "isPrimaryKey": false,
+            "name": "CHURN_DATE"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "COUNTRY_NAME"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "CURRENT_TIER"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "CURRENT_TIER_ID"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "CURRENT_TIER_RANK"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "GENDER"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "HOME_CITY"
+          },
+          {
+            "dataType": "BOOLEAN",
+            "isPrimaryKey": false,
+            "name": "IS_SENTINEL_MEMBER"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "LIFETIME_POINTS"
+          },
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "LIFETIME_SPEND_CHF"
+          },
+          {
+            "dataType": "BOOLEAN",
+            "isPrimaryKey": false,
+            "name": "MARKETING_OPT_IN"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": true,
+            "name": "MEMBER_ID"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "MEMBER_REF"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "MEMBER_STATUS"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "SALES_REGION"
+          },
+          {
+            "dataType": "DATE",
+            "isPrimaryKey": false,
+            "name": "SIGNUP_DATE"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "_BATCH_ID"
+          },
+          {
+            "dataType": "TIMESTAMP",
+            "isPrimaryKey": false,
+            "name": "_LOADED_AT"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "_SRC_SYSTEM"
+          }
+        ],
+        "id": "DIM_MEMBER",
+        "path": [
+          "GOODRETAIL",
+          "DIM_MEMBER"
+        ],
+        "type": "TABLE"
+      },
+      {
+        "columns": [
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "BRAND_NAME"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "BRAND_TYPE"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "CATEGORY_NAME"
+          },
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "CURRENT_LIST_PRICE_CHF"
+          },
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "CURRENT_UNIT_COST_CHF"
+          },
+          {
+            "dataType": "DATE",
+            "isPrimaryKey": false,
+            "name": "DISCONTINUED_DATE"
+          },
+          {
+            "dataType": "BOOLEAN",
+            "isPrimaryKey": false,
+            "name": "IS_ACTIVE"
+          },
+          {
+            "dataType": "BOOLEAN",
+            "isPrimaryKey": false,
+            "name": "IS_PERISHABLE"
+          },
+          {
+            "dataType": "DATE",
+            "isPrimaryKey": false,
+            "name": "LAUNCH_DATE"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "LIFECYCLE_STATUS"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "MERCH_DEPARTMENT"
+          },
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "PACK_QUANTITY"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "PACK_SIZE"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "PACK_UOM"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": true,
+            "name": "PRODUCT_ID"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "PRODUCT_NAME"
+          },
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "REVENUE_SHARE_PCT"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "SHELF_LIFE_DAYS"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "SKU"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "STORAGE_CONDITION"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "SUBCATEGORY_NAME"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "SUPPLIER_ID"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "UNIT_OF_MEASURE"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "_BATCH_ID"
+          },
+          {
+            "dataType": "TIMESTAMP",
+            "isPrimaryKey": false,
+            "name": "_LOADED_AT"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "_SRC_SYSTEM"
+          }
+        ],
+        "id": "DIM_PRODUCT",
+        "path": [
+          "GOODRETAIL",
+          "DIM_PRODUCT"
+        ],
+        "type": "TABLE"
+      },
+      {
+        "columns": [
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "CAMPAIGN_ID"
+          },
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "DISCOUNT_PCT"
+          },
+          {
+            "dataType": "DATE",
+            "isPrimaryKey": false,
+            "name": "END_DATE"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "FUNDING_TYPE"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "MECHANIC"
+          },
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "PLANNED_UPLIFT_PCT"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": true,
+            "name": "PROMOTION_ID"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "PROMOTION_NAME"
+          },
+          {
+            "dataType": "DATE",
+            "isPrimaryKey": false,
+            "name": "START_DATE"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "_BATCH_ID"
+          },
+          {
+            "dataType": "TIMESTAMP",
+            "isPrimaryKey": false,
+            "name": "_LOADED_AT"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "_SRC_SYSTEM"
+          }
+        ],
+        "id": "DIM_PROMOTION",
+        "path": [
+          "GOODRETAIL",
+          "DIM_PROMOTION"
+        ],
+        "type": "TABLE"
+      },
+      {
+        "columns": [
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "CHECKOUT_COUNT"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "CITY_NAME"
+          },
+          {
+            "dataType": "DATE",
+            "isPrimaryKey": false,
+            "name": "CLOSING_DATE"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "COUNTRY_ISO2"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "COUNTRY_NAME"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "DISTRICT_MANAGER_EMPLOYEE_ID"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "DISTRICT_MANAGER_NAME"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "DISTRICT_NAME"
+          },
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "FLOOR_AREA_SQM"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "FORMAT_NAME"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "FORMAT_SIZE_BAND"
+          },
+          {
+            "dataType": "BOOLEAN",
+            "isPrimaryKey": false,
+            "name": "IS_ACTIVE"
+          },
+          {
+            "dataType": "BOOLEAN",
+            "isPrimaryKey": false,
+            "name": "IS_COMPARABLE_STORE"
+          },
+          {
+            "dataType": "DATE",
+            "isPrimaryKey": false,
+            "name": "LAST_REMODEL_DATE"
+          },
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "LATITUDE"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "LOCAL_CURRENCY_CODE"
+          },
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "LONGITUDE"
+          },
+          {
+            "dataType": "DATE",
+            "isPrimaryKey": false,
+            "name": "OPENING_DATE"
+          },
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "SALES_AREA_SQM"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "SALES_REGION"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "STORE_CODE"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": true,
+            "name": "STORE_ID"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "STORE_MANAGER_EMPLOYEE_ID"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "STORE_MANAGER_NAME"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "STORE_NAME"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "STORE_TYPE"
+          },
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "WEEKLY_OPENING_HOURS"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "_BATCH_ID"
+          },
+          {
+            "dataType": "TIMESTAMP",
+            "isPrimaryKey": false,
+            "name": "_LOADED_AT"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "_SRC_SYSTEM"
+          }
+        ],
+        "id": "DIM_STORE",
+        "path": [
+          "GOODRETAIL",
+          "DIM_STORE"
+        ],
+        "type": "TABLE"
+      },
+      {
+        "columns": [
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "CONTRACTED_LEAD_TIME_DAYS"
+          },
+          {
+            "dataType": "DATE",
+            "isPrimaryKey": false,
+            "name": "CONTRACT_END_DATE"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "COUNTRY_NAME"
+          },
+          {
+            "dataType": "BOOLEAN",
+            "isPrimaryKey": false,
+            "name": "IS_ACTIVE"
+          },
+          {
+            "dataType": "DATE",
+            "isPrimaryKey": false,
+            "name": "ONBOARDING_DATE"
+          },
+          {
+            "dataType": "BOOLEAN",
+            "isPrimaryKey": false,
+            "name": "PARTNER_PORTAL_ENABLED"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "PAYMENT_TERMS_DAYS"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "RELATIONSHIP_TYPE"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "SALES_REGION"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "SUPPLIER_CATEGORY"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": true,
+            "name": "SUPPLIER_ID"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "SUPPLIER_NAME"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "TENANT_WORKSPACE_ID"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "_BATCH_ID"
+          },
+          {
+            "dataType": "TIMESTAMP",
+            "isPrimaryKey": false,
+            "name": "_LOADED_AT"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "_SRC_SYSTEM"
+          }
+        ],
+        "id": "DIM_SUPPLIER",
+        "path": [
+          "GOODRETAIL",
+          "DIM_SUPPLIER"
+        ],
+        "type": "TABLE"
+      },
+      {
+        "columns": [
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "TAG_GROUP"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": true,
+            "name": "TAG_ID"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "TAG_NAME"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "_BATCH_ID"
+          },
+          {
+            "dataType": "TIMESTAMP",
+            "isPrimaryKey": false,
+            "name": "_LOADED_AT"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "_SRC_SYSTEM"
+          }
+        ],
+        "id": "DIM_TAG",
+        "path": [
+          "GOODRETAIL",
+          "DIM_TAG"
+        ],
+        "type": "TABLE"
+      },
+      {
+        "columns": [
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": true,
+            "name": "CAMPAIGN_CONTACT_ID"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "CAMPAIGN_ID"
+          },
+          {
+            "dataType": "DATE",
+            "isPrimaryKey": false,
+            "name": "CONTACT_DATE_ID"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "CONTACT_SEQUENCE_NUM"
+          },
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "INCREMENTAL_REVENUE_CHF"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "MEMBER_ID"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "REDEMPTIONS_ATTRIBUTED"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "RESPONDED"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "WAS_TARGETED"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "_BATCH_ID"
+          },
+          {
+            "dataType": "TIMESTAMP",
+            "isPrimaryKey": false,
+            "name": "_LOADED_AT"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "_SRC_SYSTEM"
+          }
+        ],
+        "id": "FCT_CAMPAIGN_CONTACT",
+        "path": [
+          "GOODRETAIL",
+          "FCT_CAMPAIGN_CONTACT"
+        ],
+        "type": "TABLE"
+      },
+      {
+        "columns": [
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "EMPLOYEE_ID"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": true,
+            "name": "EMPLOYEE_SNAPSHOT_ID"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "HOME_STORE_ID"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "IS_ACTIVE_EMPLOYEE"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "IS_LEAVER"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "IS_NEW_HIRE"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "JOB_LEVEL"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "JOB_ROLE"
+          },
+          {
+            "dataType": "DATE",
+            "isPrimaryKey": false,
+            "name": "MONTH_END_DATE_ID"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "ORG_FUNCTION"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "_BATCH_ID"
+          },
+          {
+            "dataType": "TIMESTAMP",
+            "isPrimaryKey": false,
+            "name": "_LOADED_AT"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "_SRC_SYSTEM"
+          }
+        ],
+        "id": "FCT_EMPLOYEE_SNAPSHOT",
+        "path": [
+          "GOODRETAIL",
+          "FCT_EMPLOYEE_SNAPSHOT"
+        ],
+        "type": "TABLE"
+      },
+      {
+        "columns": [
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "AVG_UNITS_ON_HAND"
+          },
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "CLOSING_STOCK_VALUE_CHF"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "CLOSING_UNITS"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "DAYS_BELOW_REORDER_POINT"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "DAYS_TO_NEAREST_EXPIRY"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": true,
+            "name": "INVENTORY_SNAPSHOT_ID"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "OPENING_UNITS"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "PRODUCT_ID"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "REORDER_POINT"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "SAFETY_STOCK_UNITS"
+          },
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "SHRINK_VALUE_CHF"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "STOCKOUT_DAYS"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "STORE_ID"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "UNITS_EXPIRED"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "UNITS_EXPIRING_30D"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "UNITS_ON_ORDER"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "UNITS_RECEIVED_EXTERNAL"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "UNITS_RECEIVED_INTERNAL_TRANSFER"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "UNITS_RETURNED"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "UNITS_SHRUNK_DAMAGE"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "UNITS_SHRUNK_THEFT"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "UNITS_SOLD"
+          },
+          {
+            "dataType": "DATE",
+            "isPrimaryKey": false,
+            "name": "WEEK_START_DATE_ID"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "_BATCH_ID"
+          },
+          {
+            "dataType": "TIMESTAMP",
+            "isPrimaryKey": false,
+            "name": "_LOADED_AT"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "_SRC_SYSTEM"
+          }
+        ],
+        "id": "FCT_INVENTORY_SNAPSHOT",
+        "path": [
+          "GOODRETAIL",
+          "FCT_INVENTORY_SNAPSHOT"
+        ],
+        "type": "TABLE"
+      },
+      {
+        "columns": [
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "ABSENCE_REASON"
+          },
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "BREAK_HOURS"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "EMPLOYEE_ID"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "END_HOUR"
+          },
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "HOURLY_RATE_CHF"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "JOB_ROLE_AT_SHIFT"
+          },
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "LABOUR_COST_CHF"
+          },
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "OVERTIME_HOURS"
+          },
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "SCHEDULED_HOURS"
+          },
+          {
+            "dataType": "DATE",
+            "isPrimaryKey": false,
+            "name": "SHIFT_DATE_ID"
+          },
+          {
+            "dataType": "TIMESTAMP",
+            "isPrimaryKey": false,
+            "name": "SHIFT_END_TS"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": true,
+            "name": "SHIFT_ID"
+          },
+          {
+            "dataType": "TIMESTAMP",
+            "isPrimaryKey": false,
+            "name": "SHIFT_START_TS"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "SHIFT_TYPE"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "START_HOUR"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "STORE_ID"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "TRANSACTIONS_HANDLED"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "UNITS_PROCESSED"
+          },
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "WORKED_HOURS"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "_BATCH_ID"
+          },
+          {
+            "dataType": "TIMESTAMP",
+            "isPrimaryKey": false,
+            "name": "_LOADED_AT"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "_SRC_SYSTEM"
+          }
+        ],
+        "id": "FCT_LABOUR_SHIFT",
+        "path": [
+          "GOODRETAIL",
+          "FCT_LABOUR_SHIFT"
+        ],
+        "type": "TABLE"
+      },
+      {
+        "columns": [
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "IS_ACTIVE_MEMBER"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "IS_CHURNED_MEMBER"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "IS_NEW_MEMBER"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "MEMBER_ID"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": true,
+            "name": "MEMBER_SNAPSHOT_ID"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "MONTHS_SINCE_LAST_PURCHASE"
+          },
+          {
+            "dataType": "DATE",
+            "isPrimaryKey": false,
+            "name": "MONTH_END_DATE_ID"
+          },
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "NET_REVENUE_CHF_TTM"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "POINTS_BALANCE"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "POINTS_EARNED_MTD"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "POINTS_EXPIRED_MTD"
+          },
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "POINTS_LIABILITY_CHF"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "POINTS_REDEEMED_MTD"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "PREVIOUS_TIER"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "PREVIOUS_TIER_RANK"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "TIER"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "TIER_CHANGE_DIRECTION"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "TIER_ID"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "VISITS_TTM"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "_BATCH_ID"
+          },
+          {
+            "dataType": "TIMESTAMP",
+            "isPrimaryKey": false,
+            "name": "_LOADED_AT"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "_SRC_SYSTEM"
+          }
+        ],
+        "id": "FCT_MEMBER_SNAPSHOT",
+        "path": [
+          "GOODRETAIL",
+          "FCT_MEMBER_SNAPSHOT"
+        ],
+        "type": "TABLE"
+      },
+      {
+        "columns": [
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "CAMPAIGN_ID"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "CARD_ID"
+          },
+          {
+            "dataType": "DATE",
+            "isPrimaryKey": false,
+            "name": "EVENT_DATE_ID"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "EVENT_TYPE"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "MEMBER_ID"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "POINTS_BALANCE_AFTER"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "POINTS_EARNED"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": true,
+            "name": "POINTS_EVENT_ID"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "POINTS_EXPIRED"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "POINTS_REDEEMED"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "PROMOTION_ID"
+          },
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "REDEMPTION_VALUE_CHF"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "STORE_ID"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "TRANSACTION_ID"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "_BATCH_ID"
+          },
+          {
+            "dataType": "TIMESTAMP",
+            "isPrimaryKey": false,
+            "name": "_LOADED_AT"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "_SRC_SYSTEM"
+          }
+        ],
+        "id": "FCT_POINTS_EVENT",
+        "path": [
+          "GOODRETAIL",
+          "FCT_POINTS_EVENT"
+        ],
+        "type": "TABLE"
+      },
+      {
+        "columns": [
+          {
+            "dataType": "DATE",
+            "isPrimaryKey": false,
+            "name": "ACTUAL_COMPLETION_DATE_ID"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "BATCH_CODE"
+          },
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "CONVERSION_COST_CHF"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "DAYS_LATE"
+          },
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "MATERIAL_COST_CHF"
+          },
+          {
+            "dataType": "DATE",
+            "isPrimaryKey": false,
+            "name": "ORDER_DATE_ID"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "ORDER_STATUS"
+          },
+          {
+            "dataType": "DATE",
+            "isPrimaryKey": false,
+            "name": "PLANNED_COMPLETION_DATE_ID"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "PLANNED_QTY"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "PRODUCED_QTY"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": true,
+            "name": "PRODUCTION_ORDER_ID"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "PRODUCT_ID"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "QC_REJECT_QTY"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "STORE_ID"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "SUPPLIER_ID"
+          },
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "UNIT_COST_CHF"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "_BATCH_ID"
+          },
+          {
+            "dataType": "TIMESTAMP",
+            "isPrimaryKey": false,
+            "name": "_LOADED_AT"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "_SRC_SYSTEM"
+          }
+        ],
+        "id": "FCT_PRODUCTION",
+        "path": [
+          "GOODRETAIL",
+          "FCT_PRODUCTION"
+        ],
+        "type": "TABLE"
+      },
+      {
+        "columns": [
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "IS_COMPLETE"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "IS_ON_TIME"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "LEAD_TIME_DAYS"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "ORDERED_QTY"
+          },
+          {
+            "dataType": "DATE",
+            "isPrimaryKey": false,
+            "name": "ORDER_DATE_ID"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "ORDER_STATUS"
+          },
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "ORDER_VALUE_CHF"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": true,
+            "name": "PO_LINE_ID"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "PO_NUMBER"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "PRODUCT_ID"
+          },
+          {
+            "dataType": "DATE",
+            "isPrimaryKey": false,
+            "name": "PROMISED_DATE_ID"
+          },
+          {
+            "dataType": "DATE",
+            "isPrimaryKey": false,
+            "name": "RECEIVED_DATE_ID"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "RECEIVED_QTY"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "REJECTED_QTY"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "STORE_ID"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "SUPPLIER_ID"
+          },
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "UNIT_COST_CHF"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "_BATCH_ID"
+          },
+          {
+            "dataType": "TIMESTAMP",
+            "isPrimaryKey": false,
+            "name": "_LOADED_AT"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "_SRC_SYSTEM"
+          }
+        ],
+        "id": "FCT_PURCHASE_ORDER",
+        "path": [
+          "GOODRETAIL",
+          "FCT_PURCHASE_ORDER"
+        ],
+        "type": "TABLE"
+      },
+      {
+        "columns": [
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "CASHIER_EMPLOYEE_ID"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "CHANNEL"
+          },
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "COST_OF_GOODS_CHF"
+          },
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "DISCOUNT_AMOUNT_CHF"
+          },
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "FX_RATE_TO_CHF"
+          },
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "GROSS_MARGIN_CHF"
+          },
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "GROSS_REVENUE_CHF"
+          },
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "GROSS_REVENUE_LOCAL"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "IS_LOYALTY_SALE"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "IS_PROMOTED_SALE"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "IS_RETURN"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "LINE_NUMBER"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "LOCAL_CURRENCY_CODE"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "MEMBER_ID"
+          },
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "NET_MARGIN_AFTER_PARTNER_SHARE_CHF"
+          },
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "NET_REVENUE_CHF"
+          },
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "NET_REVENUE_LOCAL"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "PAYMENT_METHOD"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "PRODUCT_ID"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "PROMOTION_ID"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "QUANTITY"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "RECEIPT_NUMBER"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "RETURN_REASON"
+          },
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "REVENUE_SHARE_PAYOUT_CHF"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": true,
+            "name": "SALES_LINE_ID"
+          },
+          {
+            "dataType": "DATE",
+            "isPrimaryKey": false,
+            "name": "SALE_DATE_ID"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "STORE_ID"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "SUPPLIER_ID"
+          },
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "TAX_AMOUNT_CHF"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "TRANSACTION_HOUR"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "TRANSACTION_ID"
+          },
+          {
+            "dataType": "TIMESTAMP",
+            "isPrimaryKey": false,
+            "name": "TRANSACTION_TS"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "TRANSACTION_TYPE"
+          },
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "UNIT_LIST_PRICE_CHF"
+          },
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "UNIT_SELLING_PRICE_CHF"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "_BATCH_ID"
+          },
+          {
+            "dataType": "TIMESTAMP",
+            "isPrimaryKey": false,
+            "name": "_LOADED_AT"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "_SRC_SYSTEM"
+          }
+        ],
+        "id": "FCT_SALES",
+        "path": [
+          "GOODRETAIL",
+          "FCT_SALES"
+        ],
+        "type": "TABLE"
+      },
+      {
+        "columns": [
+          {
+            "dataType": "BOOLEAN",
+            "isPrimaryKey": false,
+            "name": "IS_CURRENT_VERSION"
+          },
+          {
+            "dataType": "DATE",
+            "isPrimaryKey": false,
+            "name": "MONTH_END_DATE_ID"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "PLAN_VERSION"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "STORE_ID"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": true,
+            "name": "STORE_TARGET_ID"
+          },
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "TARGET_GROSS_MARGIN_CHF"
+          },
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "TARGET_LABOUR_HOURS"
+          },
+          {
+            "dataType": "NUMERIC",
+            "isPrimaryKey": false,
+            "name": "TARGET_NET_REVENUE_CHF"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "TARGET_TRANSACTIONS"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "TARGET_UNITS"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "_BATCH_ID"
+          },
+          {
+            "dataType": "TIMESTAMP",
+            "isPrimaryKey": false,
+            "name": "_LOADED_AT"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "_SRC_SYSTEM"
+          }
+        ],
+        "id": "FCT_STORE_TARGET",
+        "path": [
+          "GOODRETAIL",
+          "FCT_STORE_TARGET"
+        ],
+        "type": "TABLE"
+      },
+      {
+        "columns": [
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "DAYPART"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "HOUR_OF_DAY"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "STORE_ID"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": true,
+            "name": "STORE_TRAFFIC_ID"
+          },
+          {
+            "dataType": "DATE",
+            "isPrimaryKey": false,
+            "name": "TRAFFIC_DATE_ID"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "TRANSACTION_COUNT"
+          },
+          {
+            "dataType": "INT",
+            "isPrimaryKey": false,
+            "name": "VISITOR_COUNT"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "_BATCH_ID"
+          },
+          {
+            "dataType": "TIMESTAMP",
+            "isPrimaryKey": false,
+            "name": "_LOADED_AT"
+          },
+          {
+            "dataType": "STRING",
+            "isPrimaryKey": false,
+            "name": "_SRC_SYSTEM"
+          }
+        ],
+        "id": "FCT_STORE_TRAFFIC",
+        "path": [
+          "GOODRETAIL",
+          "FCT_STORE_TRAFFIC"
+        ],
+        "type": "TABLE"
+      }
+    ]
+  }
+}
