@@ -1,0 +1,17 @@
+{
+  "data": {
+    "attributes": {
+      "name": "GoodRetail / Distribution Centers (Child)"
+    },
+    "id": "goodretail_distribution_centers",
+    "type": "workspace",
+    "relationships": {
+      "parent": {
+        "data": {
+          "id": "goodretail_demo",
+          "type": "workspace"
+        }
+      }
+    }
+  }
+}
