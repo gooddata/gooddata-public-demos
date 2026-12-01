@@ -1,0 +1,19 @@
+ecommerce-demo/workspaces/demo/workspaceSettings.json
+  s_2f839931e5ea87::t_d910b10d459920 6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "75d8614f250441093d7c563909705c108d529e88",
+  "prompts": {},
+  "sessions": {
+    "s_2f839931e5ea87": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8516bbd9-2326-4b49-8749-205315e42bf3",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "xMort <petr.dolejsi@gooddata.com>"
+    }
+  }
+}
