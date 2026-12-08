@@ -2522,7 +2522,72 @@
                                 },
                                 "title": "Net Sales trend",
                                 "description": "",
-                                "drills": [],
+                                "drills": [
+                                  {
+                                    "type": "drillToInsight",
+                                    "transition": "pop-up",
+                                    "target": {
+                                      "identifier": {
+                                        "type": "visualizationObject",
+                                        "id": "key_metrics_by_day"
+                                      }
+                                    },
+                                    "origin": {
+                                      "type": "drillFromMeasure",
+                                      "measure": {
+                                        "localIdentifier": "m1"
+                                      }
+                                    }
+                                  },
+                                  {
+                                    "type": "drillToInsight",
+                                    "transition": "pop-up",
+                                    "target": {
+                                      "identifier": {
+                                        "type": "visualizationObject",
+                                        "id": "key_metrics_by_day"
+                                      }
+                                    },
+                                    "origin": {
+                                      "type": "drillFromMeasure",
+                                      "measure": {
+                                        "localIdentifier": "m2"
+                                      }
+                                    }
+                                  },
+                                  {
+                                    "type": "drillToInsight",
+                                    "transition": "pop-up",
+                                    "target": {
+                                      "identifier": {
+                                        "type": "visualizationObject",
+                                        "id": "daily_profile_net_sales"
+                                      }
+                                    },
+                                    "origin": {
+                                      "type": "drillFromMeasure",
+                                      "measure": {
+                                        "localIdentifier": "m1"
+                                      }
+                                    }
+                                  },
+                                  {
+                                    "type": "drillToInsight",
+                                    "transition": "pop-up",
+                                    "target": {
+                                      "identifier": {
+                                        "type": "visualizationObject",
+                                        "id": "daily_profile_net_sales"
+                                      }
+                                    },
+                                    "origin": {
+                                      "type": "drillFromMeasure",
+                                      "measure": {
+                                        "localIdentifier": "m2"
+                                      }
+                                    }
+                                  }
+                                ],
                                 "ignoreDashboardFilters": [],
                                 "dateDataSet": {
                                   "identifier": {
@@ -2537,7 +2602,39 @@
                                     "source": "insight",
                                     "includeMetrics": false
                                   }
-                                }
+                                },
+                                "ignoredDrillDownHierarchies": [
+                                  {
+                                    "type": "dateHierarchyReference",
+                                    "dateHierarchyTemplate": "default",
+                                    "dateDatasetAttribute": {
+                                      "identifier": {
+                                        "type": "attribute",
+                                        "id": "date.week"
+                                      }
+                                    }
+                                  },
+                                  {
+                                    "type": "attributeHierarchyReference",
+                                    "attributeHierarchy": "72a9b29c-d982-4a9d-b226-ebcd060801dc",
+                                    "attribute": {
+                                      "identifier": {
+                                        "type": "attribute",
+                                        "id": "date.week"
+                                      }
+                                    }
+                                  },
+                                  {
+                                    "type": "attributeHierarchyReference",
+                                    "attributeHierarchy": "c26bc638-4c0e-4729-90ee-142530f882d1",
+                                    "attribute": {
+                                      "identifier": {
+                                        "type": "attribute",
+                                        "id": "date.week"
+                                      }
+                                    }
+                                  }
+                                ]
                               }
                             }
                           ]
@@ -2607,7 +2704,7 @@
                                     "target": {
                                       "identifier": {
                                         "type": "visualizationObject",
-                                        "id": "7a462dd9-dccf-486e-8269-4001fd69553e"
+                                        "id": "key_metrics_by_week"
                                       }
                                     },
                                     "origin": {
@@ -2654,7 +2751,72 @@
                                 },
                                 "title": "Orders trend",
                                 "description": "",
-                                "drills": [],
+                                "drills": [
+                                  {
+                                    "type": "drillToInsight",
+                                    "transition": "pop-up",
+                                    "target": {
+                                      "identifier": {
+                                        "type": "visualizationObject",
+                                        "id": "key_metrics_by_day"
+                                      }
+                                    },
+                                    "origin": {
+                                      "type": "drillFromMeasure",
+                                      "measure": {
+                                        "localIdentifier": "m1"
+                                      }
+                                    }
+                                  },
+                                  {
+                                    "type": "drillToInsight",
+                                    "transition": "pop-up",
+                                    "target": {
+                                      "identifier": {
+                                        "type": "visualizationObject",
+                                        "id": "key_metrics_by_day"
+                                      }
+                                    },
+                                    "origin": {
+                                      "type": "drillFromMeasure",
+                                      "measure": {
+                                        "localIdentifier": "m2"
+                                      }
+                                    }
+                                  },
+                                  {
+                                    "type": "drillToInsight",
+                                    "transition": "pop-up",
+                                    "target": {
+                                      "identifier": {
+                                        "type": "visualizationObject",
+                                        "id": "daily_profile_net_orders"
+                                      }
+                                    },
+                                    "origin": {
+                                      "type": "drillFromMeasure",
+                                      "measure": {
+                                        "localIdentifier": "m1"
+                                      }
+                                    }
+                                  },
+                                  {
+                                    "type": "drillToInsight",
+                                    "transition": "pop-up",
+                                    "target": {
+                                      "identifier": {
+                                        "type": "visualizationObject",
+                                        "id": "daily_profile_net_orders"
+                                      }
+                                    },
+                                    "origin": {
+                                      "type": "drillFromMeasure",
+                                      "measure": {
+                                        "localIdentifier": "m2"
+                                      }
+                                    }
+                                  }
+                                ],
                                 "ignoreDashboardFilters": [],
                                 "dateDataSet": {
                                   "identifier": {
@@ -2669,7 +2831,39 @@
                                     "source": "insight",
                                     "includeMetrics": false
                                   }
-                                }
+                                },
+                                "ignoredDrillDownHierarchies": [
+                                  {
+                                    "type": "dateHierarchyReference",
+                                    "dateHierarchyTemplate": "default",
+                                    "dateDatasetAttribute": {
+                                      "identifier": {
+                                        "type": "attribute",
+                                        "id": "date.week"
+                                      }
+                                    }
+                                  },
+                                  {
+                                    "type": "attributeHierarchyReference",
+                                    "attributeHierarchy": "72a9b29c-d982-4a9d-b226-ebcd060801dc",
+                                    "attribute": {
+                                      "identifier": {
+                                        "type": "attribute",
+                                        "id": "date.week"
+                                      }
+                                    }
+                                  },
+                                  {
+                                    "type": "attributeHierarchyReference",
+                                    "attributeHierarchy": "c26bc638-4c0e-4729-90ee-142530f882d1",
+                                    "attribute": {
+                                      "identifier": {
+                                        "type": "attribute",
+                                        "id": "date.week"
+                                      }
+                                    }
+                                  }
+                                ]
                               }
                             }
                           ]
@@ -2786,7 +2980,72 @@
                                 },
                                 "title": "Active Customers trend",
                                 "description": "",
-                                "drills": [],
+                                "drills": [
+                                  {
+                                    "type": "drillToInsight",
+                                    "transition": "pop-up",
+                                    "target": {
+                                      "identifier": {
+                                        "type": "visualizationObject",
+                                        "id": "key_metrics_by_day"
+                                      }
+                                    },
+                                    "origin": {
+                                      "type": "drillFromMeasure",
+                                      "measure": {
+                                        "localIdentifier": "m1"
+                                      }
+                                    }
+                                  },
+                                  {
+                                    "type": "drillToInsight",
+                                    "transition": "pop-up",
+                                    "target": {
+                                      "identifier": {
+                                        "type": "visualizationObject",
+                                        "id": "key_metrics_by_day"
+                                      }
+                                    },
+                                    "origin": {
+                                      "type": "drillFromMeasure",
+                                      "measure": {
+                                        "localIdentifier": "m2"
+                                      }
+                                    }
+                                  },
+                                  {
+                                    "type": "drillToInsight",
+                                    "transition": "pop-up",
+                                    "target": {
+                                      "identifier": {
+                                        "type": "visualizationObject",
+                                        "id": "daily_profile_active_customers"
+                                      }
+                                    },
+                                    "origin": {
+                                      "type": "drillFromMeasure",
+                                      "measure": {
+                                        "localIdentifier": "m1"
+                                      }
+                                    }
+                                  },
+                                  {
+                                    "type": "drillToInsight",
+                                    "transition": "pop-up",
+                                    "target": {
+                                      "identifier": {
+                                        "type": "visualizationObject",
+                                        "id": "daily_profile_active_customers"
+                                      }
+                                    },
+                                    "origin": {
+                                      "type": "drillFromMeasure",
+                                      "measure": {
+                                        "localIdentifier": "m2"
+                                      }
+                                    }
+                                  }
+                                ],
                                 "ignoreDashboardFilters": [],
                                 "dateDataSet": {
                                   "identifier": {
@@ -2801,7 +3060,39 @@
                                     "source": "insight",
                                     "includeMetrics": false
                                   }
-                                }
+                                },
+                                "ignoredDrillDownHierarchies": [
+                                  {
+                                    "type": "dateHierarchyReference",
+                                    "dateHierarchyTemplate": "default",
+                                    "dateDatasetAttribute": {
+                                      "identifier": {
+                                        "type": "attribute",
+                                        "id": "date.week"
+                                      }
+                                    }
+                                  },
+                                  {
+                                    "type": "attributeHierarchyReference",
+                                    "attributeHierarchy": "72a9b29c-d982-4a9d-b226-ebcd060801dc",
+                                    "attribute": {
+                                      "identifier": {
+                                        "type": "attribute",
+                                        "id": "date.week"
+                                      }
+                                    }
+                                  },
+                                  {
+                                    "type": "attributeHierarchyReference",
+                                    "attributeHierarchy": "c26bc638-4c0e-4729-90ee-142530f882d1",
+                                    "attribute": {
+                                      "identifier": {
+                                        "type": "attribute",
+                                        "id": "date.week"
+                                      }
+                                    }
+                                  }
+                                ]
                               }
                             }
                           ]
@@ -2855,7 +3146,7 @@
                                     "target": {
                                       "identifier": {
                                         "type": "visualizationObject",
-                                        "id": "gross_profit_trend"
+                                        "id": "key_metrics_by_week"
                                       }
                                     },
                                     "origin": {
@@ -2918,7 +3209,72 @@
                                 },
                                 "title": "Gross Profit trend",
                                 "description": "",
-                                "drills": [],
+                                "drills": [
+                                  {
+                                    "type": "drillToInsight",
+                                    "transition": "pop-up",
+                                    "target": {
+                                      "identifier": {
+                                        "type": "visualizationObject",
+                                        "id": "key_metrics_by_day"
+                                      }
+                                    },
+                                    "origin": {
+                                      "type": "drillFromMeasure",
+                                      "measure": {
+                                        "localIdentifier": "m1"
+                                      }
+                                    }
+                                  },
+                                  {
+                                    "type": "drillToInsight",
+                                    "transition": "pop-up",
+                                    "target": {
+                                      "identifier": {
+                                        "type": "visualizationObject",
+                                        "id": "key_metrics_by_day"
+                                      }
+                                    },
+                                    "origin": {
+                                      "type": "drillFromMeasure",
+                                      "measure": {
+                                        "localIdentifier": "m2"
+                                      }
+                                    }
+                                  },
+                                  {
+                                    "type": "drillToInsight",
+                                    "transition": "pop-up",
+                                    "target": {
+                                      "identifier": {
+                                        "type": "visualizationObject",
+                                        "id": "daily_profile_gross_profit"
+                                      }
+                                    },
+                                    "origin": {
+                                      "type": "drillFromMeasure",
+                                      "measure": {
+                                        "localIdentifier": "m1"
+                                      }
+                                    }
+                                  },
+                                  {
+                                    "type": "drillToInsight",
+                                    "transition": "pop-up",
+                                    "target": {
+                                      "identifier": {
+                                        "type": "visualizationObject",
+                                        "id": "daily_profile_gross_profit"
+                                      }
+                                    },
+                                    "origin": {
+                                      "type": "drillFromMeasure",
+                                      "measure": {
+                                        "localIdentifier": "m2"
+                                      }
+                                    }
+                                  }
+                                ],
                                 "ignoreDashboardFilters": [],
                                 "dateDataSet": {
                                   "identifier": {
@@ -2933,7 +3289,39 @@
                                     "source": "insight",
                                     "includeMetrics": false
                                   }
-                                }
+                                },
+                                "ignoredDrillDownHierarchies": [
+                                  {
+                                    "type": "dateHierarchyReference",
+                                    "dateHierarchyTemplate": "default",
+                                    "dateDatasetAttribute": {
+                                      "identifier": {
+                                        "type": "attribute",
+                                        "id": "date.week"
+                                      }
+                                    }
+                                  },
+                                  {
+                                    "type": "attributeHierarchyReference",
+                                    "attributeHierarchy": "72a9b29c-d982-4a9d-b226-ebcd060801dc",
+                                    "attribute": {
+                                      "identifier": {
+                                        "type": "attribute",
+                                        "id": "date.week"
+                                      }
+                                    }
+                                  },
+                                  {
+                                    "type": "attributeHierarchyReference",
+                                    "attributeHierarchy": "c26bc638-4c0e-4729-90ee-142530f882d1",
+                                    "attribute": {
+                                      "identifier": {
+                                        "type": "attribute",
+                                        "id": "date.week"
+                                      }
+                                    }
+                                  }
+                                ]
                               }
                             }
                           ]
@@ -4132,7 +4520,72 @@
                                     },
                                     "title": "Net Sales trend",
                                     "description": "",
-                                    "drills": [],
+                                    "drills": [
+                                      {
+                                        "type": "drillToInsight",
+                                        "transition": "pop-up",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "visualizationObject",
+                                            "id": "key_metrics_by_day"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "m1"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "drillToInsight",
+                                        "transition": "pop-up",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "visualizationObject",
+                                            "id": "key_metrics_by_day"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "m2"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "drillToInsight",
+                                        "transition": "pop-up",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "visualizationObject",
+                                            "id": "daily_profile_net_sales"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "m1"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "drillToInsight",
+                                        "transition": "pop-up",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "visualizationObject",
+                                            "id": "daily_profile_net_sales"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "m2"
+                                          }
+                                        }
+                                      }
+                                    ],
                                     "ignoreDashboardFilters": [],
                                     "dateDataSet": {
                                       "identifier": {
@@ -4147,7 +4600,39 @@
                                         "source": "insight",
                                         "includeMetrics": false
                                       }
-                                    }
+                                    },
+                                    "ignoredDrillDownHierarchies": [
+                                      {
+                                        "type": "dateHierarchyReference",
+                                        "dateHierarchyTemplate": "default",
+                                        "dateDatasetAttribute": {
+                                          "identifier": {
+                                            "type": "attribute",
+                                            "id": "date.week"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "attributeHierarchyReference",
+                                        "attributeHierarchy": "72a9b29c-d982-4a9d-b226-ebcd060801dc",
+                                        "attribute": {
+                                          "identifier": {
+                                            "type": "attribute",
+                                            "id": "date.week"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "attributeHierarchyReference",
+                                        "attributeHierarchy": "c26bc638-4c0e-4729-90ee-142530f882d1",
+                                        "attribute": {
+                                          "identifier": {
+                                            "type": "attribute",
+                                            "id": "date.week"
+                                          }
+                                        }
+                                      }
+                                    ]
                                   }
                                 }
                               ]
@@ -4217,7 +4702,7 @@
                                         "target": {
                                           "identifier": {
                                             "type": "visualizationObject",
-                                            "id": "7a462dd9-dccf-486e-8269-4001fd69553e"
+                                            "id": "key_metrics_by_week"
                                           }
                                         },
                                         "origin": {
@@ -4264,7 +4749,72 @@
                                     },
                                     "title": "Orders trend",
                                     "description": "",
-                                    "drills": [],
+                                    "drills": [
+                                      {
+                                        "type": "drillToInsight",
+                                        "transition": "pop-up",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "visualizationObject",
+                                            "id": "key_metrics_by_day"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "m1"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "drillToInsight",
+                                        "transition": "pop-up",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "visualizationObject",
+                                            "id": "key_metrics_by_day"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "m2"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "drillToInsight",
+                                        "transition": "pop-up",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "visualizationObject",
+                                            "id": "daily_profile_net_orders"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "m1"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "drillToInsight",
+                                        "transition": "pop-up",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "visualizationObject",
+                                            "id": "daily_profile_net_orders"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "m2"
+                                          }
+                                        }
+                                      }
+                                    ],
                                     "ignoreDashboardFilters": [],
                                     "dateDataSet": {
                                       "identifier": {
@@ -4279,7 +4829,39 @@
                                         "source": "insight",
                                         "includeMetrics": false
                                       }
-                                    }
+                                    },
+                                    "ignoredDrillDownHierarchies": [
+                                      {
+                                        "type": "dateHierarchyReference",
+                                        "dateHierarchyTemplate": "default",
+                                        "dateDatasetAttribute": {
+                                          "identifier": {
+                                            "type": "attribute",
+                                            "id": "date.week"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "attributeHierarchyReference",
+                                        "attributeHierarchy": "72a9b29c-d982-4a9d-b226-ebcd060801dc",
+                                        "attribute": {
+                                          "identifier": {
+                                            "type": "attribute",
+                                            "id": "date.week"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "attributeHierarchyReference",
+                                        "attributeHierarchy": "c26bc638-4c0e-4729-90ee-142530f882d1",
+                                        "attribute": {
+                                          "identifier": {
+                                            "type": "attribute",
+                                            "id": "date.week"
+                                          }
+                                        }
+                                      }
+                                    ]
                                   }
                                 }
                               ]
@@ -4396,7 +4978,72 @@
                                     },
                                     "title": "Active Customers trend",
                                     "description": "",
-                                    "drills": [],
+                                    "drills": [
+                                      {
+                                        "type": "drillToInsight",
+                                        "transition": "pop-up",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "visualizationObject",
+                                            "id": "key_metrics_by_day"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "m1"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "drillToInsight",
+                                        "transition": "pop-up",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "visualizationObject",
+                                            "id": "key_metrics_by_day"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "m2"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "drillToInsight",
+                                        "transition": "pop-up",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "visualizationObject",
+                                            "id": "daily_profile_active_customers"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "m1"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "drillToInsight",
+                                        "transition": "pop-up",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "visualizationObject",
+                                            "id": "daily_profile_active_customers"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "m2"
+                                          }
+                                        }
+                                      }
+                                    ],
                                     "ignoreDashboardFilters": [],
                                     "dateDataSet": {
                                       "identifier": {
@@ -4411,7 +5058,39 @@
                                         "source": "insight",
                                         "includeMetrics": false
                                       }
-                                    }
+                                    },
+                                    "ignoredDrillDownHierarchies": [
+                                      {
+                                        "type": "dateHierarchyReference",
+                                        "dateHierarchyTemplate": "default",
+                                        "dateDatasetAttribute": {
+                                          "identifier": {
+                                            "type": "attribute",
+                                            "id": "date.week"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "attributeHierarchyReference",
+                                        "attributeHierarchy": "72a9b29c-d982-4a9d-b226-ebcd060801dc",
+                                        "attribute": {
+                                          "identifier": {
+                                            "type": "attribute",
+                                            "id": "date.week"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "attributeHierarchyReference",
+                                        "attributeHierarchy": "c26bc638-4c0e-4729-90ee-142530f882d1",
+                                        "attribute": {
+                                          "identifier": {
+                                            "type": "attribute",
+                                            "id": "date.week"
+                                          }
+                                        }
+                                      }
+                                    ]
                                   }
                                 }
                               ]
@@ -4465,7 +5144,7 @@
                                         "target": {
                                           "identifier": {
                                             "type": "visualizationObject",
-                                            "id": "gross_profit_trend"
+                                            "id": "key_metrics_by_week"
                                           }
                                         },
                                         "origin": {
@@ -4528,7 +5207,72 @@
                                     },
                                     "title": "Gross Profit trend",
                                     "description": "",
-                                    "drills": [],
+                                    "drills": [
+                                      {
+                                        "type": "drillToInsight",
+                                        "transition": "pop-up",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "visualizationObject",
+                                            "id": "key_metrics_by_day"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "m1"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "drillToInsight",
+                                        "transition": "pop-up",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "visualizationObject",
+                                            "id": "key_metrics_by_day"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "m2"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "drillToInsight",
+                                        "transition": "pop-up",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "visualizationObject",
+                                            "id": "daily_profile_gross_profit"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "m1"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "drillToInsight",
+                                        "transition": "pop-up",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "visualizationObject",
+                                            "id": "daily_profile_gross_profit"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "m2"
+                                          }
+                                        }
+                                      }
+                                    ],
                                     "ignoreDashboardFilters": [],
                                     "dateDataSet": {
                                       "identifier": {
@@ -4543,7 +5287,39 @@
                                         "source": "insight",
                                         "includeMetrics": false
                                       }
-                                    }
+                                    },
+                                    "ignoredDrillDownHierarchies": [
+                                      {
+                                        "type": "dateHierarchyReference",
+                                        "dateHierarchyTemplate": "default",
+                                        "dateDatasetAttribute": {
+                                          "identifier": {
+                                            "type": "attribute",
+                                            "id": "date.week"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "attributeHierarchyReference",
+                                        "attributeHierarchy": "72a9b29c-d982-4a9d-b226-ebcd060801dc",
+                                        "attribute": {
+                                          "identifier": {
+                                            "type": "attribute",
+                                            "id": "date.week"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "attributeHierarchyReference",
+                                        "attributeHierarchy": "c26bc638-4c0e-4729-90ee-142530f882d1",
+                                        "attribute": {
+                                          "identifier": {
+                                            "type": "attribute",
+                                            "id": "date.week"
+                                          }
+                                        }
+                                      }
+                                    ]
                                   }
                                 }
                               ]
@@ -5713,7 +6489,7 @@
                                         "target": {
                                           "identifier": {
                                             "type": "visualizationObject",
-                                            "id": "overall_revenue_forecast"
+                                            "id": "sales_details"
                                           }
                                         },
                                         "origin": {
@@ -5763,8 +6539,104 @@
                                       }
                                     },
                                     "properties": {},
-                                    "drills": [],
-                                    "ignoredDrillDownHierarchies": [],
+                                    "drills": [
+                                      {
+                                        "type": "drillToInsight",
+                                        "transition": "pop-up",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "visualizationObject",
+                                            "id": "key_metrics_by_day"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "m1"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "drillToInsight",
+                                        "transition": "pop-up",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "visualizationObject",
+                                            "id": "key_metrics_by_day"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "m2"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "drillToInsight",
+                                        "transition": "pop-up",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "visualizationObject",
+                                            "id": "daily_profile_net_sales"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "m1"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "drillToInsight",
+                                        "transition": "pop-up",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "visualizationObject",
+                                            "id": "daily_profile_net_sales"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "m2"
+                                          }
+                                        }
+                                      }
+                                    ],
+                                    "ignoredDrillDownHierarchies": [
+                                      {
+                                        "type": "dateHierarchyReference",
+                                        "dateHierarchyTemplate": "default",
+                                        "dateDatasetAttribute": {
+                                          "identifier": {
+                                            "type": "attribute",
+                                            "id": "date.week"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "attributeHierarchyReference",
+                                        "attributeHierarchy": "72a9b29c-d982-4a9d-b226-ebcd060801dc",
+                                        "attribute": {
+                                          "identifier": {
+                                            "type": "attribute",
+                                            "id": "date.week"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "attributeHierarchyReference",
+                                        "attributeHierarchy": "c26bc638-4c0e-4729-90ee-142530f882d1",
+                                        "attribute": {
+                                          "identifier": {
+                                            "type": "attribute",
+                                            "id": "date.week"
+                                          }
+                                        }
+                                      }
+                                    ],
                                     "drillDownIntersectionIgnoredAttributes": []
                                   }
                                 }
@@ -5837,7 +6709,23 @@
                                         "target": {
                                           "identifier": {
                                             "type": "visualizationObject",
-                                            "id": "order_details"
+                                            "id": "completed_vs_canceled_orders_trend"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "eb334cab51954b9f83184eead11308bc"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "drillToInsight",
+                                        "transition": "pop-up",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "visualizationObject",
+                                            "id": "key_metrics_by_week"
                                           }
                                         },
                                         "origin": {
@@ -5887,8 +6775,104 @@
                                       }
                                     },
                                     "properties": {},
-                                    "drills": [],
-                                    "ignoredDrillDownHierarchies": [],
+                                    "drills": [
+                                      {
+                                        "type": "drillToInsight",
+                                        "transition": "pop-up",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "visualizationObject",
+                                            "id": "key_metrics_by_day"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "m1"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "drillToInsight",
+                                        "transition": "pop-up",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "visualizationObject",
+                                            "id": "key_metrics_by_day"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "m2"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "drillToInsight",
+                                        "transition": "pop-up",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "visualizationObject",
+                                            "id": "daily_profile_net_orders"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "m1"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "drillToInsight",
+                                        "transition": "pop-up",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "visualizationObject",
+                                            "id": "daily_profile_net_orders"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "m2"
+                                          }
+                                        }
+                                      }
+                                    ],
+                                    "ignoredDrillDownHierarchies": [
+                                      {
+                                        "type": "dateHierarchyReference",
+                                        "dateHierarchyTemplate": "default",
+                                        "dateDatasetAttribute": {
+                                          "identifier": {
+                                            "type": "attribute",
+                                            "id": "date.week"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "attributeHierarchyReference",
+                                        "attributeHierarchy": "72a9b29c-d982-4a9d-b226-ebcd060801dc",
+                                        "attribute": {
+                                          "identifier": {
+                                            "type": "attribute",
+                                            "id": "date.week"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "attributeHierarchyReference",
+                                        "attributeHierarchy": "c26bc638-4c0e-4729-90ee-142530f882d1",
+                                        "attribute": {
+                                          "identifier": {
+                                            "type": "attribute",
+                                            "id": "date.week"
+                                          }
+                                        }
+                                      }
+                                    ],
                                     "drillDownIntersectionIgnoredAttributes": []
                                   }
                                 }
@@ -5961,7 +6945,23 @@
                                         "target": {
                                           "identifier": {
                                             "type": "visualizationObject",
-                                            "id": "top_products_by_gross_profit"
+                                            "id": "key_metrics_by_week"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "e406fb1d6f5c472687b65b28eac4a4cb"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "drillToDashboard",
+                                        "transition": "in-place",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "analyticalDashboard",
+                                            "id": "sales"
                                           }
                                         },
                                         "origin": {
@@ -6011,8 +7011,104 @@
                                       }
                                     },
                                     "properties": {},
-                                    "drills": [],
-                                    "ignoredDrillDownHierarchies": [],
+                                    "drills": [
+                                      {
+                                        "type": "drillToInsight",
+                                        "transition": "pop-up",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "visualizationObject",
+                                            "id": "key_metrics_by_day"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "m1"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "drillToInsight",
+                                        "transition": "pop-up",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "visualizationObject",
+                                            "id": "key_metrics_by_day"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "m2"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "drillToInsight",
+                                        "transition": "pop-up",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "visualizationObject",
+                                            "id": "daily_profile_gross_profit"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "m1"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "drillToInsight",
+                                        "transition": "pop-up",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "visualizationObject",
+                                            "id": "daily_profile_gross_profit"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "m2"
+                                          }
+                                        }
+                                      }
+                                    ],
+                                    "ignoredDrillDownHierarchies": [
+                                      {
+                                        "type": "dateHierarchyReference",
+                                        "dateHierarchyTemplate": "default",
+                                        "dateDatasetAttribute": {
+                                          "identifier": {
+                                            "type": "attribute",
+                                            "id": "date.week"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "attributeHierarchyReference",
+                                        "attributeHierarchy": "72a9b29c-d982-4a9d-b226-ebcd060801dc",
+                                        "attribute": {
+                                          "identifier": {
+                                            "type": "attribute",
+                                            "id": "date.week"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "attributeHierarchyReference",
+                                        "attributeHierarchy": "c26bc638-4c0e-4729-90ee-142530f882d1",
+                                        "attribute": {
+                                          "identifier": {
+                                            "type": "attribute",
+                                            "id": "date.week"
+                                          }
+                                        }
+                                      }
+                                    ],
                                     "drillDownIntersectionIgnoredAttributes": []
                                   }
                                 }
@@ -6135,8 +7231,104 @@
                                       }
                                     },
                                     "properties": {},
-                                    "drills": [],
-                                    "ignoredDrillDownHierarchies": [],
+                                    "drills": [
+                                      {
+                                        "type": "drillToInsight",
+                                        "transition": "pop-up",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "visualizationObject",
+                                            "id": "key_metrics_by_day"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "m1"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "drillToInsight",
+                                        "transition": "pop-up",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "visualizationObject",
+                                            "id": "key_metrics_by_day"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "m2"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "drillToInsight",
+                                        "transition": "pop-up",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "visualizationObject",
+                                            "id": "daily_profile_arpu"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "m1"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "drillToInsight",
+                                        "transition": "pop-up",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "visualizationObject",
+                                            "id": "daily_profile_arpu"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "m2"
+                                          }
+                                        }
+                                      }
+                                    ],
+                                    "ignoredDrillDownHierarchies": [
+                                      {
+                                        "type": "dateHierarchyReference",
+                                        "dateHierarchyTemplate": "default",
+                                        "dateDatasetAttribute": {
+                                          "identifier": {
+                                            "type": "attribute",
+                                            "id": "date.week"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "attributeHierarchyReference",
+                                        "attributeHierarchy": "72a9b29c-d982-4a9d-b226-ebcd060801dc",
+                                        "attribute": {
+                                          "identifier": {
+                                            "type": "attribute",
+                                            "id": "date.week"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "attributeHierarchyReference",
+                                        "attributeHierarchy": "c26bc638-4c0e-4729-90ee-142530f882d1",
+                                        "attribute": {
+                                          "identifier": {
+                                            "type": "attribute",
+                                            "id": "date.week"
+                                          }
+                                        }
+                                      }
+                                    ],
                                     "drillDownIntersectionIgnoredAttributes": []
                                   }
                                 }
@@ -6786,7 +7978,7 @@
                                         "target": {
                                           "identifier": {
                                             "type": "visualizationObject",
-                                            "id": "overall_revenue_forecast"
+                                            "id": "sales_details"
                                           }
                                         },
                                         "origin": {
@@ -6836,8 +8028,104 @@
                                       }
                                     },
                                     "properties": {},
-                                    "drills": [],
-                                    "ignoredDrillDownHierarchies": [],
+                                    "drills": [
+                                      {
+                                        "type": "drillToInsight",
+                                        "transition": "pop-up",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "visualizationObject",
+                                            "id": "key_metrics_by_day"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "m1"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "drillToInsight",
+                                        "transition": "pop-up",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "visualizationObject",
+                                            "id": "key_metrics_by_day"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "m2"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "drillToInsight",
+                                        "transition": "pop-up",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "visualizationObject",
+                                            "id": "daily_profile_net_sales"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "m1"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "drillToInsight",
+                                        "transition": "pop-up",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "visualizationObject",
+                                            "id": "daily_profile_net_sales"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "m2"
+                                          }
+                                        }
+                                      }
+                                    ],
+                                    "ignoredDrillDownHierarchies": [
+                                      {
+                                        "type": "dateHierarchyReference",
+                                        "dateHierarchyTemplate": "default",
+                                        "dateDatasetAttribute": {
+                                          "identifier": {
+                                            "type": "attribute",
+                                            "id": "date.week"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "attributeHierarchyReference",
+                                        "attributeHierarchy": "72a9b29c-d982-4a9d-b226-ebcd060801dc",
+                                        "attribute": {
+                                          "identifier": {
+                                            "type": "attribute",
+                                            "id": "date.week"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "attributeHierarchyReference",
+                                        "attributeHierarchy": "c26bc638-4c0e-4729-90ee-142530f882d1",
+                                        "attribute": {
+                                          "identifier": {
+                                            "type": "attribute",
+                                            "id": "date.week"
+                                          }
+                                        }
+                                      }
+                                    ],
                                     "drillDownIntersectionIgnoredAttributes": []
                                   }
                                 }
@@ -6910,7 +8198,23 @@
                                         "target": {
                                           "identifier": {
                                             "type": "visualizationObject",
-                                            "id": "order_details"
+                                            "id": "completed_vs_canceled_orders_trend"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "eb334cab51954b9f83184eead11308bc"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "drillToInsight",
+                                        "transition": "pop-up",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "visualizationObject",
+                                            "id": "key_metrics_by_week"
                                           }
                                         },
                                         "origin": {
@@ -6960,8 +8264,104 @@
                                       }
                                     },
                                     "properties": {},
-                                    "drills": [],
-                                    "ignoredDrillDownHierarchies": [],
+                                    "drills": [
+                                      {
+                                        "type": "drillToInsight",
+                                        "transition": "pop-up",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "visualizationObject",
+                                            "id": "key_metrics_by_day"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "m1"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "drillToInsight",
+                                        "transition": "pop-up",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "visualizationObject",
+                                            "id": "key_metrics_by_day"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "m2"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "drillToInsight",
+                                        "transition": "pop-up",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "visualizationObject",
+                                            "id": "daily_profile_net_orders"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "m1"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "drillToInsight",
+                                        "transition": "pop-up",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "visualizationObject",
+                                            "id": "daily_profile_net_orders"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "m2"
+                                          }
+                                        }
+                                      }
+                                    ],
+                                    "ignoredDrillDownHierarchies": [
+                                      {
+                                        "type": "dateHierarchyReference",
+                                        "dateHierarchyTemplate": "default",
+                                        "dateDatasetAttribute": {
+                                          "identifier": {
+                                            "type": "attribute",
+                                            "id": "date.week"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "attributeHierarchyReference",
+                                        "attributeHierarchy": "72a9b29c-d982-4a9d-b226-ebcd060801dc",
+                                        "attribute": {
+                                          "identifier": {
+                                            "type": "attribute",
+                                            "id": "date.week"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "attributeHierarchyReference",
+                                        "attributeHierarchy": "c26bc638-4c0e-4729-90ee-142530f882d1",
+                                        "attribute": {
+                                          "identifier": {
+                                            "type": "attribute",
+                                            "id": "date.week"
+                                          }
+                                        }
+                                      }
+                                    ],
                                     "drillDownIntersectionIgnoredAttributes": []
                                   }
                                 }
@@ -7034,7 +8434,23 @@
                                         "target": {
                                           "identifier": {
                                             "type": "visualizationObject",
-                                            "id": "top_products_by_gross_profit"
+                                            "id": "key_metrics_by_week"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "e406fb1d6f5c472687b65b28eac4a4cb"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "drillToDashboard",
+                                        "transition": "in-place",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "analyticalDashboard",
+                                            "id": "sales"
                                           }
                                         },
                                         "origin": {
@@ -7084,8 +8500,104 @@
                                       }
                                     },
                                     "properties": {},
-                                    "drills": [],
-                                    "ignoredDrillDownHierarchies": [],
+                                    "drills": [
+                                      {
+                                        "type": "drillToInsight",
+                                        "transition": "pop-up",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "visualizationObject",
+                                            "id": "key_metrics_by_day"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "m1"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "drillToInsight",
+                                        "transition": "pop-up",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "visualizationObject",
+                                            "id": "key_metrics_by_day"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "m2"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "drillToInsight",
+                                        "transition": "pop-up",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "visualizationObject",
+                                            "id": "daily_profile_gross_profit"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "m1"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "drillToInsight",
+                                        "transition": "pop-up",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "visualizationObject",
+                                            "id": "daily_profile_gross_profit"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "m2"
+                                          }
+                                        }
+                                      }
+                                    ],
+                                    "ignoredDrillDownHierarchies": [
+                                      {
+                                        "type": "dateHierarchyReference",
+                                        "dateHierarchyTemplate": "default",
+                                        "dateDatasetAttribute": {
+                                          "identifier": {
+                                            "type": "attribute",
+                                            "id": "date.week"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "attributeHierarchyReference",
+                                        "attributeHierarchy": "72a9b29c-d982-4a9d-b226-ebcd060801dc",
+                                        "attribute": {
+                                          "identifier": {
+                                            "type": "attribute",
+                                            "id": "date.week"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "attributeHierarchyReference",
+                                        "attributeHierarchy": "c26bc638-4c0e-4729-90ee-142530f882d1",
+                                        "attribute": {
+                                          "identifier": {
+                                            "type": "attribute",
+                                            "id": "date.week"
+                                          }
+                                        }
+                                      }
+                                    ],
                                     "drillDownIntersectionIgnoredAttributes": []
                                   }
                                 }
@@ -7208,8 +8720,104 @@
                                       }
                                     },
                                     "properties": {},
-                                    "drills": [],
-                                    "ignoredDrillDownHierarchies": [],
+                                    "drills": [
+                                      {
+                                        "type": "drillToInsight",
+                                        "transition": "pop-up",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "visualizationObject",
+                                            "id": "key_metrics_by_day"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "m1"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "drillToInsight",
+                                        "transition": "pop-up",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "visualizationObject",
+                                            "id": "key_metrics_by_day"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "m2"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "drillToInsight",
+                                        "transition": "pop-up",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "visualizationObject",
+                                            "id": "daily_profile_arpu"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "m1"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "drillToInsight",
+                                        "transition": "pop-up",
+                                        "target": {
+                                          "identifier": {
+                                            "type": "visualizationObject",
+                                            "id": "daily_profile_arpu"
+                                          }
+                                        },
+                                        "origin": {
+                                          "type": "drillFromMeasure",
+                                          "measure": {
+                                            "localIdentifier": "m2"
+                                          }
+                                        }
+                                      }
+                                    ],
+                                    "ignoredDrillDownHierarchies": [
+                                      {
+                                        "type": "dateHierarchyReference",
+                                        "dateHierarchyTemplate": "default",
+                                        "dateDatasetAttribute": {
+                                          "identifier": {
+                                            "type": "attribute",
+                                            "id": "date.week"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "attributeHierarchyReference",
+                                        "attributeHierarchy": "72a9b29c-d982-4a9d-b226-ebcd060801dc",
+                                        "attribute": {
+                                          "identifier": {
+                                            "type": "attribute",
+                                            "id": "date.week"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "attributeHierarchyReference",
+                                        "attributeHierarchy": "c26bc638-4c0e-4729-90ee-142530f882d1",
+                                        "attribute": {
+                                          "identifier": {
+                                            "type": "attribute",
+                                            "id": "date.week"
+                                          }
+                                        }
+                                      }
+                                    ],
                                     "drillDownIntersectionIgnoredAttributes": []
                                   }
                                 }
@@ -14574,11 +16182,27 @@
       {
         "id": "active_customers_by_location_geo",
         "title": "Active Customers by Location (Map)",
-        "description": "Map of active customers and orders by location, split by country.",
+        "description": "Map of customer cities: point size shows active customers, colour shows orders, split by country.",
         "content": {
           "version": "2",
           "visualizationUrl": "local:pushpin",
           "buckets": [
+            {
+              "localIdentifier": "location",
+              "items": [
+                {
+                  "attribute": {
+                    "localIdentifier": "b3c1e0a4d2f94e6c8a7b5d9e1f2a3c4d",
+                    "displayForm": {
+                      "identifier": {
+                        "type": "label",
+                        "id": "geo__customer_city__city_pushpin_latitude"
+                      }
+                    }
+                  }
+                }
+              ]
+            },
             {
               "localIdentifier": "size",
               "items": [
@@ -14648,13 +16272,12 @@
                 "enabled": true,
                 "position": "bottom"
               },
-              "tooltipText": "customer_city",
               "basemap": "standard-dark",
               "points": {
                 "groupNearbyPoints": false
               },
-              "longitude": "",
-              "latitude": ""
+              "longitude": "geo__customer_city__city_pushpin_longitude",
+              "latitude": "geo__customer_city__city_pushpin_latitude"
             }
           }
         },
@@ -23570,6 +25193,916 @@
             }
           }
         ]
+      },
+      {
+        "id": "key_metrics_by_day",
+        "title": "Key Metrics by Day",
+        "description": "Net sales, orders, customers, profit, order value, margin, units and sales per customer for each day, with the total. Opens from a week on the Overview KPI trends and shows the days of that week.",
+        "content": {
+          "version": "2",
+          "visualizationUrl": "local:table",
+          "buckets": [
+            {
+              "localIdentifier": "measures",
+              "items": [
+                {
+                  "measure": {
+                    "title": "Net Sales",
+                    "localIdentifier": "m_net_sales",
+                    "definition": {
+                      "measureDefinition": {
+                        "item": {
+                          "identifier": {
+                            "type": "metric",
+                            "id": "net_sales"
+                          }
+                        },
+                        "filters": []
+                      }
+                    }
+                  }
+                },
+                {
+                  "measure": {
+                    "title": "Net Orders",
+                    "localIdentifier": "m_net_orders",
+                    "definition": {
+                      "measureDefinition": {
+                        "item": {
+                          "identifier": {
+                            "type": "metric",
+                            "id": "net_orders"
+                          }
+                        },
+                        "filters": []
+                      }
+                    }
+                  }
+                },
+                {
+                  "measure": {
+                    "title": "Active Customers",
+                    "localIdentifier": "m_active_customers",
+                    "definition": {
+                      "measureDefinition": {
+                        "item": {
+                          "identifier": {
+                            "type": "metric",
+                            "id": "active_customers"
+                          }
+                        },
+                        "filters": []
+                      }
+                    }
+                  }
+                },
+                {
+                  "measure": {
+                    "title": "Gross Profit",
+                    "localIdentifier": "m_gross_profit",
+                    "definition": {
+                      "measureDefinition": {
+                        "item": {
+                          "identifier": {
+                            "type": "metric",
+                            "id": "gross_profit"
+                          }
+                        },
+                        "filters": []
+                      }
+                    }
+                  }
+                },
+                {
+                  "measure": {
+                    "title": "Average Order Value",
+                    "localIdentifier": "m_average_order_value",
+                    "definition": {
+                      "measureDefinition": {
+                        "item": {
+                          "identifier": {
+                            "type": "metric",
+                            "id": "average_order_value"
+                          }
+                        },
+                        "filters": []
+                      }
+                    }
+                  }
+                },
+                {
+                  "measure": {
+                    "title": "Gross Margin",
+                    "localIdentifier": "m_gross_margin",
+                    "definition": {
+                      "measureDefinition": {
+                        "item": {
+                          "identifier": {
+                            "type": "metric",
+                            "id": "gross_profit_margin"
+                          }
+                        },
+                        "filters": []
+                      }
+                    }
+                  }
+                },
+                {
+                  "measure": {
+                    "title": "Units Sold",
+                    "localIdentifier": "m_units_sold",
+                    "definition": {
+                      "measureDefinition": {
+                        "item": {
+                          "identifier": {
+                            "type": "metric",
+                            "id": "products_sold"
+                          }
+                        },
+                        "filters": []
+                      }
+                    }
+                  }
+                },
+                {
+                  "measure": {
+                    "title": "Average Sales per Customer",
+                    "localIdentifier": "m_average_sales_per_customer",
+                    "definition": {
+                      "measureDefinition": {
+                        "item": {
+                          "identifier": {
+                            "type": "metric",
+                            "id": "arpu"
+                          }
+                        },
+                        "filters": []
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "localIdentifier": "attribute",
+              "items": [
+                {
+                  "attribute": {
+                    "localIdentifier": "a_day",
+                    "alias": "Day",
+                    "displayForm": {
+                      "identifier": {
+                        "type": "label",
+                        "id": "date.day"
+                      }
+                    }
+                  }
+                },
+                {
+                  "attribute": {
+                    "localIdentifier": "a_weekday",
+                    "alias": "Weekday",
+                    "displayForm": {
+                      "identifier": {
+                        "type": "label",
+                        "id": "date.dayOfWeek"
+                      }
+                    }
+                  }
+                }
+              ],
+              "totals": [
+                {
+                  "type": "nat",
+                  "measureIdentifier": "m_net_sales",
+                  "attributeIdentifier": "a_day"
+                },
+                {
+                  "type": "nat",
+                  "measureIdentifier": "m_net_orders",
+                  "attributeIdentifier": "a_day"
+                },
+                {
+                  "type": "nat",
+                  "measureIdentifier": "m_active_customers",
+                  "attributeIdentifier": "a_day"
+                },
+                {
+                  "type": "nat",
+                  "measureIdentifier": "m_gross_profit",
+                  "attributeIdentifier": "a_day"
+                },
+                {
+                  "type": "nat",
+                  "measureIdentifier": "m_average_order_value",
+                  "attributeIdentifier": "a_day"
+                },
+                {
+                  "type": "nat",
+                  "measureIdentifier": "m_gross_margin",
+                  "attributeIdentifier": "a_day"
+                },
+                {
+                  "type": "nat",
+                  "measureIdentifier": "m_units_sold",
+                  "attributeIdentifier": "a_day"
+                },
+                {
+                  "type": "nat",
+                  "measureIdentifier": "m_average_sales_per_customer",
+                  "attributeIdentifier": "a_day"
+                }
+              ]
+            }
+          ],
+          "sorts": [
+            {
+              "attributeSortItem": {
+                "attributeIdentifier": "a_day",
+                "direction": "asc"
+              }
+            }
+          ],
+          "filters": [],
+          "properties": {}
+        },
+        "permissions": [
+          {
+            "name": "VIEW",
+            "assigneeRule": {
+              "type": "allWorkspaceUsers"
+            }
+          }
+        ]
+      },
+      {
+        "id": "key_metrics_by_week",
+        "title": "Key Metrics by Week",
+        "description": "Net sales, orders, customers, profit, order value, margin, units and sales per customer for each week of the selected period, with the period total.",
+        "content": {
+          "version": "2",
+          "visualizationUrl": "local:table",
+          "buckets": [
+            {
+              "localIdentifier": "measures",
+              "items": [
+                {
+                  "measure": {
+                    "title": "Net Sales",
+                    "localIdentifier": "m_net_sales",
+                    "definition": {
+                      "measureDefinition": {
+                        "item": {
+                          "identifier": {
+                            "type": "metric",
+                            "id": "net_sales"
+                          }
+                        },
+                        "filters": []
+                      }
+                    }
+                  }
+                },
+                {
+                  "measure": {
+                    "title": "Net Orders",
+                    "localIdentifier": "m_net_orders",
+                    "definition": {
+                      "measureDefinition": {
+                        "item": {
+                          "identifier": {
+                            "type": "metric",
+                            "id": "net_orders"
+                          }
+                        },
+                        "filters": []
+                      }
+                    }
+                  }
+                },
+                {
+                  "measure": {
+                    "title": "Active Customers",
+                    "localIdentifier": "m_active_customers",
+                    "definition": {
+                      "measureDefinition": {
+                        "item": {
+                          "identifier": {
+                            "type": "metric",
+                            "id": "active_customers"
+                          }
+                        },
+                        "filters": []
+                      }
+                    }
+                  }
+                },
+                {
+                  "measure": {
+                    "title": "Gross Profit",
+                    "localIdentifier": "m_gross_profit",
+                    "definition": {
+                      "measureDefinition": {
+                        "item": {
+                          "identifier": {
+                            "type": "metric",
+                            "id": "gross_profit"
+                          }
+                        },
+                        "filters": []
+                      }
+                    }
+                  }
+                },
+                {
+                  "measure": {
+                    "title": "Average Order Value",
+                    "localIdentifier": "m_average_order_value",
+                    "definition": {
+                      "measureDefinition": {
+                        "item": {
+                          "identifier": {
+                            "type": "metric",
+                            "id": "average_order_value"
+                          }
+                        },
+                        "filters": []
+                      }
+                    }
+                  }
+                },
+                {
+                  "measure": {
+                    "title": "Gross Margin",
+                    "localIdentifier": "m_gross_margin",
+                    "definition": {
+                      "measureDefinition": {
+                        "item": {
+                          "identifier": {
+                            "type": "metric",
+                            "id": "gross_profit_margin"
+                          }
+                        },
+                        "filters": []
+                      }
+                    }
+                  }
+                },
+                {
+                  "measure": {
+                    "title": "Units Sold",
+                    "localIdentifier": "m_units_sold",
+                    "definition": {
+                      "measureDefinition": {
+                        "item": {
+                          "identifier": {
+                            "type": "metric",
+                            "id": "products_sold"
+                          }
+                        },
+                        "filters": []
+                      }
+                    }
+                  }
+                },
+                {
+                  "measure": {
+                    "title": "Average Sales per Customer",
+                    "localIdentifier": "m_average_sales_per_customer",
+                    "definition": {
+                      "measureDefinition": {
+                        "item": {
+                          "identifier": {
+                            "type": "metric",
+                            "id": "arpu"
+                          }
+                        },
+                        "filters": []
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "localIdentifier": "attribute",
+              "items": [
+                {
+                  "attribute": {
+                    "localIdentifier": "a_week",
+                    "alias": "Week",
+                    "displayForm": {
+                      "identifier": {
+                        "type": "label",
+                        "id": "date.week"
+                      }
+                    }
+                  }
+                }
+              ],
+              "totals": [
+                {
+                  "type": "nat",
+                  "measureIdentifier": "m_net_sales",
+                  "attributeIdentifier": "a_week"
+                },
+                {
+                  "type": "nat",
+                  "measureIdentifier": "m_net_orders",
+                  "attributeIdentifier": "a_week"
+                },
+                {
+                  "type": "nat",
+                  "measureIdentifier": "m_active_customers",
+                  "attributeIdentifier": "a_week"
+                },
+                {
+                  "type": "nat",
+                  "measureIdentifier": "m_gross_profit",
+                  "attributeIdentifier": "a_week"
+                },
+                {
+                  "type": "nat",
+                  "measureIdentifier": "m_average_order_value",
+                  "attributeIdentifier": "a_week"
+                },
+                {
+                  "type": "nat",
+                  "measureIdentifier": "m_gross_margin",
+                  "attributeIdentifier": "a_week"
+                },
+                {
+                  "type": "nat",
+                  "measureIdentifier": "m_units_sold",
+                  "attributeIdentifier": "a_week"
+                },
+                {
+                  "type": "nat",
+                  "measureIdentifier": "m_average_sales_per_customer",
+                  "attributeIdentifier": "a_week"
+                }
+              ]
+            }
+          ],
+          "sorts": [
+            {
+              "attributeSortItem": {
+                "attributeIdentifier": "a_week",
+                "direction": "asc"
+              }
+            }
+          ],
+          "filters": [],
+          "properties": {}
+        },
+        "permissions": [
+          {
+            "name": "VIEW",
+            "assigneeRule": {
+              "type": "allWorkspaceUsers"
+            }
+          }
+        ]
+      },
+      {
+        "id": "daily_profile_net_sales",
+        "title": "Net Sales: Daily Profile for the Week",
+        "description": "Net Sales for each weekday, Monday to Sunday. Opens from a week on the Net Sales trend on the Overview dashboard.",
+        "content": {
+          "version": "2",
+          "visualizationUrl": "local:line",
+          "buckets": [
+            {
+              "localIdentifier": "measures",
+              "items": [
+                {
+                  "measure": {
+                    "title": "Net Sales",
+                    "localIdentifier": "m1",
+                    "definition": {
+                      "measureDefinition": {
+                        "item": {
+                          "identifier": {
+                            "type": "metric",
+                            "id": "net_sales"
+                          }
+                        },
+                        "filters": []
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "localIdentifier": "trend",
+              "items": [
+                {
+                  "attribute": {
+                    "alias": "Weekday",
+                    "localIdentifier": "a1",
+                    "displayForm": {
+                      "identifier": {
+                        "type": "label",
+                        "id": "date.dayOfWeek"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "filters": [],
+          "properties": {
+            "controls": {
+              "legend": {
+                "enabled": false
+              },
+              "dataLabels": {
+                "visible": true
+              },
+              "xaxis": {
+                "name": {
+                  "visible": false
+                }
+              },
+              "yaxis": {
+                "name": {
+                  "visible": false
+                }
+              },
+              "colorMapping": [
+                {
+                  "id": "m1",
+                  "color": {
+                    "type": "guid",
+                    "value": "01"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "permissions": [
+          {
+            "name": "VIEW",
+            "assigneeRule": {
+              "type": "allWorkspaceUsers"
+            }
+          }
+        ]
+      },
+      {
+        "id": "daily_profile_net_orders",
+        "title": "Net Orders: Daily Profile for the Week",
+        "description": "Net Orders for each weekday, Monday to Sunday. Opens from a week on the Net Orders trend on the Overview dashboard.",
+        "content": {
+          "version": "2",
+          "visualizationUrl": "local:line",
+          "buckets": [
+            {
+              "localIdentifier": "measures",
+              "items": [
+                {
+                  "measure": {
+                    "title": "Net Orders",
+                    "localIdentifier": "m1",
+                    "definition": {
+                      "measureDefinition": {
+                        "item": {
+                          "identifier": {
+                            "type": "metric",
+                            "id": "net_orders"
+                          }
+                        },
+                        "filters": []
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "localIdentifier": "trend",
+              "items": [
+                {
+                  "attribute": {
+                    "alias": "Weekday",
+                    "localIdentifier": "a1",
+                    "displayForm": {
+                      "identifier": {
+                        "type": "label",
+                        "id": "date.dayOfWeek"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "filters": [],
+          "properties": {
+            "controls": {
+              "legend": {
+                "enabled": false
+              },
+              "dataLabels": {
+                "visible": true
+              },
+              "xaxis": {
+                "name": {
+                  "visible": false
+                }
+              },
+              "yaxis": {
+                "name": {
+                  "visible": false
+                }
+              },
+              "colorMapping": [
+                {
+                  "id": "m1",
+                  "color": {
+                    "type": "guid",
+                    "value": "01"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "permissions": [
+          {
+            "name": "VIEW",
+            "assigneeRule": {
+              "type": "allWorkspaceUsers"
+            }
+          }
+        ]
+      },
+      {
+        "id": "daily_profile_active_customers",
+        "title": "Active Customers: Daily Profile for the Week",
+        "description": "Active Customers for each weekday, Monday to Sunday. Opens from a week on the Active Customers trend on the Overview dashboard.",
+        "content": {
+          "version": "2",
+          "visualizationUrl": "local:line",
+          "buckets": [
+            {
+              "localIdentifier": "measures",
+              "items": [
+                {
+                  "measure": {
+                    "title": "Active Customers",
+                    "localIdentifier": "m1",
+                    "definition": {
+                      "measureDefinition": {
+                        "item": {
+                          "identifier": {
+                            "type": "metric",
+                            "id": "active_customers"
+                          }
+                        },
+                        "filters": []
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "localIdentifier": "trend",
+              "items": [
+                {
+                  "attribute": {
+                    "alias": "Weekday",
+                    "localIdentifier": "a1",
+                    "displayForm": {
+                      "identifier": {
+                        "type": "label",
+                        "id": "date.dayOfWeek"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "filters": [],
+          "properties": {
+            "controls": {
+              "legend": {
+                "enabled": false
+              },
+              "dataLabels": {
+                "visible": true
+              },
+              "xaxis": {
+                "name": {
+                  "visible": false
+                }
+              },
+              "yaxis": {
+                "name": {
+                  "visible": false
+                }
+              },
+              "colorMapping": [
+                {
+                  "id": "m1",
+                  "color": {
+                    "type": "guid",
+                    "value": "01"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "permissions": [
+          {
+            "name": "VIEW",
+            "assigneeRule": {
+              "type": "allWorkspaceUsers"
+            }
+          }
+        ]
+      },
+      {
+        "id": "daily_profile_gross_profit",
+        "title": "Gross Profit: Daily Profile for the Week",
+        "description": "Gross Profit for each weekday, Monday to Sunday. Opens from a week on the Gross Profit trend on the Overview dashboard.",
+        "content": {
+          "version": "2",
+          "visualizationUrl": "local:line",
+          "buckets": [
+            {
+              "localIdentifier": "measures",
+              "items": [
+                {
+                  "measure": {
+                    "title": "Gross Profit",
+                    "localIdentifier": "m1",
+                    "definition": {
+                      "measureDefinition": {
+                        "item": {
+                          "identifier": {
+                            "type": "metric",
+                            "id": "gross_profit"
+                          }
+                        },
+                        "filters": []
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "localIdentifier": "trend",
+              "items": [
+                {
+                  "attribute": {
+                    "alias": "Weekday",
+                    "localIdentifier": "a1",
+                    "displayForm": {
+                      "identifier": {
+                        "type": "label",
+                        "id": "date.dayOfWeek"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "filters": [],
+          "properties": {
+            "controls": {
+              "legend": {
+                "enabled": false
+              },
+              "dataLabels": {
+                "visible": true
+              },
+              "xaxis": {
+                "name": {
+                  "visible": false
+                }
+              },
+              "yaxis": {
+                "name": {
+                  "visible": false
+                }
+              },
+              "colorMapping": [
+                {
+                  "id": "m1",
+                  "color": {
+                    "type": "guid",
+                    "value": "01"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "permissions": [
+          {
+            "name": "VIEW",
+            "assigneeRule": {
+              "type": "allWorkspaceUsers"
+            }
+          }
+        ]
+      },
+      {
+        "id": "daily_profile_arpu",
+        "title": "Average Sales per Customer: Daily Profile for the Week",
+        "description": "Average Sales per Customer for each weekday, Monday to Sunday. Opens from a week on the Average Sales per Customer trend on the Overview dashboard.",
+        "content": {
+          "version": "2",
+          "visualizationUrl": "local:line",
+          "buckets": [
+            {
+              "localIdentifier": "measures",
+              "items": [
+                {
+                  "measure": {
+                    "title": "Average Sales per Customer",
+                    "localIdentifier": "m1",
+                    "definition": {
+                      "measureDefinition": {
+                        "item": {
+                          "identifier": {
+                            "type": "metric",
+                            "id": "arpu"
+                          }
+                        },
+                        "filters": []
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "localIdentifier": "trend",
+              "items": [
+                {
+                  "attribute": {
+                    "alias": "Weekday",
+                    "localIdentifier": "a1",
+                    "displayForm": {
+                      "identifier": {
+                        "type": "label",
+                        "id": "date.dayOfWeek"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "filters": [],
+          "properties": {
+            "controls": {
+              "legend": {
+                "enabled": false
+              },
+              "dataLabels": {
+                "visible": true
+              },
+              "xaxis": {
+                "name": {
+                  "visible": false
+                }
+              },
+              "yaxis": {
+                "name": {
+                  "visible": false
+                }
+              },
+              "colorMapping": [
+                {
+                  "id": "m1",
+                  "color": {
+                    "type": "guid",
+                    "value": "01"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "permissions": [
+          {
+            "name": "VIEW",
+            "assigneeRule": {
+              "type": "allWorkspaceUsers"
+            }
+          }
+        ]
       }
     ],
     "dashboardPlugins": [],
@@ -23681,8 +26214,8 @@
       },
       {
         "id": "c26bc638-4c0e-4729-90ee-142530f882d1",
-        "title": "Week Drill-Down",
-        "description": "Drill from a week to its days.",
+        "title": "Daily Profile for the Week",
+        "description": "Drill from a week to its weekdays (Monday to Sunday): the daily profile of that week.",
         "content": {
           "attributes": [
             {
@@ -23694,7 +26227,7 @@
             {
               "identifier": {
                 "type": "attribute",
-                "id": "date.day"
+                "id": "date.dayOfWeek"
               }
             }
           ]

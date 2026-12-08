@@ -9,10 +9,11 @@ type: geo_chart
 id: active_customers_by_location_geo
 
 title: Active Customers by Location (Map)
-description: Map of active customers and orders by location, split by country.
+description: "Map of customer cities: point size shows active customers, colour shows orders, split by country."
 
 query:
   fields:
+    b3c1e0a4d2f94e6c8a7b5d9e1f2a3c4d: attribute/customer_city
     42e90cf4e6574301ac06d8cb16615b76: metric/active_customers
     86757639074245439e81fd5ec3fb7ddf: metric/number_of_orders
     e8301d83bae844fb97c405926c086628: label/customer_country
@@ -21,11 +22,13 @@ metrics:
   - 42e90cf4e6574301ac06d8cb16615b76
   - 86757639074245439e81fd5ec3fb7ddf
 
+view_by:
+  - b3c1e0a4d2f94e6c8a7b5d9e1f2a3c4d
+
 segment_by:
   - e8301d83bae844fb97c405926c086628
 
 config:
   legend_position: bottom
-  tooltip_text: customer_city
   basemap: standard-dark
   group_nearby_points: false

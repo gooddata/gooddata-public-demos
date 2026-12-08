@@ -7,9 +7,9 @@
 type: attribute_hierarchy
 id: c26bc638-4c0e-4729-90ee-142530f882d1
 
-title: Week Drill-Down
-description: Drill from a week to its days.
+title: Daily Profile for the Week
+description: "Drill from a week to its weekdays (Monday to Sunday): the daily profile of that week."
 
 attributes:
   - attribute/date.week
-  - attribute/date.day
+  - attribute/date.dayOfWeek

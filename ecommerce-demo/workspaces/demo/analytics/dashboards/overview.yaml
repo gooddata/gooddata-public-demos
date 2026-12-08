@@ -74,6 +74,22 @@ tabs:
                     columns: 3
                     rows: 5
                     date: date
+                    interactions:
+                      - click_on: m1
+                        open_visualization: key_metrics_by_day
+                      - click_on: m2
+                        open_visualization: key_metrics_by_day
+                      - click_on: m1
+                        open_visualization: daily_profile_net_sales
+                      - click_on: m2
+                        open_visualization: daily_profile_net_sales
+                    ignored_drill_downs:
+                      - template: default
+                        on: attribute/date.week
+                      - hierarchy: 72a9b29c-d982-4a9d-b226-ebcd060801dc
+                        on: attribute/date.week
+                      - hierarchy: c26bc638-4c0e-4729-90ee-142530f882d1
+                        on: attribute/date.week
           - container: kpi_overview_1
             columns: 3
             rows: 14
@@ -92,7 +108,7 @@ tabs:
                       - click_on: eb334cab51954b9f83184eead11308bc
                         open_visualization: completed_vs_canceled_orders_trend
                       - click_on: eb334cab51954b9f83184eead11308bc
-                        open_visualization: 7a462dd9-dccf-486e-8269-4001fd69553e
+                        open_visualization: key_metrics_by_week
                   - id: kpi_overview_1_trend
                     visualization: spark_net_orders
                     title: false
@@ -100,6 +116,22 @@ tabs:
                     columns: 3
                     rows: 5
                     date: date
+                    interactions:
+                      - click_on: m1
+                        open_visualization: key_metrics_by_day
+                      - click_on: m2
+                        open_visualization: key_metrics_by_day
+                      - click_on: m1
+                        open_visualization: daily_profile_net_orders
+                      - click_on: m2
+                        open_visualization: daily_profile_net_orders
+                    ignored_drill_downs:
+                      - template: default
+                        on: attribute/date.week
+                      - hierarchy: 72a9b29c-d982-4a9d-b226-ebcd060801dc
+                        on: attribute/date.week
+                      - hierarchy: c26bc638-4c0e-4729-90ee-142530f882d1
+                        on: attribute/date.week
           - container: kpi_overview_2
             columns: 3
             rows: 14
@@ -126,6 +158,22 @@ tabs:
                     columns: 3
                     rows: 5
                     date: date
+                    interactions:
+                      - click_on: m1
+                        open_visualization: key_metrics_by_day
+                      - click_on: m2
+                        open_visualization: key_metrics_by_day
+                      - click_on: m1
+                        open_visualization: daily_profile_active_customers
+                      - click_on: m2
+                        open_visualization: daily_profile_active_customers
+                    ignored_drill_downs:
+                      - template: default
+                        on: attribute/date.week
+                      - hierarchy: 72a9b29c-d982-4a9d-b226-ebcd060801dc
+                        on: attribute/date.week
+                      - hierarchy: c26bc638-4c0e-4729-90ee-142530f882d1
+                        on: attribute/date.week
           - container: kpi_overview_3
             columns: 3
             rows: 14
@@ -142,7 +190,7 @@ tabs:
                     date: date
                     interactions:
                       - click_on: e406fb1d6f5c472687b65b28eac4a4cb
-                        open_visualization: gross_profit_trend
+                        open_visualization: key_metrics_by_week
                       - click_on: e406fb1d6f5c472687b65b28eac4a4cb
                         open_dashboard: sales
                   - id: kpi_overview_3_trend
@@ -152,6 +200,22 @@ tabs:
                     columns: 3
                     rows: 5
                     date: date
+                    interactions:
+                      - click_on: m1
+                        open_visualization: key_metrics_by_day
+                      - click_on: m2
+                        open_visualization: key_metrics_by_day
+                      - click_on: m1
+                        open_visualization: daily_profile_gross_profit
+                      - click_on: m2
+                        open_visualization: daily_profile_gross_profit
+                    ignored_drill_downs:
+                      - template: default
+                        on: attribute/date.week
+                      - hierarchy: 72a9b29c-d982-4a9d-b226-ebcd060801dc
+                        on: attribute/date.week
+                      - hierarchy: c26bc638-4c0e-4729-90ee-142530f882d1
+                        on: attribute/date.week
       - title: Customer and Sales Insights
         description: High-level view of where orders originate, how sales and order volumes evolve over time, and the performance of customer segments and fulfillment stages.
         widgets:
@@ -417,7 +481,7 @@ tabs:
                     date: date
                     interactions:
                       - click_on: 759c22e84d114c55aa40707b16d79d1d
-                        open_visualization: overall_revenue_forecast
+                        open_visualization: sales_details
                   - id: kpi_us_tab_0_trend
                     visualization: spark_net_sales
                     title: false
@@ -425,6 +489,22 @@ tabs:
                     columns: 3
                     rows: 5
                     date: date
+                    interactions:
+                      - click_on: m1
+                        open_visualization: key_metrics_by_day
+                      - click_on: m2
+                        open_visualization: key_metrics_by_day
+                      - click_on: m1
+                        open_visualization: daily_profile_net_sales
+                      - click_on: m2
+                        open_visualization: daily_profile_net_sales
+                    ignored_drill_downs:
+                      - template: default
+                        on: attribute/date.week
+                      - hierarchy: 72a9b29c-d982-4a9d-b226-ebcd060801dc
+                        on: attribute/date.week
+                      - hierarchy: c26bc638-4c0e-4729-90ee-142530f882d1
+                        on: attribute/date.week
           - container: kpi_us_tab_1
             columns: 3
             rows: 13
@@ -441,7 +521,9 @@ tabs:
                     date: date
                     interactions:
                       - click_on: eb334cab51954b9f83184eead11308bc
-                        open_visualization: order_details
+                        open_visualization: completed_vs_canceled_orders_trend
+                      - click_on: eb334cab51954b9f83184eead11308bc
+                        open_visualization: key_metrics_by_week
                   - id: kpi_us_tab_1_trend
                     visualization: spark_net_orders
                     title: false
@@ -449,6 +531,22 @@ tabs:
                     columns: 3
                     rows: 5
                     date: date
+                    interactions:
+                      - click_on: m1
+                        open_visualization: key_metrics_by_day
+                      - click_on: m2
+                        open_visualization: key_metrics_by_day
+                      - click_on: m1
+                        open_visualization: daily_profile_net_orders
+                      - click_on: m2
+                        open_visualization: daily_profile_net_orders
+                    ignored_drill_downs:
+                      - template: default
+                        on: attribute/date.week
+                      - hierarchy: 72a9b29c-d982-4a9d-b226-ebcd060801dc
+                        on: attribute/date.week
+                      - hierarchy: c26bc638-4c0e-4729-90ee-142530f882d1
+                        on: attribute/date.week
           - container: kpi_us_tab_2
             columns: 3
             rows: 13
@@ -465,7 +563,9 @@ tabs:
                     date: date
                     interactions:
                       - click_on: e406fb1d6f5c472687b65b28eac4a4cb
-                        open_visualization: top_products_by_gross_profit
+                        open_visualization: key_metrics_by_week
+                      - click_on: e406fb1d6f5c472687b65b28eac4a4cb
+                        open_dashboard: sales
                   - id: kpi_us_tab_2_trend
                     visualization: spark_gross_profit
                     title: false
@@ -473,6 +573,22 @@ tabs:
                     columns: 3
                     rows: 5
                     date: date
+                    interactions:
+                      - click_on: m1
+                        open_visualization: key_metrics_by_day
+                      - click_on: m2
+                        open_visualization: key_metrics_by_day
+                      - click_on: m1
+                        open_visualization: daily_profile_gross_profit
+                      - click_on: m2
+                        open_visualization: daily_profile_gross_profit
+                    ignored_drill_downs:
+                      - template: default
+                        on: attribute/date.week
+                      - hierarchy: 72a9b29c-d982-4a9d-b226-ebcd060801dc
+                        on: attribute/date.week
+                      - hierarchy: c26bc638-4c0e-4729-90ee-142530f882d1
+                        on: attribute/date.week
           - container: kpi_us_tab_3
             columns: 3
             rows: 13
@@ -497,6 +613,22 @@ tabs:
                     columns: 3
                     rows: 5
                     date: date
+                    interactions:
+                      - click_on: m1
+                        open_visualization: key_metrics_by_day
+                      - click_on: m2
+                        open_visualization: key_metrics_by_day
+                      - click_on: m1
+                        open_visualization: daily_profile_arpu
+                      - click_on: m2
+                        open_visualization: daily_profile_arpu
+                    ignored_drill_downs:
+                      - template: default
+                        on: attribute/date.week
+                      - hierarchy: 72a9b29c-d982-4a9d-b226-ebcd060801dc
+                        on: attribute/date.week
+                      - hierarchy: c26bc638-4c0e-4729-90ee-142530f882d1
+                        on: attribute/date.week
       - title: Sales Breakdown
         description: Analyze sales performance in general.
         widgets:
@@ -638,7 +770,7 @@ tabs:
                     date: date
                     interactions:
                       - click_on: 759c22e84d114c55aa40707b16d79d1d
-                        open_visualization: overall_revenue_forecast
+                        open_visualization: sales_details
                   - id: kpi_canada_tab_0_trend
                     visualization: spark_net_sales
                     title: false
@@ -646,6 +778,22 @@ tabs:
                     columns: 3
                     rows: 5
                     date: date
+                    interactions:
+                      - click_on: m1
+                        open_visualization: key_metrics_by_day
+                      - click_on: m2
+                        open_visualization: key_metrics_by_day
+                      - click_on: m1
+                        open_visualization: daily_profile_net_sales
+                      - click_on: m2
+                        open_visualization: daily_profile_net_sales
+                    ignored_drill_downs:
+                      - template: default
+                        on: attribute/date.week
+                      - hierarchy: 72a9b29c-d982-4a9d-b226-ebcd060801dc
+                        on: attribute/date.week
+                      - hierarchy: c26bc638-4c0e-4729-90ee-142530f882d1
+                        on: attribute/date.week
           - container: kpi_canada_tab_1
             columns: 3
             rows: 13
@@ -662,7 +810,9 @@ tabs:
                     date: date
                     interactions:
                       - click_on: eb334cab51954b9f83184eead11308bc
-                        open_visualization: order_details
+                        open_visualization: completed_vs_canceled_orders_trend
+                      - click_on: eb334cab51954b9f83184eead11308bc
+                        open_visualization: key_metrics_by_week
                   - id: kpi_canada_tab_1_trend
                     visualization: spark_net_orders
                     title: false
@@ -670,6 +820,22 @@ tabs:
                     columns: 3
                     rows: 5
                     date: date
+                    interactions:
+                      - click_on: m1
+                        open_visualization: key_metrics_by_day
+                      - click_on: m2
+                        open_visualization: key_metrics_by_day
+                      - click_on: m1
+                        open_visualization: daily_profile_net_orders
+                      - click_on: m2
+                        open_visualization: daily_profile_net_orders
+                    ignored_drill_downs:
+                      - template: default
+                        on: attribute/date.week
+                      - hierarchy: 72a9b29c-d982-4a9d-b226-ebcd060801dc
+                        on: attribute/date.week
+                      - hierarchy: c26bc638-4c0e-4729-90ee-142530f882d1
+                        on: attribute/date.week
           - container: kpi_canada_tab_2
             columns: 3
             rows: 13
@@ -686,7 +852,9 @@ tabs:
                     date: date
                     interactions:
                       - click_on: e406fb1d6f5c472687b65b28eac4a4cb
-                        open_visualization: top_products_by_gross_profit
+                        open_visualization: key_metrics_by_week
+                      - click_on: e406fb1d6f5c472687b65b28eac4a4cb
+                        open_dashboard: sales
                   - id: kpi_canada_tab_2_trend
                     visualization: spark_gross_profit
                     title: false
@@ -694,6 +862,22 @@ tabs:
                     columns: 3
                     rows: 5
                     date: date
+                    interactions:
+                      - click_on: m1
+                        open_visualization: key_metrics_by_day
+                      - click_on: m2
+                        open_visualization: key_metrics_by_day
+                      - click_on: m1
+                        open_visualization: daily_profile_gross_profit
+                      - click_on: m2
+                        open_visualization: daily_profile_gross_profit
+                    ignored_drill_downs:
+                      - template: default
+                        on: attribute/date.week
+                      - hierarchy: 72a9b29c-d982-4a9d-b226-ebcd060801dc
+                        on: attribute/date.week
+                      - hierarchy: c26bc638-4c0e-4729-90ee-142530f882d1
+                        on: attribute/date.week
           - container: kpi_canada_tab_3
             columns: 3
             rows: 13
@@ -718,6 +902,22 @@ tabs:
                     columns: 3
                     rows: 5
                     date: date
+                    interactions:
+                      - click_on: m1
+                        open_visualization: key_metrics_by_day
+                      - click_on: m2
+                        open_visualization: key_metrics_by_day
+                      - click_on: m1
+                        open_visualization: daily_profile_arpu
+                      - click_on: m2
+                        open_visualization: daily_profile_arpu
+                    ignored_drill_downs:
+                      - template: default
+                        on: attribute/date.week
+                      - hierarchy: 72a9b29c-d982-4a9d-b226-ebcd060801dc
+                        on: attribute/date.week
+                      - hierarchy: c26bc638-4c0e-4729-90ee-142530f882d1
+                        on: attribute/date.week
       - title: Sales Breakdown
         description: |+
           Analyze sales performance in general.
