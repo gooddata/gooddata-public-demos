@@ -8,8 +8,8 @@
 type: table
 id: customer_orders_and_sales_details
 
-title: Customer Orders and Sales Details
-description: Displays customer order counts and total sales amounts, organized by country, state, and city, providing detailed insights into customer activity and revenue contributions by region.
+title: Customer Orders and Sales
+description: Orders and order amount per customer, grouped by country, state and city.
 
 query:
   fields:

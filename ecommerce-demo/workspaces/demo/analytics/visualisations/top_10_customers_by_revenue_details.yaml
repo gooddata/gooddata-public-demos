@@ -8,8 +8,8 @@
 type: table
 id: top_10_customers_by_revenue_details
 
-title: Top 10 Customers by Revenue (Details)
-description: Lists the top 10 customers ranked by total sales in the previous quarter, with their orders and the change against the period before.
+title: Top 10 Customers by Sales (Details)
+description: The ten customers with the highest sales, with this period against the previous one for sales and orders.
 
 query:
   fields:

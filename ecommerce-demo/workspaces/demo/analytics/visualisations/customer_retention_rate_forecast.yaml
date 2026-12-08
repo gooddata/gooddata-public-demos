@@ -9,7 +9,7 @@ type: line_chart
 id: customer_retention_rate_forecast
 
 title: Customer Retention Rate Forecast
-description: Line chart of weekly customer retention rate over time with a 6-period forecast. Shows historical retention trend and projected retention for the next six periods. Supports retention rate forecasting, analysis of retention trend and projection, and tracking of customer retention trend over time.
+description: Weekly customer retention rate with a forecast. Close to 100 % in this data set because same-day new customers are rare.
 
 query:
   fields:

@@ -1,0 +1,32 @@
+# A visualization is a visual representation of a user's analytical view of the data.
+# You build visualizations from metrics, attributes, and optionally filters that are combined in a way to visualize a particular aspect of your data.
+# The visualizations are executed over and over as fresh data gets loaded.
+# Interpreting the content of a visualization is up to the user (the consumer of the visualization).
+# Read more about visualisations:
+# https://www.gooddata.com/developers/cloud-native/doc/cloud/create-visualizations/concepts/visualization/
+
+type: line_chart
+id: spark_products_sold
+
+title: "Products Sold: weekly trend"
+description: Small weekly line of Products Sold for the selected period, shown under the Products Sold KPI.
+
+query:
+  fields:
+    m1: metric/products_sold
+    a1: label/date.week
+
+metrics:
+  - m1
+
+view_by:
+  - a1
+
+config:
+  legend_enabled: false
+  grid_enabled: false
+  xaxis_visible: false
+  yaxis_visible: false
+  data_points: false
+  colors:
+    m1: 1

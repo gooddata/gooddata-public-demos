@@ -6,8 +6,8 @@
 type: metric
 id: average_sales
 
-title: Average Orders
-description: Running average of the number of orders over the time grain in context. Supports trend analysis, smoothing of order volume over time, and reporting of average or rolling average orders.
+title: Running Average of Orders
+description: Running average of the number of orders (all statuses) along the time axis; smooths the order trend.
 
 maql: Select runavg({metric/number_of_orders})
 format: "#,##0"

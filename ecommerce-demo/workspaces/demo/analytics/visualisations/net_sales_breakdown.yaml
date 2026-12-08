@@ -9,7 +9,7 @@ type: waterfall_chart
 id: net_sales_breakdown
 
 title: Net Sales Breakdown
-description: Shows the impact of discounts and returns on total revenue, helping assess true sales performance after adjustments.
+description: "Waterfall from total sales to net sales: how much discounts and returns take away."
 
 query:
   fields:

@@ -6,8 +6,8 @@
 type: metric
 id: number_of_orders
 
-title: "# of Orders"
-description: Measures total orders placed, providing insight into sales volume and customer engagement over time.
+title: Orders (All Statuses)
+description: "Number of orders in any status: processed, in cart and canceled. Use Net Orders for completed orders."
 
 maql: SELECT COUNT({label/order_id},{label/order_line_id})
 format: "#,##0"

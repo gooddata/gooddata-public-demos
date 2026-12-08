@@ -9,7 +9,7 @@ type: treemap_chart
 id: orders_by_product_category
 
 title: Orders by Product Category
-description: Treemap showing the share of total order count per product category as a percentage. Supports analysis of orders by category, order mix by category, and identification of which categories have the most orders.
+description: Share of orders (all statuses) by product category.
 
 query:
   fields:

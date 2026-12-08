@@ -6,8 +6,8 @@
 type: metric
 id: gross_profit_margin
 
-title: Gross Profit Margin
-description: Measures how much of each $1 of sales revenue remains after covering the direct costs of goods sold
+title: Gross Margin
+description: Gross Profit as a share of Net Sales. 50 % means half of every dollar of net sales is profit before operating costs.
 
 maql: SELECT {metric/gross_profit}/{metric/net_sales}
 format: "#,##0%"

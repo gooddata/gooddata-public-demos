@@ -8,8 +8,8 @@ id: order_lines
 
 table_path: ECOMMERCE_DEMO_SCHEMA/order_lines
 
-title: Order lines
-description: Order lines
+title: Order Lines
+description: "One row per product on an order: unit price, unit cost, discount and quantity. The main fact table for sales, cost and margin; linked to Orders, Customer, Product and Date."
 tags:
   - Order lines
 
@@ -20,42 +20,52 @@ fields:
     type: attribute
     source_column: order_line_id
     data_type: STRING
-    title: Order line id
-    description: Order line id
+    title: Order Line
+    description: Unique line of an order (one product on one order).
     tags:
       - Order lines
+    is_nullable: false
+    null_value_join_replacement: _
   order_unit_cost:
     type: fact
     source_column: order_unit_cost
     data_type: NUMERIC
-    title: Unit cost
-    description: Cost per unit for the order line (cost of goods sold per unit), used for margin and profitability analysis.
+    title: Unit Cost
+    description: Cost of one unit to the business (cost of goods sold per unit). Used for COGS, gross profit and margin.
     tags:
       - Order lines
+    is_nullable: true
+    null_value_join_replacement: "0"
   order_unit_discount:
     type: fact
     source_column: order_unit_discount
     data_type: NUMERIC
-    title: Order unit discount
-    description: Order unit discount
+    title: Discount Amount
+    description: Discount granted on the order line, in currency. Summed into Total Discounts for processed orders.
     tags:
       - Order lines
+    is_nullable: true
+    null_value_join_replacement: "0"
   order_unit_price:
     type: fact
     source_column: order_unit_price
     data_type: NUMERIC
-    title: Unit price
-    description: Selling price per unit for the order line before discounts, used for revenue and pricing analysis.
+    title: Unit Price
+    description: Selling price of one unit on the order line, before discount. Multiply by Quantity for the line amount.
     tags:
       - Order lines
+    is_nullable: true
+    null_value_join_replacement: "0"
   order_unit_quantity:
     type: fact
     source_column: order_unit_quantity
     data_type: NUMERIC
-    title: Order unit quantity
-    description: Order unit quantity
+    title: Quantity
+    description: Number of units ordered on the order line.
     tags:
       - Order lines
+    is_nullable: true
+    null_value_join_replacement: "0"
 
 references:
   - dataset: customer
@@ -63,23 +73,38 @@ references:
       - source_column: customer__customer_id
         data_type: STRING
         target: customer_id
+        is_nullable: true
+        null_value_join_replacement: _
   - dataset: date
     sources:
       - source_column: date
-        data_type: TIMESTAMP
+        data_type: TIMESTAMP_TZ
         target: date
+        is_nullable: true
+        null_value_join_replacement: 2010-01-01 00:00:00
   - dataset: order_date
     sources:
       - source_column: order_date
-        data_type: TIMESTAMP
+        data_type: TIMESTAMP_TZ
         target: order_date
+        is_nullable: true
+        null_value_join_replacement: 2010-01-01 00:00:00
   - dataset: orders
     sources:
       - source_column: order__order_id
         data_type: STRING
         target: order_id
+        is_nullable: true
+        null_value_join_replacement: _
   - dataset: product
     sources:
       - source_column: product__product_id
         data_type: STRING
         target: product_id
+        is_nullable: true
+        null_value_join_replacement: _
+
+workspace_data_filters:
+  - filter_id: WDF__CLIENT_ID
+    source_column: wdf__client_id
+    data_type: STRING

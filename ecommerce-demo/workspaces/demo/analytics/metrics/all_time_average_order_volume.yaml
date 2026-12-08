@@ -6,8 +6,8 @@
 type: metric
 id: all_time_average_order_volume
 
-title: Order Volume per Order (All Time)
-description: Measures the average quantity of items or units purchased per order across all time (ignoring date filters), providing a baseline for comparing period-specific order volume and customer purchasing behavior.
+title: Net Sales per Order (All Time)
+description: Net sales divided by all orders over the whole history, ignoring date and other filters. A baseline for Net Sales per Order.
 
 maql: SELECT {metric/net_sales} / {metric/number_of_orders} BY ALL IN ALL OTHER DIMENSIONS
-format: "#,##0.00"
+format: "[>=1000000]$#,,.0 M;[>=1000]$#,.0 K;$#,##0"

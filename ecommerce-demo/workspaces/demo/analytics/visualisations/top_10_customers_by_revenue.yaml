@@ -8,8 +8,8 @@
 type: bar_chart
 id: top_10_customers_by_revenue
 
-title: Top 10 Customers by Revenue
-description: Highlights the top 10 customers ranked by total net sales, offering a clear view into the most valuable buyers by revenue contribution.
+title: Top 10 Customers by Net Sales
+description: The ten customers with the highest net sales.
 
 query:
   fields:

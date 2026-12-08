@@ -8,8 +8,8 @@
 type: combo_chart
 id: completed_vs_canceled_orders_trend
 
-title: Completed vs. Canceled Orders Trend
-description: Tracks the weekly trend of completed (processed) vs. canceled orders. It helps identify fluctuations in order fulfillment and highlights periods of increased cancellations or consistent completions.
+title: Completed vs Canceled Orders
+description: Weekly processed orders (columns) against canceled orders (line).
 
 query:
   fields:
@@ -52,4 +52,5 @@ config:
     f917ac33c3f240498d42572f9b6926e8: 3
     03f2ab0030e24e438cd6e0294fcb650c: 1
   legend_position: top
+  xaxis_name_visible: false
   xaxis_rotation: "30"

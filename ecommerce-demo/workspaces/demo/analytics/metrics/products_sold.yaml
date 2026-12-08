@@ -4,10 +4,10 @@
 # https://www.gooddata.com/developers/cloud-native/doc/cloud/create-metrics/maql/
 
 type: metric
-id: quantity_bom_by_year
+id: products_sold
 
-title: BOM Quantity by Year
-description: Measures the total beginning-of-month inventory quantity for each year, helping track inventory levels over time.
+title: Products Sold
+description: Number of different products that appear in processed orders.
 
-maql: "SELECT SUM({fact/monthly_quantity_bom}) "
-format: "#,##0.00"
+maql: SELECT COUNT({label/product_id}, {label/order_line_id}) WHERE {label/order_status} = "Processed"
+format: "#,##0"

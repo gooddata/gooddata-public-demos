@@ -4,10 +4,10 @@
 # https://www.gooddata.com/developers/cloud-native/doc/cloud/create-metrics/maql/
 
 type: metric
-id: total_customers
+id: orders_per_customer
 
-title: Total Customers
-description: Measures the total number of unique customers, providing insights into customer base growth and engagement trends.
+title: Orders per Customer
+description: "Net orders divided by active customers: how many completed orders an active customer placed in the period."
 
-maql: SELECT COUNT({label/customer_id})
-format: "#,##0"
+maql: SELECT {metric/net_orders} / {metric/active_customers}
+format: "#,##0.00"

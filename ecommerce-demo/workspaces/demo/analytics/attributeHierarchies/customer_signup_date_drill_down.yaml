@@ -5,11 +5,11 @@
 # https://www.gooddata.com/docs/cloud/create-dashboards/drilling-in-dashboards/set-drill-down/
 
 type: attribute_hierarchy
-id: 58c19264-1352-49e1-85bc-6802cf3b8dc3
+id: 445a32d8-2f88-4e90-a0fe-28098249d057
 
-title: Location Hierarchy
+title: Customer Signup Date Drill-Down
+description: Drill from the week a customer signed up to the day.
 
 attributes:
-  - attribute/customer_country
-  - attribute/customer_state
-  - attribute/customer_city
+  - attribute/user_created_date.week
+  - attribute/user_created_date.day

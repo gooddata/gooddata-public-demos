@@ -1,0 +1,40 @@
+# A visualization is a visual representation of a user's analytical view of the data.
+# You build visualizations from metrics, attributes, and optionally filters that are combined in a way to visualize a particular aspect of your data.
+# The visualizations are executed over and over as fresh data gets loaded.
+# Interpreting the content of a visualization is up to the user (the consumer of the visualization).
+# Read more about visualisations:
+# https://www.gooddata.com/developers/cloud-native/doc/cloud/create-visualizations/concepts/visualization/
+
+type: headline_chart
+id: kpi_average_order_value
+
+title: Average Order Value
+description: Net sales per processed order compared with the previous period.
+
+query:
+  fields:
+    759c22e84d114c55aa40707b16d79d1d: metric/average_order_value
+    759c22e84d114c55aa40707b16d79d1d_previous_period:
+      title: Previous period
+      type: PREVIOUS_PERIOD
+      date_filter: date
+      using: 759c22e84d114c55aa40707b16d79d1d
+
+  filter_by:
+    date_quarter:
+      type: date_filter
+      granularity: QUARTER
+      from: -1
+      to: -1
+      using: date
+
+metrics:
+  - field: 759c22e84d114c55aa40707b16d79d1d
+    format: "[>=1000000000]$#,,,.0 B;[>=1000000]$#,,.0 M;[>=1000]$#,.0 K;[>=0]$#,##0;[<=-1000000000]-$#,,,.0 B;[<=-1000000]-$#,,.0 M;[<=-1000]-$#,.0 K;[<0]-$#,##0"
+  - 759c22e84d114c55aa40707b16d79d1d_previous_period
+
+config:
+  comparison_type: change
+  indicator_arrow: true
+  label_default: vs previous period
+  label_conditional: true

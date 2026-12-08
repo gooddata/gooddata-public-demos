@@ -7,17 +7,7 @@ type: metric
 id: net_sales_goal
 
 title: Net Sales Goal
-description: Measures the target revenue by increasing last period's net sales by 10%, guiding sales performance towards growth.
+description: "Target for net sales: net sales of the previous period increased by the Sales growth target (%) parameter (10 % by default)."
 
-maql: SELECT (SELECT {metric/net_sales} FOR PreviousPeriod({label/date.day})) * 1.1
-format: |-
-  [>=1000000000000]$#,,,,.0 T;
-  [>=1000000000]$#,,,.0 B;
-  [>=1000000]$#,,.0 M;
-  [>=1000]$#,.0 K;
-  [>=0]$#,##0;
-  [<=-1000000000000]-$#,,,,.0 T;
-  [<=-1000000000]-$#,,,.0 B;
-  [<=-1000000]-$#,,.0 M;
-  [<=-1000]-$#,.0 K;
-  [<0]-$#,##0
+maql: SELECT (SELECT {metric/net_sales} FOR PreviousPeriod({label/date.day})) * (1 + {parameter/sales-growth-target} / 100)
+format: "[>=1000000000]$#,,,.0 B;[>=1000000]$#,,.0 M;[>=1000]$#,.0 K;[>=0]$#,##0;[<=-1000000000]-$#,,,.0 B;[<=-1000000]-$#,,.0 M;[<=-1000]-$#,.0 K;[<0]-$#,##0"

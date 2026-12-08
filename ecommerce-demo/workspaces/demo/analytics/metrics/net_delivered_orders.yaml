@@ -7,7 +7,7 @@ type: metric
 id: net_delivered_orders
 
 title: Net Delivered Orders
-description: Calculates the net number of orders by subtracting the number of canceled orders from the number of processed orders
+description: Processed orders minus canceled orders. The last step of the order fulfillment funnel.
 
 maql: SELECT (select {metric/number_of_orders}WHERE {label/order_status} = "Processed") - (select {metric/number_of_orders} WHERE {label/order_status} = "Canceled")
-format: "#,##0.00"
+format: "#,##0"

@@ -8,8 +8,8 @@
 type: table
 id: product_details_by_categories_and_brands
 
-title: Product Details by Product Categories & Brands
-description: Displays detailed metrics for individual products, including product ID, name, rating, total net sales, returns, and discounts, enabling analysis of sales effectiveness and customer satisfaction at the SKU level.
+title: Product Details by Category and Brand
+description: Products by category and brand with net sales, returns and discounts.
 
 query:
   fields:

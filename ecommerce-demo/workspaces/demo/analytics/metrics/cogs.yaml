@@ -7,7 +7,7 @@ type: metric
 id: cogs
 
 title: COGS
-description: Measures the net cost of goods sold by factoring in order costs and returns, essential for pricing and profitability insights.
+description: "Net cost of goods sold: cost of processed orders minus the cost of returned units."
 
 maql: SELECT  IFNULL({metric/cogs_orders},0) - IFNULL({metric/cogs_returns},0)
-format: "#,##0"
+format: "[>=1000000000]$#,,,.0 B;[>=1000000]$#,,.0 M;[>=1000]$#,.0 K;[>=0]$#,##0;[<=-1000000000]-$#,,,.0 B;[<=-1000000]-$#,,.0 M;[<=-1000]-$#,.0 K;[<0]-$#,##0"

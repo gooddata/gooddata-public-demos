@@ -1,0 +1,15 @@
+# A metric is a computational expression of numerical data (facts or other metrics).
+# Use MAQL to create reusable multidimensional queries that combine multiple facts and attributes.
+# Read more about MAQL:
+# https://www.gooddata.com/developers/cloud-native/doc/cloud/create-metrics/maql/
+
+type: metric
+id: spark_extremes_average_product_price
+
+title: "Average Product Price: best / worst week"
+description: Average Product Price only in the best and worst week of the selected period (empty otherwise). Labels the KPI sparklines; not meant for analysis.
+tags:
+  - Sparkline helpers
+
+maql: SELECT CASE WHEN {metric/average_product_price} = (SELECT MAX(SELECT {metric/average_product_price} BY {label/date.week}) BY ALL OTHER) OR {metric/average_product_price} = (SELECT MIN(SELECT {metric/average_product_price} BY {label/date.week}) BY ALL OTHER) THEN {metric/average_product_price} END
+format: $#,##0.00

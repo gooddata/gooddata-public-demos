@@ -8,8 +8,8 @@
 type: bubble_chart
 id: brand_profitability_by_price_and_order_volume
 
-title: Brand Profitability by Price and Order Volume
-description: Compares brands based on their average product price, gross profit, and order volume to highlight overall performance.
+title: Brand Profitability by Price and Order Amount
+description: "One bubble per brand: average product price against gross profit; bubble size is order amount."
 
 query:
   fields:

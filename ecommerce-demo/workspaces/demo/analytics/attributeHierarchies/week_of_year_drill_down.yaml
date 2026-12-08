@@ -7,7 +7,8 @@
 type: attribute_hierarchy
 id: 72a9b29c-d982-4a9d-b226-ebcd060801dc
 
-title: Untitled attribute hierarchy
+title: Week of Year Drill-Down
+description: Drill from week of year to the day and then to the hour.
 
 attributes:
   - attribute/date.weekOfYear

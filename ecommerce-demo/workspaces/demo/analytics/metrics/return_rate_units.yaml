@@ -4,10 +4,13 @@
 # https://www.gooddata.com/developers/cloud-native/doc/cloud/create-metrics/maql/
 
 type: metric
-id: desired_product_rating
+id: return_rate_units
 
-title: Desired Product Rating
-description: Constant target product rating value set to 4. Serves as a benchmark when comparing actual product ratings to a goal and supports analysis of desired rating or target rating versus actual performance.
+title: Return Rate (Units)
+description: Units returned divided by units sold on processed orders.
+tags:
+  - kpi
+  - returns
 
-maql: Select 4
-format: "#,##0"
+maql: SELECT IFNULL(SUM({fact/return_unit_quantity}) / (SELECT SUM({fact/order_unit_quantity}) WHERE {label/order_status} = "Processed"), 0)
+format: 0.0%

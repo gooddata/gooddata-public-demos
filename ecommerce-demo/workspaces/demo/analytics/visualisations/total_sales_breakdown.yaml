@@ -9,7 +9,7 @@ type: donut_chart
 id: total_sales_breakdown
 
 title: Total Sales Breakdown
-description: Breaks down total sales into key financial components — COGS (Cost of Goods Sold), Gross Profit, Total Discounts, and Total Returns — offering a clear view of how revenue is distributed across profitability and cost factors.
+description: Share of total sales that goes to COGS, discounts and returns, and what remains as gross profit.
 
 query:
   fields:

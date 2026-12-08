@@ -7,7 +7,7 @@ type: metric
 id: price_elasticity_of_demand
 
 title: Price Elasticity of Demand
-description: Measures the strength and direction of the relationship between product price changes and the quantity sold.
+description: Approximated as the correlation between unit price and quantity ordered (from −100 % to 100 %). Negative values mean demand falls when prices rise; near zero means price barely affects demand.
 
 maql: select CORREL({fact/order_unit_price},{fact/order_unit_quantity})
 format: "#,##0.00%"

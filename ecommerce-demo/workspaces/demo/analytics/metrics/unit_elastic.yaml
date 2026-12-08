@@ -6,8 +6,8 @@
 type: metric
 id: unit_elastic
 
-title: Unit Elastic
-description: Constant value 0.01 representing unit elasticity, i.e. price elasticity of demand equal to 1. Serves as a reference line or threshold when comparing product price elasticity and interpreting elasticity metrics.
+title: Unit Elastic (Reference)
+description: Constant reference value (0.01) kept for older charts; not a measurement.
 
 maql: Select 0.01
 format: "#,##0.0%"

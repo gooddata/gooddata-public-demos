@@ -7,7 +7,7 @@ type: metric
 id: average_product_price
 
 title: Average Product Price
-description: Measures the average cost per unit of products, aiding in pricing strategy and enhancing profitability analysis.
+description: Average selling price of one unit across order lines, before discounts.
 
 maql: SELECT AVG({fact/order_unit_price})
 format: $#,##0.00

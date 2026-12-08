@@ -1,0 +1,27 @@
+# A visualization is a visual representation of a user's analytical view of the data.
+# You build visualizations from metrics, attributes, and optionally filters that are combined in a way to visualize a particular aspect of your data.
+# The visualizations are executed over and over as fresh data gets loaded.
+# Interpreting the content of a visualization is up to the user (the consumer of the visualization).
+# Read more about visualisations:
+# https://www.gooddata.com/developers/cloud-native/doc/cloud/create-visualizations/concepts/visualization/
+
+type: donut_chart
+id: orders_by_order_size
+
+title: Orders by Order Size
+description: "Orders in the period split by Order Size (order amount: Large 15K+, Medium 5K–15K, Small under 5K)."
+
+query:
+  fields:
+    m1: metric/number_of_orders
+    a1: computed_attribute/order_size
+
+metrics:
+  - m1
+
+view_by:
+  - a1
+
+config:
+  data_labels: auto
+  legend_position: bottom

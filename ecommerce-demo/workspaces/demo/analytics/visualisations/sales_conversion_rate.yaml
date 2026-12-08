@@ -8,8 +8,8 @@
 type: headline_chart
 id: sales_conversion_rate
 
-title: Sales Conversion Rate (%)
-description: Headline that displays the ratio of orders to active customers for the current quarter and the previous quarter. Represents the share of active customers who placed at least one order. Supports analysis of sales conversion rate, conversion percentage, and orders per customer for period comparison.
+title: Orders per Active Customer (All Statuses)
+description: Orders in any status per active customer compared with the previous period.
 
 query:
   fields:

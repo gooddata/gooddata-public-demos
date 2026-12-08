@@ -1,3 +1,8 @@
+# Provisions the whole e-commerce demo: the data source, the parent workspace (demo) and the three retailer
+# workspaces. Themes, color palettes and AI Knowledge are not in this file: the themes referred to by the
+# workspace settings below must exist in the organization (organization/themes.json and colorPalettes.json), and
+# AI Knowledge is uploaded separately from workspaces/demo/knowledge.
+
 ### Create data source
 PUT {{ENDPOINT}}/api/v1/entities/dataSources/gdc_ds_ecommerce_demo
 Authorization: Bearer {{API_TOKEN}}
@@ -19,6 +24,38 @@ Content-Type: application/vnd.gooddata.api+json
 
 < ./workspaces/demo/workspace.json
 
+### Create workspace data filter WDF__CLIENT_ID (in the demo workspace only, before the LDM, which refers to it)
+POST {{ENDPOINT}}/api/v1/entities/workspaces/demo/workspaceDataFilters
+Authorization: Bearer {{API_TOKEN}}
+Content-Type: application/vnd.gooddata.api+json
+
+{
+  "data": {
+    "type": "workspaceDataFilter",
+    "id": "WDF__CLIENT_ID",
+    "attributes": {
+      "columnName": "wdf__client_id",
+      "title": "Client id"
+    }
+  }
+}
+
+### Create workspace data filter WDF__PRODUCT_CATEGORY (in the demo workspace only, before the LDM, which refers to it)
+POST {{ENDPOINT}}/api/v1/entities/workspaces/demo/workspaceDataFilters
+Authorization: Bearer {{API_TOKEN}}
+Content-Type: application/vnd.gooddata.api+json
+
+{
+  "data": {
+    "type": "workspaceDataFilter",
+    "id": "WDF__PRODUCT_CATEGORY",
+    "attributes": {
+      "columnName": "wdf__product_category",
+      "title": "Product category"
+    }
+  }
+}
+
 ### LDM
 PUT {{ENDPOINT}}/api/v1/layout/workspaces/demo/logicalModel
 Authorization: Bearer {{API_TOKEN}}
@@ -33,9 +70,336 @@ Content-Type: application/json
 
 < ./workspaces/demo/workspaceAnalytics.json
 
-### Data filters
-PUT {{ENDPOINT}}/api/v1/layout/workspaceDataFilters
+### Active theme for demo
+POST {{ENDPOINT}}/api/v1/entities/workspaces/demo/workspaceSettings
 Authorization: Bearer {{API_TOKEN}}
-Content-Type: application/json
+Content-Type: application/vnd.gooddata.api+json
 
-< ./workspaces/demo/workspaceDataFilters.json
+{
+  "data": {
+    "id": "activeTheme",
+    "type": "workspaceSetting",
+    "attributes": {
+      "type": "ACTIVE_THEME",
+      "content": {
+        "id": "gdc_demo_theme_ecommerce_platform",
+        "type": "theme"
+      }
+    }
+  }
+}
+
+### Active color palette for demo
+POST {{ENDPOINT}}/api/v1/entities/workspaces/demo/workspaceSettings
+Authorization: Bearer {{API_TOKEN}}
+Content-Type: application/vnd.gooddata.api+json
+
+{
+  "data": {
+    "id": "activeColorPalette",
+    "type": "workspaceSetting",
+    "attributes": {
+      "type": "ACTIVE_COLOR_PALETTE",
+      "content": {
+        "id": "gdc_demo_colorPalette_ecommerce_platform",
+        "type": "colorPalette"
+      }
+    }
+  }
+}
+
+### Create child workspace demo_ecommerce_merchant_electronics
+POST {{ENDPOINT}}/api/v1/entities/workspaces
+Authorization: Bearer {{API_TOKEN}}
+Content-Type: application/vnd.gooddata.api+json
+
+< ./workspaces/client_electronics/workspace.json
+
+### Data filter setting WDF__CLIENT_ID for demo_ecommerce_merchant_electronics
+POST {{ENDPOINT}}/api/v1/entities/workspaces/demo_ecommerce_merchant_electronics/workspaceDataFilterSettings
+Authorization: Bearer {{API_TOKEN}}
+Content-Type: application/vnd.gooddata.api+json
+
+{
+  "data": {
+    "type": "workspaceDataFilterSetting",
+    "id": "demo_wdfSettings_ecommerce_merchant_electronics",
+    "attributes": {
+      "title": "ecommerce merchant electronics",
+      "filterValues": [
+        "merchant__electronics"
+      ]
+    },
+    "relationships": {
+      "workspaceDataFilter": {
+        "data": {
+          "id": "WDF__CLIENT_ID",
+          "type": "workspaceDataFilter"
+        }
+      }
+    }
+  }
+}
+
+### Data filter setting WDF__PRODUCT_CATEGORY for demo_ecommerce_merchant_electronics
+POST {{ENDPOINT}}/api/v1/entities/workspaces/demo_ecommerce_merchant_electronics/workspaceDataFilterSettings
+Authorization: Bearer {{API_TOKEN}}
+Content-Type: application/vnd.gooddata.api+json
+
+{
+  "data": {
+    "type": "workspaceDataFilterSetting",
+    "id": "demo_wdfSettings_ecommerce_merchant_electronics_cat",
+    "attributes": {
+      "title": "ecommerce merchant electronics cat",
+      "filterValues": [
+        "Computers & Accessories",
+        "Audio & Video Accessories"
+      ]
+    },
+    "relationships": {
+      "workspaceDataFilter": {
+        "data": {
+          "id": "WDF__PRODUCT_CATEGORY",
+          "type": "workspaceDataFilter"
+        }
+      }
+    }
+  }
+}
+
+### Active theme for demo_ecommerce_merchant_electronics
+POST {{ENDPOINT}}/api/v1/entities/workspaces/demo_ecommerce_merchant_electronics/workspaceSettings
+Authorization: Bearer {{API_TOKEN}}
+Content-Type: application/vnd.gooddata.api+json
+
+{
+  "data": {
+    "id": "activeTheme",
+    "type": "workspaceSetting",
+    "attributes": {
+      "type": "ACTIVE_THEME",
+      "content": {
+        "id": "gdc_demo_theme_electronics_retailer",
+        "type": "theme"
+      }
+    }
+  }
+}
+
+### Active color palette for demo_ecommerce_merchant_electronics
+POST {{ENDPOINT}}/api/v1/entities/workspaces/demo_ecommerce_merchant_electronics/workspaceSettings
+Authorization: Bearer {{API_TOKEN}}
+Content-Type: application/vnd.gooddata.api+json
+
+{
+  "data": {
+    "id": "activeColorPalette",
+    "type": "workspaceSetting",
+    "attributes": {
+      "type": "ACTIVE_COLOR_PALETTE",
+      "content": {
+        "id": "gdc_demo_colorPalette_electronics_retailer",
+        "type": "colorPalette"
+      }
+    }
+  }
+}
+
+### Create child workspace demo_ecommerce_merchant_clothing
+POST {{ENDPOINT}}/api/v1/entities/workspaces
+Authorization: Bearer {{API_TOKEN}}
+Content-Type: application/vnd.gooddata.api+json
+
+< ./workspaces/client_clothing/workspace.json
+
+### Data filter setting WDF__CLIENT_ID for demo_ecommerce_merchant_clothing
+POST {{ENDPOINT}}/api/v1/entities/workspaces/demo_ecommerce_merchant_clothing/workspaceDataFilterSettings
+Authorization: Bearer {{API_TOKEN}}
+Content-Type: application/vnd.gooddata.api+json
+
+{
+  "data": {
+    "type": "workspaceDataFilterSetting",
+    "id": "demo_wdfSettings_ecommerce_merchant_clothing",
+    "attributes": {
+      "title": "ecommerce merchant clothing",
+      "filterValues": [
+        "merchant__clothing"
+      ]
+    },
+    "relationships": {
+      "workspaceDataFilter": {
+        "data": {
+          "id": "WDF__CLIENT_ID",
+          "type": "workspaceDataFilter"
+        }
+      }
+    }
+  }
+}
+
+### Data filter setting WDF__PRODUCT_CATEGORY for demo_ecommerce_merchant_clothing
+POST {{ENDPOINT}}/api/v1/entities/workspaces/demo_ecommerce_merchant_clothing/workspaceDataFilterSettings
+Authorization: Bearer {{API_TOKEN}}
+Content-Type: application/vnd.gooddata.api+json
+
+{
+  "data": {
+    "type": "workspaceDataFilterSetting",
+    "id": "demo_wdfSettings_ecommerce_merchant_clothing_cat",
+    "attributes": {
+      "title": "ecommerce merchant clothing cat",
+      "filterValues": [
+        "Home Goods",
+        "Audio & Video Accessories",
+        "Clothing"
+      ]
+    },
+    "relationships": {
+      "workspaceDataFilter": {
+        "data": {
+          "id": "WDF__PRODUCT_CATEGORY",
+          "type": "workspaceDataFilter"
+        }
+      }
+    }
+  }
+}
+
+### Active theme for demo_ecommerce_merchant_clothing
+POST {{ENDPOINT}}/api/v1/entities/workspaces/demo_ecommerce_merchant_clothing/workspaceSettings
+Authorization: Bearer {{API_TOKEN}}
+Content-Type: application/vnd.gooddata.api+json
+
+{
+  "data": {
+    "id": "activeTheme",
+    "type": "workspaceSetting",
+    "attributes": {
+      "type": "ACTIVE_THEME",
+      "content": {
+        "id": "gdc_demo_theme_clothing_retailer",
+        "type": "theme"
+      }
+    }
+  }
+}
+
+### Active color palette for demo_ecommerce_merchant_clothing
+POST {{ENDPOINT}}/api/v1/entities/workspaces/demo_ecommerce_merchant_clothing/workspaceSettings
+Authorization: Bearer {{API_TOKEN}}
+Content-Type: application/vnd.gooddata.api+json
+
+{
+  "data": {
+    "id": "activeColorPalette",
+    "type": "workspaceSetting",
+    "attributes": {
+      "type": "ACTIVE_COLOR_PALETTE",
+      "content": {
+        "id": "gdc_demo_colorPalette_clothing_retailer",
+        "type": "colorPalette"
+      }
+    }
+  }
+}
+
+### Create child workspace demo_ecommerce_merchant_bigboxretailer
+POST {{ENDPOINT}}/api/v1/entities/workspaces
+Authorization: Bearer {{API_TOKEN}}
+Content-Type: application/vnd.gooddata.api+json
+
+< ./workspaces/client_bigboxretailer/workspace.json
+
+### Data filter setting WDF__CLIENT_ID for demo_ecommerce_merchant_bigboxretailer
+POST {{ENDPOINT}}/api/v1/entities/workspaces/demo_ecommerce_merchant_bigboxretailer/workspaceDataFilterSettings
+Authorization: Bearer {{API_TOKEN}}
+Content-Type: application/vnd.gooddata.api+json
+
+{
+  "data": {
+    "type": "workspaceDataFilterSetting",
+    "id": "demo_wdfSettings_ecommerce_merchant_bigboxretailer",
+    "attributes": {
+      "title": "ecommerce merchant bigboxretailer",
+      "filterValues": [
+        "merchant__bigboxretailer"
+      ]
+    },
+    "relationships": {
+      "workspaceDataFilter": {
+        "data": {
+          "id": "WDF__CLIENT_ID",
+          "type": "workspaceDataFilter"
+        }
+      }
+    }
+  }
+}
+
+### Data filter setting WDF__PRODUCT_CATEGORY for demo_ecommerce_merchant_bigboxretailer
+POST {{ENDPOINT}}/api/v1/entities/workspaces/demo_ecommerce_merchant_bigboxretailer/workspaceDataFilterSettings
+Authorization: Bearer {{API_TOKEN}}
+Content-Type: application/vnd.gooddata.api+json
+
+{
+  "data": {
+    "type": "workspaceDataFilterSetting",
+    "id": "demo_wdfSettings_ecommerce_merchant_bigboxretailer_cat",
+    "attributes": {
+      "title": "ecommerce merchant bigboxretailer cat",
+      "filterValues": [
+        "Home Goods",
+        "Furniture",
+        "Computers & Accessories"
+      ]
+    },
+    "relationships": {
+      "workspaceDataFilter": {
+        "data": {
+          "id": "WDF__PRODUCT_CATEGORY",
+          "type": "workspaceDataFilter"
+        }
+      }
+    }
+  }
+}
+
+### Active theme for demo_ecommerce_merchant_bigboxretailer
+POST {{ENDPOINT}}/api/v1/entities/workspaces/demo_ecommerce_merchant_bigboxretailer/workspaceSettings
+Authorization: Bearer {{API_TOKEN}}
+Content-Type: application/vnd.gooddata.api+json
+
+{
+  "data": {
+    "id": "activeTheme",
+    "type": "workspaceSetting",
+    "attributes": {
+      "type": "ACTIVE_THEME",
+      "content": {
+        "id": "gdc_demo_theme_bigbox_retailer",
+        "type": "theme"
+      }
+    }
+  }
+}
+
+### Active color palette for demo_ecommerce_merchant_bigboxretailer
+POST {{ENDPOINT}}/api/v1/entities/workspaces/demo_ecommerce_merchant_bigboxretailer/workspaceSettings
+Authorization: Bearer {{API_TOKEN}}
+Content-Type: application/vnd.gooddata.api+json
+
+{
+  "data": {
+    "id": "activeColorPalette",
+    "type": "workspaceSetting",
+    "attributes": {
+      "type": "ACTIVE_COLOR_PALETTE",
+      "content": {
+        "id": "gdc_demo_colorPalette_bigbox_retailer",
+        "type": "colorPalette"
+      }
+    }
+  }
+}

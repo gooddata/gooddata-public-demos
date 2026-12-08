@@ -5,16 +5,22 @@
 # Read more about visualisations:
 # https://www.gooddata.com/developers/cloud-native/doc/cloud/create-visualizations/concepts/visualization/
 
-type: pyramid_chart
+type: bar_chart
 id: gross_profit_by_product_category
 
 title: Gross Profit by Product Category
-description: Displays the total gross profit contribution of each product category in descending order, helping identify which categories drive the most profitability.
+description: Gross profit by product category, highest first.
 
 query:
   fields:
     e7d52caea0e54f6db68aeccd8f1c9058: metric/gross_profit
     3e7c2309e28c4d4aba6ef58eff63b8b1: label/product_category
+
+  sort_by:
+    - type: metric_sort
+      direction: DESC
+      metrics:
+        - e7d52caea0e54f6db68aeccd8f1c9058
 
 metrics:
   - e7d52caea0e54f6db68aeccd8f1c9058
@@ -23,4 +29,8 @@ view_by:
   - 3e7c2309e28c4d4aba6ef58eff63b8b1
 
 config:
-  legend_position: top
+  legend_enabled: false
+  data_labels: true
+  xaxis_visible: false
+  yaxis_name_visible: false
+  grid_enabled: false

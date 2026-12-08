@@ -9,7 +9,7 @@ type: table
 id: product_details
 
 title: Product Details
-description: Tabular view of products with columns for net sales, order count, average unit price, unit cost, and profit per unit. Sortable by net sales to rank products. Supports detailed product-level analysis, product list review with key sales and cost metrics, and product performance comparison in table format.
+description: Products with net sales, orders, unit price, unit cost and profit per unit.
 
 query:
   fields:

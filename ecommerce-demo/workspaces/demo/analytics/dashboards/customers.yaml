@@ -9,48 +9,113 @@ id: customers
 version: "2"
 
 title: 3. Customers
-description: Dashboard focused on customer analytics, including repeat versus one-time customers, returning customers, average sales per customer, and retention rate. Provides breakdown by country and state, location maps, top and bottom customers by revenue, customer lifetime value (CLV) versus purchase frequency, and activity by hour. Suitable for customers overview, customer analytics, and customer insights.
-
-cross_filtering: false
+description: "Who buys and how often: repeat buyers, customer lifetime value, sales and orders per customer, where customers are, what they prefer, when they shop and which customers bring the most and least revenue."
 
 sections:
   - widgets:
-      - id: widget_customers_multiple_orders
-        visualization: customers_with_multiple_orders
-        title: Customers with Multiple Orders
+      - id: hero_customers_defaultTabId
+        content: |-
+          ### Customers
+          Who buys, where they live and how often they come back.  
+          💡 *Pick a country or state in the filter bar, or use ▾ next to a chart title to switch the view.*
+        columns: 7
+        rows: 4
+      - id: askai_customers_defaultTabId
+        content: |-
+          ### ✦ Ask AI (top bar) about your customers
+          - *Which states have the most repeat customers?*
+          - *Who are my top 10 customers this quarter?*
+        columns: 5
+        rows: 4
+  - title: Customer KPIs
+    description: Repeat buyers, lifetime value, spend per customer and order frequency for the selected period.
+    widgets:
+      - container: kpi_customers_0
         columns: 3
-        rows: 11
-        date: date
-        interactions:
-          - click_on: d5c013a351ca42318c1d9d81a81d32ff
-            open_visualization: order_details
-      - id: widget_returning_customers
-        visualization: returning_customers
-        title: Returning Customers
+        layout_direction: column
+        enable_section_headers: false
+        sections:
+          - widgets:
+              - id: kpi_customers_0_value
+                visualization: customers_with_multiple_orders
+                title: Customers with Multiple Orders
+                description: false
+                columns: 3
+                rows: 8
+                date: date
+                interactions:
+                  - click_on: d5c013a351ca42318c1d9d81a81d32ff
+                    open_visualization: order_details
+              - id: kpi_customers_0_trend
+                visualization: spark_customers_with_multiple_orders
+                title: false
+                description: false
+                columns: 3
+                rows: 5
+                date: date
+      - container: kpi_customers_1
         columns: 3
-        rows: 10
-        date: date
-        interactions:
-          - click_on: 1df9a9af3c734b5da9f719b62d1b06c3
-            open_visualization: customer_activity_over_time
-      - id: widget_avg_sales_per_customer
-        visualization: average_sales_per_customer
-        title: Average Sales per Customer
+        layout_direction: column
+        enable_section_headers: false
+        sections:
+          - widgets:
+              - id: kpi_customers_1_value
+                visualization: customer_lifetime_value_headline
+                title: Customer Lifetime Value
+                description: false
+                columns: 3
+                rows: 8
+                date: date
+              - id: kpi_customers_1_trend
+                visualization: spark_customer_lifetime_value_clv
+                title: false
+                description: false
+                columns: 3
+                rows: 5
+                date: date
+      - container: kpi_customers_2
         columns: 3
-        rows: 10
-        date: date
-        interactions:
-          - click_on: 5d0ce2b953c9471199c8293770cc19db
-            open_visualization: customer_orders_and_sales_details
-      - id: widget_customer_retention_rate
-        visualization: customer_retention_rate
-        title: Customer Retention Rate
+        layout_direction: column
+        enable_section_headers: false
+        sections:
+          - widgets:
+              - id: kpi_customers_2_value
+                visualization: average_sales_per_customer
+                title: Average Sales per Customer
+                description: false
+                columns: 3
+                rows: 8
+                date: date
+                interactions:
+                  - click_on: 5d0ce2b953c9471199c8293770cc19db
+                    open_visualization: customer_orders_and_sales_details
+              - id: kpi_customers_2_trend
+                visualization: spark_arpu
+                title: false
+                description: false
+                columns: 3
+                rows: 5
+                date: date
+      - container: kpi_customers_3
         columns: 3
-        rows: 11
-        date: date
-        interactions:
-          - click_on: 0b28ab87a0b947ba840501b2874dbde4
-            open_visualization: customer_retention_rate_forecast
+        layout_direction: column
+        enable_section_headers: false
+        sections:
+          - widgets:
+              - id: kpi_customers_3_value
+                visualization: orders_per_customer_headline
+                title: Orders per Customer
+                description: false
+                columns: 3
+                rows: 8
+                date: date
+              - id: kpi_customers_3_trend
+                visualization: spark_orders_per_customer
+                title: false
+                description: false
+                columns: 3
+                rows: 5
+                date: date
   - title: Customer Breakdown
     description: Visualize where customers are located and how their orders and product preferences vary by region.
     widgets:
@@ -58,10 +123,11 @@ sections:
         visualizations:
           - id: widget_customers_by_country_state_tab
             visualization: customers_by_country_and_state
-            title: Customers by Country and State
+            title: Customers by Location (Map)
+            date: date
           - id: widget_orders_by_location_tab
             visualization: orders_by_location_area_map
-            title: Orders by Location (Area map)
+            title: Orders by State (Map)
             date: date
         columns: 6
         rows: 34
@@ -74,7 +140,7 @@ sections:
           - widgets:
               - id: widget_top_5_states
                 visualization: top_5_states_by_number_of_orders
-                title: Top 5 States by Number of Orders
+                title: Top 5 States by Orders
                 columns: 6
                 rows: 16
                 date: date
@@ -88,7 +154,7 @@ sections:
                   - widgets:
                       - id: widget_product_preferences
                         visualization: product_preferences_by_customers
-                        title: Product Preferences by Customers
+                        title: Product Preferences by Country
                         columns: 3
                         rows: 18
                         date: date
@@ -103,7 +169,7 @@ sections:
     widgets:
       - id: widget_customers_breakdown
         visualization: customers_breakdown
-        title: Customers Breakdown
+        title: One-Time vs Repeat Customers
         columns: 4
         rows: 20
         date: date
@@ -126,7 +192,7 @@ sections:
             widgets:
               - id: widget_customer_lifetime_value
                 visualization: customer_lifetime_value_clv_vs_purchase
-                title: Customer Lifetime Value (CLV) vs. Purchase Frequency
+                title: Customer Lifetime Value vs Purchase Frequency
                 columns: 6
                 rows: 21
                 date: date
@@ -149,11 +215,11 @@ sections:
                 visualizations:
                   - id: widget_top_10_customers_tab
                     visualization: top_10_customers_by_revenue
-                    title: Top 10 Customers by Revenue
+                    title: Top 10 Customers by Net Sales
                     date: date
                   - id: widget_top_10_details_tab
                     visualization: top_10_customers_by_revenue_details
-                    title: Top 10 Customers by Revenue (Details)
+                    title: Top 10 Customers by Sales (Details)
                     date: date
                 columns: 6
                 rows: 22
@@ -161,17 +227,17 @@ sections:
                 visualizations:
                   - id: widget_bottom_10_details_tab
                     visualization: bottom_10_customers_by_revenue_details
-                    title: Bottom 10 Customers by Revenue (Details)
+                    title: Bottom 10 Customers by Sales (Details)
                     date: date
                   - id: widget_bottom_10_revenue_tab
                     visualization: bottom_10_customers_by_revenue
-                    title: Bottom 10 Customers by Revenue
+                    title: Bottom 10 Customers by Net Sales
                     date: date
                 columns: 6
                 rows: 22
 
 filters:
-  date_quarter:
+  0_dateFilter:
     type: date_filter
     granularity: QUARTER
     from: -1

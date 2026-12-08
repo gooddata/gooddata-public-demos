@@ -5,11 +5,11 @@
 # https://www.gooddata.com/docs/cloud/create-dashboards/drilling-in-dashboards/set-drill-down/
 
 type: attribute_hierarchy
-id: ad14f0ed-9ba5-44ff-bd35-46ac2775a7ea
+id: c26bc638-4c0e-4729-90ee-142530f882d1
 
-title: Product attribute hierarchy
+title: Week Drill-Down
+description: Drill from a week to its days.
 
 attributes:
-  - attribute/product_category
-  - attribute/product_brand
-  - attribute/product_id
+  - attribute/date.week
+  - attribute/date.day

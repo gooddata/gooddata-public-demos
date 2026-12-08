@@ -9,7 +9,7 @@ type: donut_chart
 id: order_status_breakdown
 
 title: Order Status Breakdown
-description: Shows how orders are distributed across different statuses.
+description: Share of orders that are processed, in cart or canceled.
 
 query:
   fields:

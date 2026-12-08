@@ -7,7 +7,7 @@ type: metric
 id: total_discounts_n
 
 title: Total Discounts (Negative)
-description: Measures the total discounts applied on processed orders, highlighting sales effectiveness and customer engagement (in negative value).
+description: Total Discounts as a negative amount, for waterfall charts that step from sales down to net sales.
 
 maql: SELECT -1 * {metric/total_discounts}
 format: $#,##0.00

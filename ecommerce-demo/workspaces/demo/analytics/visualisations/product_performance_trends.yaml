@@ -9,7 +9,7 @@ type: repeater_chart
 id: product_performance_trends
 
 title: Product Performance Trends
-description: Repeater chart presenting each product as a card with image, weekly net sales trend line, average unit price and cost, and product rating. Supports analysis of product performance over time, comparison of pricing and costs per product, and a compact product overview with key metrics in one view.
+description: "One card per product: photo, weekly net sales trend, unit price, unit cost and rating."
 
 query:
   fields:

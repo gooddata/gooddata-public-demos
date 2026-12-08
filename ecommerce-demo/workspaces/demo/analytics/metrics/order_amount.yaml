@@ -6,8 +6,8 @@
 type: metric
 id: order_amount
 
-title: Total Order Amount
-description: Measures the total monetary value of all orders placed within a specific period, combining the selling price of all items purchased.
+title: Order Amount (All Statuses)
+description: Unit price × quantity for all order lines regardless of status, including carts and canceled orders. Use Total Sales for revenue.
 
 maql: SELECT SUM({fact/order_unit_quantity}*{fact/order_unit_price})
 format: |-

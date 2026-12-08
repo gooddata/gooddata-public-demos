@@ -8,8 +8,8 @@
 type: column_chart
 id: best_selling_product_brands
 
-title: Best-selling Product Brands
-description: Column chart of the top 10 brands ranked by net sales, with current period, previous period, and period-over-period difference. Supports identification of best-selling brands, ranking of brands by sales, and brand sales comparison across periods.
+title: Best-Selling Product Brands
+description: Top 10 brands by net sales, with the previous period and the change.
 
 query:
   fields:

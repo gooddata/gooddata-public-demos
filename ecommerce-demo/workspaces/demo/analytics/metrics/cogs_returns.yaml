@@ -6,8 +6,8 @@
 type: metric
 id: cogs_returns
 
-title: COGS for Returns
-description: Measures total return costs by multiplying unit costs with quantities, providing insights for profitability and inventory management.
+title: COGS of Returns
+description: Cost of the returned units (return unit cost × returned quantity), taken back out of COGS.
 
 maql: SELECT SUM({fact/return_unit_cost}*{fact/return_unit_quantity})
 format: $#,##0.00

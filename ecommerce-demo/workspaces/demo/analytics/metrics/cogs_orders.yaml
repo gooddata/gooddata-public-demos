@@ -6,8 +6,8 @@
 type: metric
 id: cogs_orders
 
-title: COGS for Processed Orders
-description: Calculates total cost of goods sold for processed orders, aiding in pricing strategies and profit analysis.
+title: COGS of Processed Orders
+description: "Cost of goods sold for processed orders: unit cost × quantity."
 
 maql: SELECT SUM({fact/order_unit_cost}*{fact/order_unit_quantity}) WHERE {label/order_status} = "Processed"
 format: $#,##0.00

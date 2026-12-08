@@ -9,7 +9,7 @@ type: headline_chart
 id: average_sales_per_customer
 
 title: Average Sales per Customer
-description: Tracks the average revenue generated per customer this period, with comparison to the previous period to monitor growth in customer value.
+description: Net sales per active customer for the selected period compared with the previous period.
 
 query:
   fields:
@@ -36,4 +36,5 @@ metrics:
 
 config:
   indicator_arrow: true
+  label_default: vs previous period
   label_conditional: true

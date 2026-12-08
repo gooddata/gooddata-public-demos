@@ -6,8 +6,8 @@
 type: metric
 id: customer_lifetime_value_clv
 
-title: Customer Lifetime Value (CLV)
-description: Predicts the total revenue a customer generates over their lifetime.
+title: Customer Lifetime Value
+description: "Estimated value of a customer: average sales per customer × orders per customer."
 
 maql: SELECT {metric/arpu} * ({metric/number_of_orders} / COUNT({label/customer_id}))
-format: "#,##0.00"
+format: "[>=1000000]$#,,.0 M;[>=1000]$#,.0 K;$#,##0"

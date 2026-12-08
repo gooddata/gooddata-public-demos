@@ -8,8 +8,8 @@
 type: sankey_chart
 id: product_preferences_by_customers
 
-title: Product Preferences by Customers
-description: Sankey diagram that visualizes the flow from active customers by country to product category, showing how many customers in each country buy in each category. Supports analysis of product preferences by customer geography, customer-to-category flow, and which categories customers buy by region.
+title: Product Preferences by Country
+description: Flow of active customers from each country to the product categories they buy.
 
 query:
   fields:

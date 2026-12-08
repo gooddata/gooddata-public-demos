@@ -9,7 +9,7 @@ type: headline_chart
 id: active_customers_headline
 
 title: Active Customers
-description: Shows the number of active customers during the current period and compares it to the previous period to highlight changes in overall customer engagement.
+description: Number of customers who ordered in the selected period compared with the previous period.
 
 query:
   fields:
@@ -38,4 +38,5 @@ metrics:
 
 config:
   indicator_arrow: true
+  label_default: vs previous period
   label_conditional: true

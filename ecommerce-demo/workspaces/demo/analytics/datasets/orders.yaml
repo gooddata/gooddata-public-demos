@@ -9,7 +9,7 @@ id: orders
 table_path: ECOMMERCE_DEMO_SCHEMA/orders
 
 title: Orders
-description: Orders
+description: One row per order (header). Holds the order status (Processed, In Cart, Canceled); the amounts and quantities live in Order Lines.
 tags:
   - Orders
 
@@ -20,15 +20,24 @@ fields:
     type: attribute
     source_column: order_id
     data_type: STRING
-    title: Order id
-    description: Order id
+    title: Order
+    description: Unique order. Count it to get the number of orders.
     tags:
       - Orders
+    is_nullable: false
+    null_value_join_replacement: _
   order_status:
     type: attribute
     source_column: order_status
     data_type: STRING
-    title: Order status
-    description: Order status
+    title: Order Status
+    description: "Where the order is in its life cycle: Processed (paid and fulfilled), In Cart (started, not paid) or Canceled. Sales, revenue and net orders count Processed orders only."
     tags:
       - Orders
+    is_nullable: true
+    null_value_join_replacement: _
+
+workspace_data_filters:
+  - filter_id: WDF__CLIENT_ID
+    source_column: wdf__client_id
+    data_type: STRING

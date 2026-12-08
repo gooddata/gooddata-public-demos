@@ -9,7 +9,7 @@ type: headline_chart
 id: net_sales_headline
 
 title: Net Sales
-description: Provides a quick snapshot of net sales performance for the current period compared to the previous one
+description: Net sales for the selected period compared with the previous period.
 
 query:
   fields:
@@ -35,5 +35,5 @@ metrics:
 config:
   comparison_type: change
   indicator_arrow: true
-  label_default: Change
+  label_default: vs previous period
   label_conditional: true

@@ -1,8 +1,8 @@
 {
   "colorPalette": {
-    "colorPaletteId": "gdc_demo_colorPalette_modern"
+    "colorPaletteId": "gdc_demo_colorPalette_clothing_retailer"
   },
   "theme": {
-    "themeId": "gdc_demo_theme_blue_light"
+    "themeId": "gdc_demo_theme_clothing_retailer"
   }
 }

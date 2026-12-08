@@ -5,10 +5,12 @@
 # https://www.gooddata.com/docs/cloud/create-dashboards/drilling-in-dashboards/set-drill-down/
 
 type: attribute_hierarchy
-id: c26bc638-4c0e-4729-90ee-142530f882d1
+id: 58c19264-1352-49e1-85bc-6802cf3b8dc3
 
-title: Untitled attribute hierarchy
+title: Location Drill-Down
+description: Drill from customer country to state and then to city.
 
 attributes:
-  - attribute/date.week
-  - attribute/date.day
+  - attribute/customer_country
+  - attribute/customer_state
+  - attribute/customer_city

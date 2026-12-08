@@ -5,10 +5,12 @@
 # https://www.gooddata.com/docs/cloud/create-dashboards/drilling-in-dashboards/set-drill-down/
 
 type: attribute_hierarchy
-id: 445a32d8-2f88-4e90-a0fe-28098249d057
+id: ad14f0ed-9ba5-44ff-bd35-46ac2775a7ea
 
-title: Customer Date Hierarchy
+title: Product Drill-Down
+description: Drill from product category to brand and then to the individual product.
 
 attributes:
-  - attribute/user_created_date.week
-  - attribute/user_created_date.day
+  - attribute/product_category
+  - attribute/product_brand
+  - attribute/product_id

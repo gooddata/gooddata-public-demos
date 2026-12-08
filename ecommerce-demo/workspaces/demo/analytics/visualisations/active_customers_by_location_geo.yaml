@@ -8,8 +8,8 @@
 type: geo_chart
 id: active_customers_by_location_geo
 
-title: Active Customers by Location
-description: Displays the geographic distribution of active customers, helping identify key markets, regional engagement patterns, and areas of customer concentration.
+title: Active Customers by Location (Map)
+description: Map of active customers and orders by location, split by country.
 
 query:
   fields:
@@ -25,5 +25,7 @@ segment_by:
   - e8301d83bae844fb97c405926c086628
 
 config:
+  legend_position: bottom
   tooltip_text: customer_city
+  basemap: standard-dark
   group_nearby_points: false

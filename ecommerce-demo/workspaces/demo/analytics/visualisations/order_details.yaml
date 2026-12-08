@@ -9,7 +9,7 @@ type: table
 id: order_details
 
 title: Order Details
-description: Displays order line data including quantities, prices, status, and product info.
+description: Order lines with order, status, product, quantity and unit price.
 
 query:
   fields:

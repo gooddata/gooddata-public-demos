@@ -7,7 +7,7 @@ type: metric
 id: total_discounts
 
 title: Total Discounts
-description: Measures the total discounts applied on processed orders, highlighting sales effectiveness and customer engagement.
+description: Discounts granted on processed orders, as a positive amount.
 
 maql: SELECT SUM({fact/order_unit_discount}) WHERE {label/order_status}= "Processed"
 format: $#,##0.00

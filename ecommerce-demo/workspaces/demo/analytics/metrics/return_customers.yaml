@@ -7,7 +7,7 @@ type: metric
 id: return_customers
 
 title: Returning Customers
-description: Calculates the number of returning customers helping to measure customer retention and repeat purchases
+description: Active customers minus New Customers. Because New Customers is usually empty, this is close to Active Customers; use Customers with Multiple Orders for repeat buyers.
 
 maql: SELECT {metric/active_customers} - IFNULL({metric/new_customers},0)
 format: "#,##0"

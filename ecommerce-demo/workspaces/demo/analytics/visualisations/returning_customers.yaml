@@ -9,7 +9,7 @@ type: headline_chart
 id: returning_customers
 
 title: Returning Customers
-description: Headline that displays the count of customers who made at least one repeat purchase in the current period, alongside the same measure for the previous period. Enables comparison of repeat-buyer volume period over period and supports assessment of customer retention and loyalty trends.
+description: Returning customers compared with the previous period. Close to active customers in this data set; Customers with Multiple Orders shows repeat buyers better.
 
 query:
   fields:

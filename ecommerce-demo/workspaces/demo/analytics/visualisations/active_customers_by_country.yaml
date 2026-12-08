@@ -9,7 +9,7 @@ type: bar_chart
 id: active_customers_by_country
 
 title: Active Customers by Country
-description: Comparing each country’s share of active customers
+description: Active customers in the United States and in Canada.
 
 query:
   fields:
@@ -24,13 +24,12 @@ query:
 metrics:
   - 439e0fada5bc43faa509a741b8846d92
 
-segment_by:
+view_by:
   - 4fd8550684774b5daf5c4479ed554f78
 
 config:
   data_labels: true
-  data_totals: false
-  legend_position: top
+  legend_enabled: false
   xaxis_visible: false
-  yaxis_visible: false
+  yaxis_name_visible: false
   grid_enabled: false

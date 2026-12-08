@@ -6,8 +6,8 @@
 type: metric
 id: new_customers
 
-title: New Customers
-description: Tracks new customers by counting those who made their first purchase, highlighting growth in customer acquisition.
+title: New Customers (Same-Day Buyers)
+description: Active customers whose order date equals their signup date. In this data set almost no customers order on the day they sign up, so the value is usually empty.
 
 maql: |-
   SELECT {metric/active_customers} WHERE 

@@ -8,8 +8,8 @@
 type: headline_chart
 id: orders_processed_headline
 
-title: Orders Processed
-description: Shows the total number of processed orders for the current period, compared against the previous one. It helps track operational throughput and spot short-term changes in order volume.
+title: Net Orders
+description: Number of processed orders for the selected period compared with the previous period.
 
 query:
   fields:
@@ -35,5 +35,5 @@ metrics:
 config:
   comparison_type: change
   indicator_arrow: true
-  label_default: Change
+  label_default: vs previous period
   label_conditional: true

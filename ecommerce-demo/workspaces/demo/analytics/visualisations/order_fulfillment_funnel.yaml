@@ -9,7 +9,7 @@ type: funnel_chart
 id: order_fulfillment_funnel
 
 title: Order Fulfillment Funnel
-description: Tracks how orders move from creation to final delivery.
+description: "Orders created, processed and delivered (processed minus canceled): where orders drop out."
 
 query:
   fields:

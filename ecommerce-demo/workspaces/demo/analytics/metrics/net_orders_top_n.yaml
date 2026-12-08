@@ -4,10 +4,10 @@
 # https://www.gooddata.com/developers/cloud-native/doc/cloud/create-metrics/maql/
 
 type: metric
-id: cogs_n
+id: net_orders_top_n
 
-title: COGS (negative)
-description: Measures the net cost of goods sold by factoring in order costs and returns, essential for pricing and profitability insights (in negative value).
+title: Net Orders (Top N)
+description: Net orders kept only for the top N items in the view; N is set with the Top N parameter.
 
-maql: SELECT  (IFNULL({metric/cogs_orders},0) - IFNULL({metric/cogs_returns},0))*(-1)
-format: "#,##0.00"
+maql: SELECT {metric/net_orders} WHERE TOP({parameter/top-n}) OF ({metric/net_orders})
+format: "#,##0"

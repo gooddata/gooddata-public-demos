@@ -6,8 +6,8 @@
 type: metric
 id: average_order_volume
 
-title: Order Volume per Order (Period)
-description: Measures the average quantity of items or units purchased per order within the selected time range or filters, helping assess customer purchasing behavior and sales performance for the analyzed period.
+title: Net Sales per Order (All Statuses)
+description: Net sales divided by all orders including carts and canceled orders, for the selected period.
 
 maql: SELECT {metric/net_sales} / {metric/number_of_orders}
-format: "#,##0.00"
+format: "[>=1000000]$#,,.0 M;[>=1000]$#,.0 K;$#,##0"

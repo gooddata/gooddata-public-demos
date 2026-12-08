@@ -1,0 +1,26 @@
+# A visualization is a visual representation of a user's analytical view of the data.
+# You build visualizations from metrics, attributes, and optionally filters that are combined in a way to visualize a particular aspect of your data.
+# The visualizations are executed over and over as fresh data gets loaded.
+# Interpreting the content of a visualization is up to the user (the consumer of the visualization).
+# Read more about visualisations:
+# https://www.gooddata.com/developers/cloud-native/doc/cloud/create-visualizations/concepts/visualization/
+
+type: pie_chart
+id: return_rate_units_by_product_category
+
+title: Return Rate (Units) by Product Category
+description: Share of sold units that were returned, by product category.
+tags:
+  - returns
+
+query:
+  fields:
+    m_return_rate_units: metric/return_rate_units
+    a_product_category: label/product_category
+
+metrics:
+  - field: m_return_rate_units
+    format: 0.0%
+
+view_by:
+  - a_product_category

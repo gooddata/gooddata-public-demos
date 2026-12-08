@@ -9,7 +9,7 @@ id: customer
 table_path: ECOMMERCE_DEMO_SCHEMA/customer
 
 title: Customer
-description: Customer
+description: "One row per customer: who the customer is (name, email) and where they are (city, state, country). Joined to order lines and returns; signup date is in User Created Date."
 tags:
   - Customer
 
@@ -20,91 +20,111 @@ fields:
     type: attribute
     source_column: customer_city
     data_type: STRING
-    title: Customer city
-    description: City where customer's headquarter is based.
+    title: Customer City
+    description: City where the customer is based. Has latitude/longitude labels for city-level maps.
     tags:
       - Customer
+    is_nullable: true
+    null_value_join_replacement: _
     labels:
       geo__customer_city__city_pushpin_latitude:
         source_column: geo__customer_city__city_pushpin_latitude
         data_type: STRING
-        title: City pushpin latitude
-        description: City pushpin latitude
+        title: Customer City (Latitude)
+        description: Latitude of the customer's city, used to place points on maps.
         tags:
           - Customer
         value_type: GEO_LATITUDE
+        is_nullable: true
+        null_value_join_replacement: _
       geo__customer_city__city_pushpin_longitude:
         source_column: geo__customer_city__city_pushpin_longitude
         data_type: STRING
-        title: City pushpin longitude
-        description: City pushpin longitude
+        title: Customer City (Longitude)
+        description: Longitude of the customer's city, used to place points on maps.
         tags:
           - Customer
         value_type: GEO_LONGITUDE
+        is_nullable: true
+        null_value_join_replacement: _
   customer_country:
     type: attribute
     source_column: customer_country
     data_type: STRING
-    title: Customer country
-    description: Customer country
+    title: Customer Country
+    description: "Country of the customer: United States or Canada. Use it for anything about regions, markets or countries."
     tags:
       - Customer
+    is_nullable: true
+    null_value_join_replacement: _
     labels:
       customer_country.customer_country_code:
         source_column: customer_country_code
         data_type: STRING
         title: Customer Country Code
+        description: ISO code of the customer's country (US, CA), used for country area maps.
         tags:
           - Customer
         value_type: GEO_AREA
         geo_area_config:
           collection:
             id: countries
-            kind: STATIC
+        is_nullable: true
+        null_value_join_replacement: _
   customer_email:
     type: attribute
     source_column: customer_email
     data_type: STRING
-    title: Customer email
-    description: Customer email
+    title: Customer Email
+    description: Email address of the customer. For lookups and detail tables, not for grouping.
     tags:
       - Customer
+    is_nullable: true
+    null_value_join_replacement: _
   customer_id:
     type: attribute
     source_column: customer_id
     data_type: STRING
-    title: Customer id
-    description: Customer id
+    title: Customer
+    description: Unique customer. Displays as the customer's name; use it to count, rank or list customers.
     tags:
       - Customer
+    is_nullable: false
+    null_value_join_replacement: _
     labels:
       customer_name:
         source_column: ls__customer_id__customer_name
         data_type: STRING
-        title: Customer name
-        description: Customer name
+        title: Customer Name
+        description: Full name of the customer.
         tags:
           - Customer
+        is_nullable: true
+        null_value_join_replacement: _
   customer_state:
     type: attribute
     source_column: customer_state
     data_type: STRING
-    title: Customer state
-    description: Customer state
+    title: Customer State
+    description: State or province of the customer (US states, Canadian provinces). Has a region-code label for area maps.
     tags:
       - Customer
+    is_nullable: true
+    null_value_join_replacement: _
     labels:
       customer_state.customer_region_code:
         source_column: customer_region_code
         data_type: STRING
-        title: Customer Region Code
+        title: Customer State Code
+        description: Region code of the customer's state or province (for example US-CA), used for state area maps.
         tags:
           - Customer
         value_type: GEO_AREA
         geo_area_config:
           collection:
             id: regions
-            kind: STATIC
+        is_nullable: true
+        null_value_join_replacement: _
 
 references:
   - dataset: user_created_date
@@ -112,3 +132,10 @@ references:
       - source_column: customer_created_date
         data_type: DATE
         target: user_created_date
+        is_nullable: true
+        null_value_join_replacement: 2010-01-01
+
+workspace_data_filters:
+  - filter_id: WDF__CLIENT_ID
+    source_column: wdf__client_id
+    data_type: STRING

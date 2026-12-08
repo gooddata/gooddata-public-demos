@@ -8,8 +8,8 @@
 type: bar_chart
 id: bottom_10_customers_by_revenue
 
-title: Bottom 10 Customers by Revenue
-description: Highlights the bottom 10 customers ranked by total net sales, offering a clear view into the least valuable buyers by revenue contribution.
+title: Bottom 10 Customers by Net Sales
+description: The ten customers with the lowest net sales.
 
 query:
   fields:

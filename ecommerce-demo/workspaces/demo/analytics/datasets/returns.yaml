@@ -9,7 +9,7 @@ id: returns
 table_path: ECOMMERCE_DEMO_SCHEMA/returns
 
 title: Returns
-description: Returns
+description: "One row per returned product: returned quantity, refunded amount and unit cost. Linked to the original order, customer, product and the return date."
 tags:
   - Returns
 
@@ -20,34 +20,42 @@ fields:
     type: attribute
     source_column: return_id
     data_type: STRING
-    title: Return id
-    description: Return id
+    title: Return
+    description: Unique return of a product. Count it to get the number of returns.
     tags:
       - Returns
+    is_nullable: false
+    null_value_join_replacement: _
   return_unit_cost:
     type: fact
     source_column: return_unit_cost
     data_type: NUMERIC
-    title: Return unit cost
-    description: Return unit cost
+    title: Return Unit Cost
+    description: Cost of one returned unit, used to take returned goods out of COGS.
     tags:
       - Returns
+    is_nullable: true
+    null_value_join_replacement: "0"
   return_unit_paid_amount:
     type: fact
     source_column: return_unit_paid_amount
     data_type: NUMERIC
-    title: Return unit paid amount
-    description: Return unit paid amount
+    title: Refund per Unit
+    description: Amount refunded to the customer for one returned unit.
     tags:
       - Returns
+    is_nullable: true
+    null_value_join_replacement: "0"
   return_unit_quantity:
     type: fact
     source_column: return_unit_quantity
     data_type: NUMERIC
-    title: Return unit quantity
-    description: Return unit quantity
+    title: Returned Quantity
+    description: Number of units returned.
     tags:
       - Returns
+    is_nullable: true
+    null_value_join_replacement: "0"
 
 references:
   - dataset: customer
@@ -55,23 +63,38 @@ references:
       - source_column: customer__customer_id
         data_type: STRING
         target: customer_id
+        is_nullable: true
+        null_value_join_replacement: _
   - dataset: date
     sources:
       - source_column: date
-        data_type: TIMESTAMP
+        data_type: TIMESTAMP_TZ
         target: date
+        is_nullable: true
+        null_value_join_replacement: 2010-01-01 00:00:00
   - dataset: orders
     sources:
       - source_column: order__order_id
         data_type: STRING
         target: order_id
+        is_nullable: true
+        null_value_join_replacement: _
   - dataset: product
     sources:
       - source_column: product__product_id
         data_type: STRING
         target: product_id
+        is_nullable: true
+        null_value_join_replacement: _
   - dataset: return_date
     sources:
       - source_column: return_date
-        data_type: TIMESTAMP
+        data_type: TIMESTAMP_TZ
         target: return_date
+        is_nullable: true
+        null_value_join_replacement: 2010-01-01 00:00:00
+
+workspace_data_filters:
+  - filter_id: WDF__CLIENT_ID
+    source_column: wdf__client_id
+    data_type: STRING

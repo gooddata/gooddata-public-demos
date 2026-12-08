@@ -6,12 +6,8 @@
 type: date
 id: user_created_date
 
-title: User created date
-description: |-
-  User created date dimension. Granularity attribute definitions:
-  Day of Year = ordinal day in year, 1–366; Hour of Day  = hour of day, 0–23;
-  Minute of Hour = minute within hour, 0–59; Week/Year = week number in year;
-  Day of Month = day of month, 1–31; Week of Year  = week of year, 1–53..
+title: Customer Signup Date
+description: Date the customer account was created. Use only for questions about signups or customer age, not for sales trends.
 tags:
   - Date
 

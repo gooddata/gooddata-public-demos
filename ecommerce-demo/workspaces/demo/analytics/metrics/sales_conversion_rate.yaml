@@ -6,8 +6,8 @@
 type: metric
 id: sales_conversion_rate
 
-title: Sales Conversion Rate
-description: Measures the percentage of active customers who completed a purchase by placing at least one order.
+title: Orders per Active Customer (All Statuses)
+description: Orders in any status divided by active customers. Not a percentage; use Orders per Customer for completed orders.
 
 maql: Select({metric/number_of_orders}/{metric/active_customers})
 format: "#,##0.00"

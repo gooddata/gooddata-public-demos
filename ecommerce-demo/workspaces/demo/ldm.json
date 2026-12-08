@@ -2,152 +2,164 @@
   "ldm": {
     "datasets": [
       {
-        "aggregatedFacts": [],
-        "attributes": [
-          {
-            "description": "City where customer's headquarter is based.",
-            "id": "customer_city",
-            "labels": [
-              {
-                "description": "City pushpin latitude",
-                "id": "geo__customer_city__city_pushpin_latitude",
-                "sourceColumn": "geo__customer_city__city_pushpin_latitude",
-                "sourceColumnDataType": "STRING",
-                "tags": [
-                  "Customer"
-                ],
-                "title": "City pushpin latitude",
-                "valueType": "GEO_LATITUDE"
-              },
-              {
-                "description": "City pushpin longitude",
-                "id": "geo__customer_city__city_pushpin_longitude",
-                "sourceColumn": "geo__customer_city__city_pushpin_longitude",
-                "sourceColumnDataType": "STRING",
-                "tags": [
-                  "Customer"
-                ],
-                "title": "City pushpin longitude",
-                "valueType": "GEO_LONGITUDE"
-              }
-            ],
-            "sourceColumn": "customer_city",
-            "sourceColumnDataType": "STRING",
-            "tags": [
-              "Customer"
-            ],
-            "title": "Customer city"
-          },
-          {
-            "description": "Customer country",
-            "id": "customer_country",
-            "labels": [
-              {
-                "description": "",
-                "geoAreaConfig": {
-                  "collection": {
-                    "id": "countries",
-                    "kind": "STATIC"
-                  }
-                },
-                "id": "customer_country.customer_country_code",
-                "sourceColumn": "customer_country_code",
-                "sourceColumnDataType": "STRING",
-                "tags": [
-                  "Customer"
-                ],
-                "title": "Customer Country Code",
-                "valueType": "GEO_AREA"
-              }
-            ],
-            "sourceColumn": "customer_country",
-            "sourceColumnDataType": "STRING",
-            "tags": [
-              "Customer"
-            ],
-            "title": "Customer country"
-          },
-          {
-            "description": "Customer email",
-            "id": "customer_email",
-            "labels": [],
-            "sourceColumn": "customer_email",
-            "sourceColumnDataType": "STRING",
-            "tags": [
-              "Customer"
-            ],
-            "title": "Customer email"
-          },
-          {
-            "description": "Customer id",
-            "id": "customer_id",
-            "labels": [
-              {
-                "description": "Customer name",
-                "id": "customer_name",
-                "sourceColumn": "ls__customer_id__customer_name",
-                "sourceColumnDataType": "STRING",
-                "tags": [
-                  "Customer"
-                ],
-                "title": "Customer name"
-              }
-            ],
-            "sourceColumn": "customer_id",
-            "sourceColumnDataType": "STRING",
-            "tags": [
-              "Customer"
-            ],
-            "title": "Customer id"
-          },
-          {
-            "description": "Customer state",
-            "id": "customer_state",
-            "labels": [
-              {
-                "description": "",
-                "geoAreaConfig": {
-                  "collection": {
-                    "id": "regions",
-                    "kind": "STATIC"
-                  }
-                },
-                "id": "customer_state.customer_region_code",
-                "sourceColumn": "customer_region_code",
-                "sourceColumnDataType": "STRING",
-                "tags": [
-                  "Customer"
-                ],
-                "title": "Customer Region Code",
-                "valueType": "GEO_AREA"
-              }
-            ],
-            "sourceColumn": "customer_state",
-            "sourceColumnDataType": "STRING",
-            "tags": [
-              "Customer"
-            ],
-            "title": "Customer state"
-          }
-        ],
-        "dataSourceTableId": {
-          "dataSourceId": "gdc_ds_ecommerce_demo",
-          "id": "customer",
-          "path": [
-            "ECOMMERCE_DEMO_SCHEMA",
-            "customer"
-          ],
-          "type": "dataSource"
-        },
-        "description": "Customer",
-        "facts": [],
+        "id": "customer",
+        "title": "Customer",
+        "description": "One row per customer: who the customer is (name, email) and where they are (city, state, country). Joined to order lines and returns; signup date is in User Created Date.",
         "grain": [
           {
             "id": "customer_id",
             "type": "attribute"
           }
         ],
-        "id": "customer",
+        "attributes": [
+          {
+            "id": "customer_city",
+            "title": "Customer City",
+            "description": "City where the customer is based. Has latitude/longitude labels for city-level maps.",
+            "labels": [
+              {
+                "id": "geo__customer_city__city_pushpin_latitude",
+                "title": "Customer City (Latitude)",
+                "description": "Latitude of the customer's city, used to place points on maps.",
+                "sourceColumn": "geo__customer_city__city_pushpin_latitude",
+                "sourceColumnDataType": "STRING",
+                "tags": [
+                  "Customer"
+                ],
+                "valueType": "GEO_LATITUDE",
+                "isNullable": true,
+                "nullValue": "_"
+              },
+              {
+                "id": "geo__customer_city__city_pushpin_longitude",
+                "title": "Customer City (Longitude)",
+                "description": "Longitude of the customer's city, used to place points on maps.",
+                "sourceColumn": "geo__customer_city__city_pushpin_longitude",
+                "sourceColumnDataType": "STRING",
+                "tags": [
+                  "Customer"
+                ],
+                "valueType": "GEO_LONGITUDE",
+                "isNullable": true,
+                "nullValue": "_"
+              }
+            ],
+            "tags": [
+              "Customer"
+            ],
+            "sourceColumn": "customer_city",
+            "sourceColumnDataType": "STRING",
+            "isNullable": true,
+            "nullValue": "_"
+          },
+          {
+            "id": "customer_country",
+            "title": "Customer Country",
+            "description": "Country of the customer: United States or Canada. Use it for anything about regions, markets or countries.",
+            "labels": [
+              {
+                "id": "customer_country.customer_country_code",
+                "title": "Customer Country Code",
+                "description": "ISO code of the customer's country (US, CA), used for country area maps.",
+                "sourceColumn": "customer_country_code",
+                "sourceColumnDataType": "STRING",
+                "tags": [
+                  "Customer"
+                ],
+                "valueType": "GEO_AREA",
+                "geoAreaConfig": {
+                  "collection": {
+                    "id": "countries",
+                    "kind": "STATIC"
+                  }
+                },
+                "isNullable": true,
+                "nullValue": "_"
+              }
+            ],
+            "tags": [
+              "Customer"
+            ],
+            "sourceColumn": "customer_country",
+            "sourceColumnDataType": "STRING",
+            "isNullable": true,
+            "nullValue": "_"
+          },
+          {
+            "id": "customer_email",
+            "title": "Customer Email",
+            "description": "Email address of the customer. For lookups and detail tables, not for grouping.",
+            "labels": [],
+            "tags": [
+              "Customer"
+            ],
+            "sourceColumn": "customer_email",
+            "sourceColumnDataType": "STRING",
+            "isNullable": true,
+            "nullValue": "_"
+          },
+          {
+            "id": "customer_id",
+            "title": "Customer",
+            "description": "Unique customer. Displays as the customer's name; use it to count, rank or list customers.",
+            "labels": [
+              {
+                "id": "customer_name",
+                "title": "Customer Name",
+                "description": "Full name of the customer.",
+                "sourceColumn": "ls__customer_id__customer_name",
+                "sourceColumnDataType": "STRING",
+                "tags": [
+                  "Customer"
+                ],
+                "isNullable": true,
+                "nullValue": "_"
+              }
+            ],
+            "tags": [
+              "Customer"
+            ],
+            "sourceColumn": "customer_id",
+            "sourceColumnDataType": "STRING",
+            "isNullable": false,
+            "nullValue": "_"
+          },
+          {
+            "id": "customer_state",
+            "title": "Customer State",
+            "description": "State or province of the customer (US states, Canadian provinces). Has a region-code label for area maps.",
+            "labels": [
+              {
+                "id": "customer_state.customer_region_code",
+                "title": "Customer State Code",
+                "description": "Region code of the customer's state or province (for example US-CA), used for state area maps.",
+                "sourceColumn": "customer_region_code",
+                "sourceColumnDataType": "STRING",
+                "tags": [
+                  "Customer"
+                ],
+                "valueType": "GEO_AREA",
+                "geoAreaConfig": {
+                  "collection": {
+                    "id": "regions",
+                    "kind": "STATIC"
+                  }
+                },
+                "isNullable": true,
+                "nullValue": "_"
+              }
+            ],
+            "tags": [
+              "Customer"
+            ],
+            "sourceColumn": "customer_state",
+            "sourceColumnDataType": "STRING",
+            "isNullable": true,
+            "nullValue": "_"
+          }
+        ],
+        "facts": [],
+        "aggregatedFacts": [],
         "references": [
           {
             "identifier": {
@@ -162,70 +174,88 @@
                 "target": {
                   "id": "user_created_date",
                   "type": "date"
-                }
+                },
+                "isNullable": true,
+                "nullValue": "2010-01-01"
               }
             ]
           }
         ],
+        "dataSourceTableId": {
+          "id": "customer",
+          "dataSourceId": "gdc_ds_ecommerce_demo",
+          "type": "dataSource",
+          "path": [
+            "ECOMMERCE_DEMO_SCHEMA",
+            "customer"
+          ]
+        },
         "tags": [
           "Customer"
         ],
-        "title": "Customer"
+        "workspaceDataFilterReferences": [
+          {
+            "filterId": {
+              "id": "WDF__CLIENT_ID",
+              "type": "workspaceDataFilter"
+            },
+            "filterColumn": "wdf__client_id",
+            "filterColumnDataType": "STRING"
+          }
+        ]
       },
       {
-        "aggregatedFacts": [],
-        "attributes": [
-          {
-            "description": "Monthly inventory id",
-            "id": "monthly_inventory_id",
-            "labels": [],
-            "sourceColumn": "monthly_inventory_id",
-            "sourceColumnDataType": "STRING",
-            "tags": [
-              "Monthly inventory"
-            ],
-            "title": "Monthly inventory id"
-          }
-        ],
-        "dataSourceTableId": {
-          "dataSourceId": "gdc_ds_ecommerce_demo",
-          "id": "monthlyinventory",
-          "path": [
-            "ECOMMERCE_DEMO_SCHEMA",
-            "monthlyinventory"
-          ],
-          "type": "dataSource"
-        },
-        "description": "Monthly inventory snapshot by product, tracking quantity at beginning of month (BOM) and end of month (EOM) for stock and turnover analysis.",
-        "facts": [
-          {
-            "description": "Monthly quantity bom",
-            "id": "monthly_quantity_bom",
-            "sourceColumn": "monthly_quantity_bom",
-            "sourceColumnDataType": "NUMERIC",
-            "tags": [
-              "Monthly inventory"
-            ],
-            "title": "Monthly quantity bom"
-          },
-          {
-            "description": "Monthly quantity eom",
-            "id": "monthly_quantity_eom",
-            "sourceColumn": "monthly_quantity_eom",
-            "sourceColumnDataType": "NUMERIC",
-            "tags": [
-              "Monthly inventory"
-            ],
-            "title": "Monthly quantity eom"
-          }
-        ],
+        "id": "monthlyinventory",
+        "title": "Monthly Inventory",
+        "description": "Monthly stock snapshot per product: quantity at the beginning (BOM) and end (EOM) of the month, for stock level and inventory turnover analysis.",
         "grain": [
           {
             "id": "monthly_inventory_id",
             "type": "attribute"
           }
         ],
-        "id": "monthlyinventory",
+        "attributes": [
+          {
+            "id": "monthly_inventory_id",
+            "title": "Inventory Snapshot",
+            "description": "Unique monthly inventory record (one product in one month).",
+            "labels": [],
+            "tags": [
+              "Monthly inventory"
+            ],
+            "sourceColumn": "monthly_inventory_id",
+            "sourceColumnDataType": "STRING",
+            "isNullable": false,
+            "nullValue": "_"
+          }
+        ],
+        "facts": [
+          {
+            "id": "monthly_quantity_bom",
+            "title": "Stock at Beginning of Month",
+            "description": "Units of the product in stock on the first day of the month (BOM).",
+            "sourceColumn": "monthly_quantity_bom",
+            "sourceColumnDataType": "NUMERIC",
+            "tags": [
+              "Monthly inventory"
+            ],
+            "isNullable": true,
+            "nullValue": "0"
+          },
+          {
+            "id": "monthly_quantity_eom",
+            "title": "Stock at End of Month",
+            "description": "Units of the product in stock on the last day of the month (EOM).",
+            "sourceColumn": "monthly_quantity_eom",
+            "sourceColumnDataType": "NUMERIC",
+            "tags": [
+              "Monthly inventory"
+            ],
+            "isNullable": true,
+            "nullValue": "0"
+          }
+        ],
+        "aggregatedFacts": [],
         "references": [
           {
             "identifier": {
@@ -236,11 +266,13 @@
             "sources": [
               {
                 "column": "date",
-                "dataType": "TIMESTAMP",
+                "dataType": "TIMESTAMP_TZ",
                 "target": {
                   "id": "date",
                   "type": "date"
-                }
+                },
+                "isNullable": true,
+                "nullValue": "2010-01-01 00:00:00"
               }
             ]
           },
@@ -257,107 +289,102 @@
                 "target": {
                   "id": "inventory_month",
                   "type": "date"
-                }
+                },
+                "isNullable": true,
+                "nullValue": "2010-01-01"
               }
             ]
-          },
-          {
-            "identifier": {
-              "id": "product",
-              "type": "dataset"
-            },
-            "multivalue": false,
-            "sources": [
-              {
-                "column": "product__product_id",
-                "dataType": "STRING",
-                "target": {
-                  "id": "product_id",
-                  "type": "attribute"
-                }
-              }
-            ]
-          }
-        ],
-        "tags": [
-          "Monthly inventory"
-        ],
-        "title": "Monthly inventory"
-      },
-      {
-        "aggregatedFacts": [],
-        "attributes": [
-          {
-            "description": "Order line id",
-            "id": "order_line_id",
-            "labels": [],
-            "sourceColumn": "order_line_id",
-            "sourceColumnDataType": "STRING",
-            "tags": [
-              "Order lines"
-            ],
-            "title": "Order line id"
           }
         ],
         "dataSourceTableId": {
+          "id": "monthlyinventory",
           "dataSourceId": "gdc_ds_ecommerce_demo",
-          "id": "order_lines",
+          "type": "dataSource",
           "path": [
             "ECOMMERCE_DEMO_SCHEMA",
-            "order_lines"
-          ],
-          "type": "dataSource"
+            "monthlyinventory"
+          ]
         },
-        "description": "Order lines",
-        "facts": [
-          {
-            "description": "Cost per unit for the order line (cost of goods sold per unit), used for margin and profitability analysis.",
-            "id": "order_unit_cost",
-            "sourceColumn": "order_unit_cost",
-            "sourceColumnDataType": "NUMERIC",
-            "tags": [
-              "Order lines"
-            ],
-            "title": "Unit cost"
-          },
-          {
-            "description": "Order unit discount",
-            "id": "order_unit_discount",
-            "sourceColumn": "order_unit_discount",
-            "sourceColumnDataType": "NUMERIC",
-            "tags": [
-              "Order lines"
-            ],
-            "title": "Order unit discount"
-          },
-          {
-            "description": "Selling price per unit for the order line before discounts, used for revenue and pricing analysis.",
-            "id": "order_unit_price",
-            "sourceColumn": "order_unit_price",
-            "sourceColumnDataType": "NUMERIC",
-            "tags": [
-              "Order lines"
-            ],
-            "title": "Unit price"
-          },
-          {
-            "description": "Order unit quantity",
-            "id": "order_unit_quantity",
-            "sourceColumn": "order_unit_quantity",
-            "sourceColumnDataType": "NUMERIC",
-            "tags": [
-              "Order lines"
-            ],
-            "title": "Order unit quantity"
-          }
-        ],
+        "tags": [
+          "Monthly inventory"
+        ]
+      },
+      {
+        "id": "order_lines",
+        "title": "Order Lines",
+        "description": "One row per product on an order: unit price, unit cost, discount and quantity. The main fact table for sales, cost and margin; linked to Orders, Customer, Product and Date.",
         "grain": [
           {
             "id": "order_line_id",
             "type": "attribute"
           }
         ],
-        "id": "order_lines",
+        "attributes": [
+          {
+            "id": "order_line_id",
+            "title": "Order Line",
+            "description": "Unique line of an order (one product on one order).",
+            "labels": [],
+            "tags": [
+              "Order lines"
+            ],
+            "sourceColumn": "order_line_id",
+            "sourceColumnDataType": "STRING",
+            "isNullable": false,
+            "nullValue": "_"
+          }
+        ],
+        "facts": [
+          {
+            "id": "order_unit_cost",
+            "title": "Unit Cost",
+            "description": "Cost of one unit to the business (cost of goods sold per unit). Used for COGS, gross profit and margin.",
+            "sourceColumn": "order_unit_cost",
+            "sourceColumnDataType": "NUMERIC",
+            "tags": [
+              "Order lines"
+            ],
+            "isNullable": true,
+            "nullValue": "0"
+          },
+          {
+            "id": "order_unit_discount",
+            "title": "Discount Amount",
+            "description": "Discount granted on the order line, in currency. Summed into Total Discounts for processed orders.",
+            "sourceColumn": "order_unit_discount",
+            "sourceColumnDataType": "NUMERIC",
+            "tags": [
+              "Order lines"
+            ],
+            "isNullable": true,
+            "nullValue": "0"
+          },
+          {
+            "id": "order_unit_price",
+            "title": "Unit Price",
+            "description": "Selling price of one unit on the order line, before discount. Multiply by Quantity for the line amount.",
+            "sourceColumn": "order_unit_price",
+            "sourceColumnDataType": "NUMERIC",
+            "tags": [
+              "Order lines"
+            ],
+            "isNullable": true,
+            "nullValue": "0"
+          },
+          {
+            "id": "order_unit_quantity",
+            "title": "Quantity",
+            "description": "Number of units ordered on the order line.",
+            "sourceColumn": "order_unit_quantity",
+            "sourceColumnDataType": "NUMERIC",
+            "tags": [
+              "Order lines"
+            ],
+            "isNullable": true,
+            "nullValue": "0"
+          }
+        ],
+        "aggregatedFacts": [],
         "references": [
           {
             "identifier": {
@@ -372,7 +399,9 @@
                 "target": {
                   "id": "customer_id",
                   "type": "attribute"
-                }
+                },
+                "isNullable": true,
+                "nullValue": "_"
               }
             ]
           },
@@ -385,11 +414,13 @@
             "sources": [
               {
                 "column": "date",
-                "dataType": "TIMESTAMP",
+                "dataType": "TIMESTAMP_TZ",
                 "target": {
                   "id": "date",
                   "type": "date"
-                }
+                },
+                "isNullable": true,
+                "nullValue": "2010-01-01 00:00:00"
               }
             ]
           },
@@ -402,11 +433,13 @@
             "sources": [
               {
                 "column": "order_date",
-                "dataType": "TIMESTAMP",
+                "dataType": "TIMESTAMP_TZ",
                 "target": {
                   "id": "order_date",
                   "type": "date"
-                }
+                },
+                "isNullable": true,
+                "nullValue": "2010-01-01 00:00:00"
               }
             ]
           },
@@ -423,7 +456,9 @@
                 "target": {
                   "id": "order_id",
                   "type": "attribute"
-                }
+                },
+                "isNullable": true,
+                "nullValue": "_"
               }
             ]
           },
@@ -440,257 +475,319 @@
                 "target": {
                   "id": "product_id",
                   "type": "attribute"
-                }
+                },
+                "isNullable": true,
+                "nullValue": "_"
               }
             ]
           }
         ],
+        "dataSourceTableId": {
+          "id": "order_lines",
+          "dataSourceId": "gdc_ds_ecommerce_demo",
+          "type": "dataSource",
+          "path": [
+            "ECOMMERCE_DEMO_SCHEMA",
+            "order_lines"
+          ]
+        },
         "tags": [
           "Order lines"
         ],
-        "title": "Order lines"
+        "workspaceDataFilterReferences": [
+          {
+            "filterId": {
+              "id": "WDF__CLIENT_ID",
+              "type": "workspaceDataFilter"
+            },
+            "filterColumn": "wdf__client_id",
+            "filterColumnDataType": "STRING"
+          }
+        ]
       },
       {
-        "aggregatedFacts": [],
-        "attributes": [
-          {
-            "description": "Order id",
-            "id": "order_id",
-            "labels": [],
-            "sourceColumn": "order_id",
-            "sourceColumnDataType": "STRING",
-            "tags": [
-              "Orders"
-            ],
-            "title": "Order id"
-          },
-          {
-            "description": "Order status",
-            "id": "order_status",
-            "labels": [],
-            "sourceColumn": "order_status",
-            "sourceColumnDataType": "STRING",
-            "tags": [
-              "Orders"
-            ],
-            "title": "Order status"
-          }
-        ],
-        "dataSourceTableId": {
-          "dataSourceId": "gdc_ds_ecommerce_demo",
-          "id": "orders",
-          "path": [
-            "ECOMMERCE_DEMO_SCHEMA",
-            "orders"
-          ],
-          "type": "dataSource"
-        },
-        "description": "Orders",
-        "facts": [],
+        "id": "orders",
+        "title": "Orders",
+        "description": "One row per order (header). Holds the order status (Processed, In Cart, Canceled); the amounts and quantities live in Order Lines.",
         "grain": [
           {
             "id": "order_id",
             "type": "attribute"
           }
         ],
-        "id": "orders",
+        "attributes": [
+          {
+            "id": "order_id",
+            "title": "Order",
+            "description": "Unique order. Count it to get the number of orders.",
+            "labels": [],
+            "tags": [
+              "Orders"
+            ],
+            "sourceColumn": "order_id",
+            "sourceColumnDataType": "STRING",
+            "isNullable": false,
+            "nullValue": "_"
+          },
+          {
+            "id": "order_status",
+            "title": "Order Status",
+            "description": "Where the order is in its life cycle: Processed (paid and fulfilled), In Cart (started, not paid) or Canceled. Sales, revenue and net orders count Processed orders only.",
+            "labels": [],
+            "tags": [
+              "Orders"
+            ],
+            "sourceColumn": "order_status",
+            "sourceColumnDataType": "STRING",
+            "isNullable": true,
+            "nullValue": "_"
+          }
+        ],
+        "facts": [],
+        "aggregatedFacts": [],
         "references": [],
+        "dataSourceTableId": {
+          "id": "orders",
+          "dataSourceId": "gdc_ds_ecommerce_demo",
+          "type": "dataSource",
+          "path": [
+            "ECOMMERCE_DEMO_SCHEMA",
+            "orders"
+          ]
+        },
         "tags": [
           "Orders"
         ],
-        "title": "Orders"
+        "workspaceDataFilterReferences": [
+          {
+            "filterId": {
+              "id": "WDF__CLIENT_ID",
+              "type": "workspaceDataFilter"
+            },
+            "filterColumn": "wdf__client_id",
+            "filterColumnDataType": "STRING"
+          }
+        ]
       },
       {
-        "aggregatedFacts": [],
+        "id": "product",
+        "title": "Product",
+        "description": "One row per product: name, brand, category, image and customer rating.",
+        "grain": [
+          {
+            "id": "product_id",
+            "type": "attribute"
+          }
+        ],
         "attributes": [
           {
-            "description": "Product brand",
             "id": "product_brand",
+            "title": "Product Brand",
+            "description": "Brand of the product, for example Adidas, Apple, IKEA or Nike (39 brands).",
             "labels": [],
+            "tags": [
+              "Product"
+            ],
             "sourceColumn": "product_brand",
             "sourceColumnDataType": "STRING",
+            "isNullable": true,
+            "nullValue": "_"
+          },
+          {
+            "id": "product_category",
+            "title": "Product Category",
+            "description": "Product category: Audio & Video Accessories, Clothing, Computers & Accessories, Furniture or Home Goods.",
+            "labels": [],
             "tags": [
               "Product"
             ],
-            "title": "Product brand"
-          },
-          {
-            "description": "Product category",
-            "id": "product_category",
-            "labels": [],
             "sourceColumn": "product_category",
             "sourceColumnDataType": "STRING",
-            "tags": [
-              "Product"
-            ],
-            "title": "Product category"
+            "isNullable": true,
+            "nullValue": "_"
           },
           {
-            "description": "Product id",
             "id": "product_id",
+            "title": "Product",
+            "description": "Unique product. Displays as the product name; has an image label for product cards.",
             "labels": [
               {
-                "description": "Product id image web",
                 "id": "product_id_image_web",
+                "title": "Product Image (Picture)",
+                "description": "Product photo rendered as an image, for product cards and image tables.",
                 "sourceColumn": "ls__product_id__product_id_image_web",
                 "sourceColumnDataType": "STRING",
                 "tags": [
                   "Product"
                 ],
-                "title": "Product id image web",
-                "valueType": "IMAGE"
+                "valueType": "IMAGE",
+                "isNullable": true,
+                "nullValue": "_"
               },
               {
-                "description": "Product name",
                 "id": "product_name",
+                "title": "Product Name",
+                "description": "Name of the product.",
                 "sourceColumn": "ls__product_id__product_name",
                 "sourceColumnDataType": "STRING",
                 "tags": [
                   "Product"
                 ],
-                "title": "Product name"
+                "isNullable": true,
+                "nullValue": "_"
               }
             ],
-            "sourceColumn": "product_id",
-            "sourceColumnDataType": "STRING",
             "tags": [
               "Product"
             ],
-            "title": "Product id"
+            "sourceColumn": "product_id",
+            "sourceColumnDataType": "STRING",
+            "isNullable": false,
+            "nullValue": "_"
           },
           {
-            "description": "Product image",
             "id": "product_image",
+            "title": "Product Image",
+            "description": "Link to the product photo.",
             "labels": [
               {
-                "description": "Product image web",
                 "id": "product_image_web",
+                "title": "Product Image (Link)",
+                "description": "Web address of the product photo.",
                 "sourceColumn": "ls__product_image__product_image_web",
                 "sourceColumnDataType": "STRING",
                 "tags": [
                   "Product"
                 ],
-                "title": "Product image web"
+                "isNullable": true,
+                "nullValue": "_"
               }
+            ],
+            "tags": [
+              "Product"
             ],
             "sourceColumn": "product_image",
             "sourceColumnDataType": "STRING",
-            "tags": [
-              "Product"
-            ],
-            "title": "Product image"
+            "isNullable": true,
+            "nullValue": "_"
           },
           {
-            "description": "Rating category or label for the product (dimension for filtering and grouping).",
             "id": "product_rating",
+            "title": "Product Rating",
+            "description": "Customer rating of the product shown as stars, from * (1) to ***** (5). For grouping and filtering; use the Average Product Rating metric for averages.",
             "labels": [],
-            "sourceColumn": "product_rating",
-            "sourceColumnDataType": "STRING",
             "tags": [
               "Product"
             ],
-            "title": "Product rating"
+            "sourceColumn": "product_rating",
+            "sourceColumnDataType": "STRING",
+            "isNullable": true,
+            "nullValue": "_"
           }
         ],
-        "dataSourceTableId": {
-          "dataSourceId": "gdc_ds_ecommerce_demo",
-          "id": "product",
-          "path": [
-            "ECOMMERCE_DEMO_SCHEMA",
-            "product"
-          ],
-          "type": "dataSource"
-        },
-        "description": "Product",
         "facts": [
           {
-            "description": "Rating",
             "id": "rating",
+            "title": "Rating (1–5)",
+            "description": "Numeric customer rating of the product from 1 to 5. Average it for the product rating score.",
             "sourceColumn": "rating",
             "sourceColumnDataType": "NUMERIC",
             "tags": [
               "Product"
             ],
-            "title": "Rating"
+            "isNullable": true,
+            "nullValue": "0"
           }
         ],
-        "grain": [
-          {
-            "id": "product_id",
-            "type": "attribute"
-          }
-        ],
-        "id": "product",
+        "aggregatedFacts": [],
         "references": [],
+        "dataSourceTableId": {
+          "id": "product",
+          "dataSourceId": "gdc_ds_ecommerce_demo",
+          "type": "dataSource",
+          "path": [
+            "ECOMMERCE_DEMO_SCHEMA",
+            "product"
+          ]
+        },
         "tags": [
           "Product"
         ],
-        "title": "Product"
+        "workspaceDataFilterReferences": [
+          {
+            "filterId": {
+              "id": "WDF__PRODUCT_CATEGORY",
+              "type": "workspaceDataFilter"
+            },
+            "filterColumn": "wdf__product_category",
+            "filterColumnDataType": "STRING"
+          }
+        ]
       },
       {
-        "aggregatedFacts": [],
+        "id": "returns",
+        "title": "Returns",
+        "description": "One row per returned product: returned quantity, refunded amount and unit cost. Linked to the original order, customer, product and the return date.",
+        "grain": [
+          {
+            "id": "return_id",
+            "type": "attribute"
+          }
+        ],
         "attributes": [
           {
-            "description": "Return id",
             "id": "return_id",
+            "title": "Return",
+            "description": "Unique return of a product. Count it to get the number of returns.",
             "labels": [],
-            "sourceColumn": "return_id",
-            "sourceColumnDataType": "STRING",
             "tags": [
               "Returns"
             ],
-            "title": "Return id"
+            "sourceColumn": "return_id",
+            "sourceColumnDataType": "STRING",
+            "isNullable": false,
+            "nullValue": "_"
           }
         ],
-        "dataSourceTableId": {
-          "dataSourceId": "gdc_ds_ecommerce_demo",
-          "id": "returns",
-          "path": [
-            "ECOMMERCE_DEMO_SCHEMA",
-            "returns"
-          ],
-          "type": "dataSource"
-        },
-        "description": "Returns",
         "facts": [
           {
-            "description": "Return unit cost",
             "id": "return_unit_cost",
+            "title": "Return Unit Cost",
+            "description": "Cost of one returned unit, used to take returned goods out of COGS.",
             "sourceColumn": "return_unit_cost",
             "sourceColumnDataType": "NUMERIC",
             "tags": [
               "Returns"
             ],
-            "title": "Return unit cost"
+            "isNullable": true,
+            "nullValue": "0"
           },
           {
-            "description": "Return unit paid amount",
             "id": "return_unit_paid_amount",
+            "title": "Refund per Unit",
+            "description": "Amount refunded to the customer for one returned unit.",
             "sourceColumn": "return_unit_paid_amount",
             "sourceColumnDataType": "NUMERIC",
             "tags": [
               "Returns"
             ],
-            "title": "Return unit paid amount"
+            "isNullable": true,
+            "nullValue": "0"
           },
           {
-            "description": "Return unit quantity",
             "id": "return_unit_quantity",
+            "title": "Returned Quantity",
+            "description": "Number of units returned.",
             "sourceColumn": "return_unit_quantity",
             "sourceColumnDataType": "NUMERIC",
             "tags": [
               "Returns"
             ],
-            "title": "Return unit quantity"
+            "isNullable": true,
+            "nullValue": "0"
           }
         ],
-        "grain": [
-          {
-            "id": "return_id",
-            "type": "attribute"
-          }
-        ],
-        "id": "returns",
+        "aggregatedFacts": [],
         "references": [
           {
             "identifier": {
@@ -705,7 +802,9 @@
                 "target": {
                   "id": "customer_id",
                   "type": "attribute"
-                }
+                },
+                "isNullable": true,
+                "nullValue": "_"
               }
             ]
           },
@@ -718,11 +817,13 @@
             "sources": [
               {
                 "column": "date",
-                "dataType": "TIMESTAMP",
+                "dataType": "TIMESTAMP_TZ",
                 "target": {
                   "id": "date",
                   "type": "date"
-                }
+                },
+                "isNullable": true,
+                "nullValue": "2010-01-01 00:00:00"
               }
             ]
           },
@@ -739,7 +840,9 @@
                 "target": {
                   "id": "order_id",
                   "type": "attribute"
-                }
+                },
+                "isNullable": true,
+                "nullValue": "_"
               }
             ]
           },
@@ -756,7 +859,9 @@
                 "target": {
                   "id": "product_id",
                   "type": "attribute"
-                }
+                },
+                "isNullable": true,
+                "nullValue": "_"
               }
             ]
           },
@@ -769,140 +874,166 @@
             "sources": [
               {
                 "column": "return_date",
-                "dataType": "TIMESTAMP",
+                "dataType": "TIMESTAMP_TZ",
                 "target": {
                   "id": "return_date",
                   "type": "date"
-                }
+                },
+                "isNullable": true,
+                "nullValue": "2010-01-01 00:00:00"
               }
             ]
           }
         ],
+        "dataSourceTableId": {
+          "id": "returns",
+          "dataSourceId": "gdc_ds_ecommerce_demo",
+          "type": "dataSource",
+          "path": [
+            "ECOMMERCE_DEMO_SCHEMA",
+            "returns"
+          ]
+        },
         "tags": [
           "Returns"
         ],
-        "title": "Returns"
+        "workspaceDataFilterReferences": [
+          {
+            "filterId": {
+              "id": "WDF__CLIENT_ID",
+              "type": "workspaceDataFilter"
+            },
+            "filterColumn": "wdf__client_id",
+            "filterColumnDataType": "STRING"
+          }
+        ]
       }
     ],
     "dateInstances": [
       {
-        "description": "Date dimension. Granularity attribute definitions:\nDay of Year = ordinal day in year, 1–366; Hour of Day = hour of day, 0–23;\nMinute of Hour = minute within hour, 0–59; Week/Year = week number in year;\nDay of Month = day of month, 1–31; Week of Year = week of year, 1–53.",
-        "granularities": [
-          "MINUTE",
-          "HOUR",
-          "DAY",
-          "WEEK",
-          "MONTH",
-          "QUARTER",
-          "YEAR",
-          "MINUTE_OF_HOUR",
-          "HOUR_OF_DAY",
-          "DAY_OF_WEEK",
-          "DAY_OF_MONTH",
-          "DAY_OF_YEAR",
-          "WEEK_OF_YEAR",
-          "MONTH_OF_YEAR",
-          "QUARTER_OF_YEAR"
-        ],
+        "id": "date",
+        "title": "Date",
+        "description": "Main date for all activity and the one to use by default: the order date for order lines, the return date for returns and the snapshot month for inventory. Dashboard date filters and trends use this date.",
         "granularitiesFormatting": {
           "titleBase": "",
           "titlePattern": "%titleBase - %granularityTitle"
         },
-        "id": "date",
+        "granularities": [
+          "MINUTE",
+          "MINUTE_OF_HOUR",
+          "HOUR",
+          "HOUR_OF_DAY",
+          "DAY",
+          "DAY_OF_WEEK",
+          "DAY_OF_MONTH",
+          "DAY_OF_YEAR",
+          "WEEK",
+          "WEEK_OF_YEAR",
+          "MONTH",
+          "MONTH_OF_YEAR",
+          "QUARTER",
+          "QUARTER_OF_YEAR",
+          "YEAR"
+        ],
         "tags": [
           "Date"
-        ],
-        "title": "Date"
+        ]
       },
       {
-        "description": "Inventory month dimension. Granularity attribute definitions:\nDay of Year = ordinal day in year, 1–366; Hour of Day  = hour of day, 0–23;\nMinute of Hour = minute within hour, 0–59; Week/Year = week number in year;\nDay of Month = day of month, 1–31; Week of Year  = week of year, 1–53.",
-        "granularities": [
-          "MINUTE",
-          "HOUR",
-          "DAY",
-          "WEEK",
-          "MONTH",
-          "QUARTER",
-          "YEAR",
-          "MINUTE_OF_HOUR",
-          "HOUR_OF_DAY",
-          "DAY_OF_WEEK",
-          "DAY_OF_MONTH",
-          "DAY_OF_YEAR",
-          "WEEK_OF_YEAR",
-          "MONTH_OF_YEAR",
-          "QUARTER_OF_YEAR"
-        ],
+        "id": "inventory_month",
+        "title": "Inventory Month",
+        "description": "Month of the inventory snapshot, on monthly inventory only.",
         "granularitiesFormatting": {
           "titleBase": "",
           "titlePattern": "%titleBase - %granularityTitle"
         },
-        "id": "inventory_month",
+        "granularities": [
+          "MINUTE",
+          "MINUTE_OF_HOUR",
+          "HOUR",
+          "HOUR_OF_DAY",
+          "DAY",
+          "DAY_OF_WEEK",
+          "DAY_OF_MONTH",
+          "DAY_OF_YEAR",
+          "WEEK",
+          "WEEK_OF_YEAR",
+          "MONTH",
+          "MONTH_OF_YEAR",
+          "QUARTER",
+          "QUARTER_OF_YEAR",
+          "YEAR"
+        ],
         "tags": [
           "Inventory month"
-        ],
-        "title": "Inventory month"
+        ]
       },
       {
-        "description": "Order date dimension. Granularity attribute definitions:\nDay of Year = ordinal day in year, 1–366; Hour of Day = hour of day, 0–23; Minute of Hour = minute within hour, 0–59; Week/Year = week number in year;\nDay of Month = day of month, 1–31; Week of Year = week of year, 1–53.",
-        "granularities": [
-          "MINUTE",
-          "HOUR",
-          "DAY",
-          "WEEK",
-          "MONTH",
-          "QUARTER",
-          "YEAR",
-          "MINUTE_OF_HOUR",
-          "HOUR_OF_DAY",
-          "DAY_OF_WEEK",
-          "DAY_OF_MONTH",
-          "DAY_OF_YEAR",
-          "WEEK_OF_YEAR",
-          "MONTH_OF_YEAR",
-          "QUARTER_OF_YEAR"
-        ],
+        "id": "order_date",
+        "title": "Order Date",
+        "description": "Date the order was placed, on order lines only. Prefer Date unless a question is specifically about when orders were placed.",
         "granularitiesFormatting": {
           "titleBase": "",
           "titlePattern": "%titleBase - %granularityTitle"
         },
-        "id": "order_date",
+        "granularities": [
+          "MINUTE",
+          "MINUTE_OF_HOUR",
+          "HOUR",
+          "HOUR_OF_DAY",
+          "DAY",
+          "DAY_OF_WEEK",
+          "DAY_OF_MONTH",
+          "DAY_OF_YEAR",
+          "WEEK",
+          "WEEK_OF_YEAR",
+          "MONTH",
+          "MONTH_OF_YEAR",
+          "QUARTER",
+          "QUARTER_OF_YEAR",
+          "YEAR"
+        ],
         "tags": [
           "Order date"
-        ],
-        "title": "Order date"
+        ]
       },
       {
-        "description": "Return date dimension. Granularity attribute definitions:\nInventory month dimension. Granularity attribute definitions:\nDay of Year = ordinal day in year, 1–366; Hour of Day  = hour of day, 0–23;\nMinute of Hour = minute within hour, 0–59; Week/Year = week number in year;\nDay of Month = day of month, 1–31; Week of Year  = week of year, 1–53.",
-        "granularities": [
-          "MINUTE",
-          "HOUR",
-          "DAY",
-          "WEEK",
-          "MONTH",
-          "QUARTER",
-          "YEAR",
-          "MINUTE_OF_HOUR",
-          "HOUR_OF_DAY",
-          "DAY_OF_WEEK",
-          "DAY_OF_MONTH",
-          "DAY_OF_YEAR",
-          "WEEK_OF_YEAR",
-          "MONTH_OF_YEAR",
-          "QUARTER_OF_YEAR"
-        ],
+        "id": "return_date",
+        "title": "Return Date",
+        "description": "Date the return was requested, on returns only. Prefer Date unless a question is specifically about when products were returned.",
         "granularitiesFormatting": {
           "titleBase": "",
           "titlePattern": "%titleBase - %granularityTitle"
         },
-        "id": "return_date",
+        "granularities": [
+          "MINUTE",
+          "MINUTE_OF_HOUR",
+          "HOUR",
+          "HOUR_OF_DAY",
+          "DAY",
+          "DAY_OF_WEEK",
+          "DAY_OF_MONTH",
+          "DAY_OF_YEAR",
+          "WEEK",
+          "WEEK_OF_YEAR",
+          "MONTH",
+          "MONTH_OF_YEAR",
+          "QUARTER",
+          "QUARTER_OF_YEAR",
+          "YEAR"
+        ],
         "tags": [
           "Return date"
-        ],
-        "title": "Return date"
+        ]
       },
       {
-        "description": "User created date dimension. Granularity attribute definitions:\nDay of Year = ordinal day in year, 1–366; Hour of Day  = hour of day, 0–23;\nMinute of Hour = minute within hour, 0–59; Week/Year = week number in year;\nDay of Month = day of month, 1–31; Week of Year  = week of year, 1–53..",
+        "id": "user_created_date",
+        "title": "Customer Signup Date",
+        "description": "Date the customer account was created. Use only for questions about signups or customer age, not for sales trends.",
+        "granularitiesFormatting": {
+          "titleBase": "",
+          "titlePattern": "%titleBase - %granularityTitle"
+        },
         "granularities": [
           "DAY",
           "WEEK",
@@ -910,15 +1041,9 @@
           "QUARTER",
           "YEAR"
         ],
-        "granularitiesFormatting": {
-          "titleBase": "",
-          "titlePattern": "%titleBase - %granularityTitle"
-        },
-        "id": "user_created_date",
         "tags": [
           "Date"
-        ],
-        "title": "User created date"
+        ]
       }
     ]
   }
