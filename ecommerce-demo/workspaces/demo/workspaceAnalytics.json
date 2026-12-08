@@ -13342,11 +13342,11 @@
       },
       {
         "id": "all_time_average_order_volume",
-        "title": "Net Sales per Order (All Time)",
-        "description": "Net sales divided by all orders over the whole history, ignoring date and other filters. A baseline for Net Sales per Order.",
+        "title": "Average Order Value (Period Average)",
+        "description": "Net sales divided by net orders for the whole selected period, ignoring the attributes in the view. The baseline line for weekly Average Order Value.",
         "content": {
           "format": "[>=1000000]$#,,.0 M;[>=1000]$#,.0 K;$#,##0",
-          "maql": "SELECT {metric/net_sales} / {metric/number_of_orders} BY ALL IN ALL OTHER DIMENSIONS"
+          "maql": "SELECT {metric/net_sales} / {metric/net_orders} BY ALL IN ALL OTHER DIMENSIONS"
         },
         "permissions": [
           {
@@ -13381,23 +13381,6 @@
         "content": {
           "format": "[>=1000000000]$#,,,.0 B;[>=1000000]$#,,.0 M;[>=1000]$#,.0 K;[>=0]$#,##0;[<=-1000000000]-$#,,,.0 B;[<=-1000000]-$#,,.0 M;[<=-1000]-$#,.0 K;[<0]-$#,##0",
           "maql": "SELECT {metric/net_sales} / {metric/net_orders}"
-        },
-        "permissions": [
-          {
-            "name": "VIEW",
-            "assigneeRule": {
-              "type": "allWorkspaceUsers"
-            }
-          }
-        ]
-      },
-      {
-        "id": "average_order_volume",
-        "title": "Net Sales per Order (All Statuses)",
-        "description": "Net sales divided by all orders including carts and canceled orders, for the selected period.",
-        "content": {
-          "format": "[>=1000000]$#,,.0 M;[>=1000]$#,.0 K;$#,##0",
-          "maql": "SELECT {metric/net_sales} / {metric/number_of_orders}"
         },
         "permissions": [
           {
@@ -13496,10 +13479,10 @@
       {
         "id": "customer_lifetime_value_clv",
         "title": "Customer Lifetime Value",
-        "description": "Estimated value of a customer: average sales per customer × orders per customer.",
+        "description": "Value of a customer: Average Order Value × Orders per Customer, for the selected period.",
         "content": {
           "format": "[>=1000000]$#,,.0 M;[>=1000]$#,.0 K;$#,##0",
-          "maql": "SELECT {metric/arpu} * ({metric/number_of_orders} / COUNT({label/customer_id}))"
+          "maql": "SELECT {metric/average_order_value} * {metric/orders_per_customer}"
         },
         "permissions": [
           {
@@ -13512,11 +13495,11 @@
       },
       {
         "id": "customer_retention_rate",
-        "title": "Customer Retention Rate",
-        "description": "Returning Customers divided by Active Customers. Close to 100 % in this data set because New Customers is usually empty; prefer Customers with Multiple Orders.",
+        "title": "Repeat Customer Rate",
+        "description": "Share of active customers who placed more than one order: Customers with Multiple Orders divided by Active Customers.",
         "content": {
           "format": "#,##0.00%",
-          "maql": "select({metric/return_customers}/{metric/active_customers})"
+          "maql": "SELECT {metric/customers_with_multiple_orders} / {metric/active_customers}"
         },
         "permissions": [
           {
@@ -13596,23 +13579,6 @@
         ]
       },
       {
-        "id": "net_delivered_orders",
-        "title": "Net Delivered Orders",
-        "description": "Processed orders minus canceled orders. The last step of the order fulfillment funnel.",
-        "content": {
-          "format": "#,##0",
-          "maql": "SELECT (select {metric/number_of_orders}WHERE {label/order_status} = \"Processed\") - (select {metric/number_of_orders} WHERE {label/order_status} = \"Canceled\")"
-        },
-        "permissions": [
-          {
-            "name": "VIEW",
-            "assigneeRule": {
-              "type": "allWorkspaceUsers"
-            }
-          }
-        ]
-      },
-      {
         "id": "net_orders",
         "title": "Net Orders",
         "description": "Number of processed (paid and fulfilled) orders. The standard order count on dashboards.",
@@ -13670,23 +13636,6 @@
         "content": {
           "format": "[>=1000000000]$#,,,.0 B;[>=1000000]$#,,.0 M;[>=1000]$#,.0 K;[>=0]$#,##0;[<=-1000000000]-$#,,,.0 B;[<=-1000000]-$#,,.0 M;[<=-1000]-$#,.0 K;[<0]-$#,##0",
           "maql": "SELECT (SELECT {metric/net_sales} FOR PreviousPeriod({label/date.day})) * (1 + {parameter/sales-growth-target} / 100)"
-        },
-        "permissions": [
-          {
-            "name": "VIEW",
-            "assigneeRule": {
-              "type": "allWorkspaceUsers"
-            }
-          }
-        ]
-      },
-      {
-        "id": "new_customers",
-        "title": "New Customers (Same-Day Buyers)",
-        "description": "Active customers whose order date equals their signup date. In this data set almost no customers order on the day they sign up, so the value is usually empty.",
-        "content": {
-          "format": "#,##0",
-          "maql": "SELECT {metric/active_customers} WHERE \n(SELECT COUNT({label/order_id}) BY {label/customer_id} WHERE {label/order_date.day} = {label/user_created_date.day}) > 0"
         },
         "permissions": [
           {
@@ -13784,11 +13733,11 @@
       },
       {
         "id": "products_sold",
-        "title": "Products Sold",
-        "description": "Number of different products that appear in processed orders.",
+        "title": "Units Sold",
+        "description": "Units sold on processed orders.",
         "content": {
           "format": "#,##0",
-          "maql": "SELECT COUNT({label/product_id}, {label/order_line_id}) WHERE {label/order_status} = \"Processed\""
+          "maql": "SELECT SUM({fact/order_unit_quantity}) WHERE {label/order_status} = \"Processed\""
         },
         "permissions": [
           {
@@ -13802,27 +13751,10 @@
       {
         "id": "purchase_frequency_per_customer",
         "title": "Purchase Frequency per Customer",
-        "description": "Average number of orders per customer, computed customer by customer. Meaningful when the view is broken down by customer or by date.",
+        "description": "Average number of net orders per customer, computed customer by customer. Meaningful when the view is broken down by customer or by date.",
         "content": {
           "format": "#,##0.00",
-          "maql": "SELECT AVG({metric/number_of_orders}) BY {label/customer_id}\n"
-        },
-        "permissions": [
-          {
-            "name": "VIEW",
-            "assigneeRule": {
-              "type": "allWorkspaceUsers"
-            }
-          }
-        ]
-      },
-      {
-        "id": "return_customers",
-        "title": "Returning Customers",
-        "description": "Active customers minus New Customers. Because New Customers is usually empty, this is close to Active Customers; use Customers with Multiple Orders for repeat buyers.",
-        "content": {
-          "format": "#,##0",
-          "maql": "SELECT {metric/active_customers} - IFNULL({metric/new_customers},0)"
+          "maql": "SELECT AVG({metric/net_orders}) BY {label/customer_id}"
         },
         "permissions": [
           {
@@ -13861,23 +13793,6 @@
         "content": {
           "format": "[>=1000000]$#,,.0 M;[>=1000]$#,.0 K;$#,##0",
           "maql": "SELECT SUM({metric/net_sales}) BY {label/product_id}\n"
-        },
-        "permissions": [
-          {
-            "name": "VIEW",
-            "assigneeRule": {
-              "type": "allWorkspaceUsers"
-            }
-          }
-        ]
-      },
-      {
-        "id": "sales_conversion_rate",
-        "title": "Orders per Active Customer (All Statuses)",
-        "description": "Orders in any status divided by active customers. Not a percentage; use Orders per Customer for completed orders.",
-        "content": {
-          "format": "#,##0.00",
-          "maql": "Select({metric/number_of_orders}/{metric/active_customers})"
         },
         "permissions": [
           {
@@ -15301,8 +15216,8 @@
       },
       {
         "id": "bottom_10_customers_by_revenue_details",
-        "title": "Bottom 10 Customers by Sales (Details)",
-        "description": "The ten customers with the lowest sales, with this period against the previous one for sales and orders.",
+        "title": "Bottom 10 Customers by Net Sales (Details)",
+        "description": "The ten customers with the lowest net sales, with this period against the previous one for net sales and net orders.",
         "content": {
           "version": "2",
           "visualizationUrl": "local:table",
@@ -15312,7 +15227,7 @@
               "items": [
                 {
                   "measure": {
-                    "title": "Total Sales - period ago",
+                    "title": "Net Sales - period ago",
                     "localIdentifier": "50c4eb1f32f3435bba53634aa5203ad8_previous_period",
                     "definition": {
                       "previousPeriodMeasure": {
@@ -15334,14 +15249,14 @@
                 },
                 {
                   "measure": {
-                    "title": "Total Sales",
+                    "title": "Net Sales",
                     "localIdentifier": "50c4eb1f32f3435bba53634aa5203ad8",
                     "definition": {
                       "measureDefinition": {
                         "item": {
                           "identifier": {
                             "type": "metric",
-                            "id": "total_sales"
+                            "id": "net_sales"
                           }
                         },
                         "filters": []
@@ -15351,8 +15266,8 @@
                 },
                 {
                   "measure": {
-                    "alias": "Total Sales Δ%",
-                    "title": "Change of Total Sales and Total Sales - period ago",
+                    "alias": "Net Sales Δ%",
+                    "title": "Change of Net Sales and Net Sales - period ago",
                     "localIdentifier": "002b4e50878a444ea0fd40c8ef131426",
                     "format": "[<0][red]↓#,##0.00%;\n[>0][green]↑#,##0.00%",
                     "definition": {
@@ -15368,7 +15283,7 @@
                 },
                 {
                   "measure": {
-                    "title": "Orders (All Statuses) - period ago",
+                    "title": "Net Orders - period ago",
                     "localIdentifier": "26d6bd85379443619d6109592e42a575_previous_period",
                     "definition": {
                       "previousPeriodMeasure": {
@@ -15390,14 +15305,14 @@
                 },
                 {
                   "measure": {
-                    "title": "Orders (All Statuses)",
+                    "title": "Net Orders",
                     "localIdentifier": "26d6bd85379443619d6109592e42a575",
                     "definition": {
                       "measureDefinition": {
                         "item": {
                           "identifier": {
                             "type": "metric",
-                            "id": "number_of_orders"
+                            "id": "net_orders"
                           }
                         },
                         "filters": []
@@ -15408,7 +15323,7 @@
                 {
                   "measure": {
                     "alias": "Orders Δ%",
-                    "title": "Change of Orders (All Statuses) and Orders (All Statuses) - period ago",
+                    "title": "Change of Net Orders and Net Orders - period ago",
                     "localIdentifier": "0144a27623e44d79acfba3facfc43274",
                     "format": "[<0][red]↓#,##0.00%;\n[>0][green]↑#,##0.00%",
                     "definition": {
@@ -16345,8 +16260,8 @@
       },
       {
         "id": "customer_retention_rate",
-        "title": "Customer Retention Rate",
-        "description": "Retention rate compared with the previous period. Close to 100 % in this data set because same-day new customers are rare.",
+        "title": "Repeat Customer Rate",
+        "description": "Share of active customers with more than one order, compared with the previous period.",
         "content": {
           "version": "2",
           "visualizationUrl": "local:headline",
@@ -16356,7 +16271,7 @@
               "items": [
                 {
                   "measure": {
-                    "title": "Customer Retention Rate",
+                    "title": "Repeat Customer Rate",
                     "localIdentifier": "0b28ab87a0b947ba840501b2874dbde4",
                     "definition": {
                       "measureDefinition": {
@@ -16379,7 +16294,7 @@
                 {
                   "measure": {
                     "alias": "Previous period",
-                    "title": "Customer Retention Rate - period ago",
+                    "title": "Repeat Customer Rate - period ago",
                     "localIdentifier": "0b28ab87a0b947ba840501b2874dbde4_previous_period",
                     "definition": {
                       "previousPeriodMeasure": {
@@ -16422,75 +16337,6 @@
             "controls": {
               "comparison": {
                 "enabled": true
-              }
-            }
-          }
-        },
-        "permissions": [
-          {
-            "name": "VIEW",
-            "assigneeRule": {
-              "type": "allWorkspaceUsers"
-            }
-          }
-        ]
-      },
-      {
-        "id": "customer_retention_rate_forecast",
-        "title": "Customer Retention Rate Forecast",
-        "description": "Weekly customer retention rate with a forecast. Close to 100 % in this data set because same-day new customers are rare.",
-        "content": {
-          "version": "2",
-          "visualizationUrl": "local:line",
-          "buckets": [
-            {
-              "localIdentifier": "measures",
-              "items": [
-                {
-                  "measure": {
-                    "title": "Customer Retention Rate",
-                    "localIdentifier": "40fe9d0d5a464dc5ab6bd254ad4eaaf7",
-                    "definition": {
-                      "measureDefinition": {
-                        "item": {
-                          "identifier": {
-                            "type": "metric",
-                            "id": "customer_retention_rate"
-                          }
-                        },
-                        "filters": []
-                      }
-                    }
-                  }
-                }
-              ]
-            },
-            {
-              "localIdentifier": "trend",
-              "items": [
-                {
-                  "attribute": {
-                    "alias": "Week/Year",
-                    "localIdentifier": "edf5399fb9cb47c5b8b7bcbb04dad478",
-                    "displayForm": {
-                      "identifier": {
-                        "type": "label",
-                        "id": "date.week"
-                      }
-                    }
-                  }
-                }
-              ]
-            }
-          ],
-          "sorts": [],
-          "filters": [],
-          "properties": {
-            "controls": {
-              "forecast": {
-                "enabled": true,
-                "confidence": 0.7,
-                "period": 6
               }
             }
           }
@@ -17625,8 +17471,8 @@
       },
       {
         "id": "kpi_products_sold",
-        "title": "Products Sold",
-        "description": "Number of different products sold in the period, compared with the previous period.",
+        "title": "Units Sold",
+        "description": "Units sold on processed orders compared with the previous period.",
         "content": {
           "version": "2",
           "visualizationUrl": "local:headline",
@@ -17636,7 +17482,7 @@
               "items": [
                 {
                   "measure": {
-                    "title": "Products Sold",
+                    "title": "Units Sold",
                     "localIdentifier": "759c22e84d114c55aa40707b16d79d1d",
                     "definition": {
                       "measureDefinition": {
@@ -17660,7 +17506,7 @@
                 {
                   "measure": {
                     "alias": "Previous period",
-                    "title": "Net Sales - period ago",
+                    "title": "Units Sold - period ago",
                     "localIdentifier": "759c22e84d114c55aa40707b16d79d1d_previous_period",
                     "definition": {
                       "previousPeriodMeasure": {
@@ -18599,7 +18445,7 @@
       {
         "id": "order_fulfillment_funnel",
         "title": "Order Fulfillment Funnel",
-        "description": "Orders created, processed and delivered (processed minus canceled): where orders drop out.",
+        "description": "All orders, orders that left the cart (processed or canceled) and processed orders: where orders drop out.",
         "content": {
           "version": "2",
           "visualizationUrl": "local:funnel",
@@ -18621,6 +18467,41 @@
                           }
                         },
                         "filters": []
+                      }
+                    }
+                  }
+                },
+                {
+                  "measure": {
+                    "alias": "Checked out",
+                    "title": "Orders (All Statuses)",
+                    "localIdentifier": "bbe01906e5094e319fec9a93a8eb1064",
+                    "definition": {
+                      "measureDefinition": {
+                        "item": {
+                          "identifier": {
+                            "type": "metric",
+                            "id": "number_of_orders"
+                          }
+                        },
+                        "filters": [
+                          {
+                            "positiveAttributeFilter": {
+                              "displayForm": {
+                                "identifier": {
+                                  "type": "label",
+                                  "id": "order_status"
+                                }
+                              },
+                              "in": {
+                                "values": [
+                                  "Processed",
+                                  "Canceled"
+                                ]
+                              }
+                            }
+                          }
+                        ]
                       }
                     }
                   }
@@ -18655,25 +18536,6 @@
                             }
                           }
                         ]
-                      }
-                    }
-                  }
-                },
-                {
-                  "measure": {
-                    "alias": "Delivered",
-                    "title": "Net Delivered Orders",
-                    "localIdentifier": "bbe01906e5094e319fec9a93a8eb1064",
-                    "format": "#,##0",
-                    "definition": {
-                      "measureDefinition": {
-                        "item": {
-                          "identifier": {
-                            "type": "metric",
-                            "id": "net_delivered_orders"
-                          }
-                        },
-                        "filters": []
                       }
                     }
                   }
@@ -18872,8 +18734,8 @@
       },
       {
         "id": "order_volume_over_time",
-        "title": "Net Sales per Order vs All-Time Average",
-        "description": "Weekly net sales per order against its all-time average.",
+        "title": "Average Order Value vs Period Average",
+        "description": "Weekly average order value against its average for the selected period.",
         "content": {
           "version": "2",
           "visualizationUrl": "local:line",
@@ -18883,8 +18745,8 @@
               "items": [
                 {
                   "measure": {
-                    "alias": "Net sales per order",
-                    "title": "Net Sales per Order (All Statuses)",
+                    "alias": "Average order value",
+                    "title": "Average Order Value",
                     "localIdentifier": "e61e012299884d7895ce4eb7b7534b2a",
                     "format": "#,##0",
                     "definition": {
@@ -18892,7 +18754,7 @@
                         "item": {
                           "identifier": {
                             "type": "metric",
-                            "id": "average_order_volume"
+                            "id": "average_order_value"
                           }
                         },
                         "filters": []
@@ -18902,8 +18764,8 @@
                 },
                 {
                   "measure": {
-                    "alias": "All-time average",
-                    "title": "Net Sales per Order (All Time)",
+                    "alias": "Period average",
+                    "title": "Average Order Value (Period Average)",
                     "localIdentifier": "49aa540cfc6e41e28e144b2f93f95599",
                     "format": "#,##0",
                     "definition": {
@@ -20744,102 +20606,6 @@
         ]
       },
       {
-        "id": "returning_customers",
-        "title": "Returning Customers",
-        "description": "Returning customers compared with the previous period. Close to active customers in this data set; Customers with Multiple Orders shows repeat buyers better.",
-        "content": {
-          "version": "2",
-          "visualizationUrl": "local:headline",
-          "buckets": [
-            {
-              "localIdentifier": "measures",
-              "items": [
-                {
-                  "measure": {
-                    "title": "Returning Customers",
-                    "localIdentifier": "1df9a9af3c734b5da9f719b62d1b06c3",
-                    "definition": {
-                      "measureDefinition": {
-                        "item": {
-                          "identifier": {
-                            "type": "metric",
-                            "id": "return_customers"
-                          }
-                        },
-                        "filters": []
-                      }
-                    }
-                  }
-                }
-              ]
-            },
-            {
-              "localIdentifier": "secondary_measures",
-              "items": [
-                {
-                  "measure": {
-                    "alias": "Previous period",
-                    "title": "Returning Customers - period ago",
-                    "localIdentifier": "1df9a9af3c734b5da9f719b62d1b06c3_previous_period",
-                    "definition": {
-                      "previousPeriodMeasure": {
-                        "measureIdentifier": "1df9a9af3c734b5da9f719b62d1b06c3",
-                        "dateDataSets": [
-                          {
-                            "dataSet": {
-                              "identifier": {
-                                "type": "dataset",
-                                "id": "date"
-                              }
-                            },
-                            "periodsAgo": 1
-                          }
-                        ]
-                      }
-                    }
-                  }
-                }
-              ]
-            }
-          ],
-          "sorts": [],
-          "filters": [
-            {
-              "relativeDateFilter": {
-                "dataSet": {
-                  "identifier": {
-                    "type": "dataset",
-                    "id": "date"
-                  }
-                },
-                "granularity": "GDC.time.month",
-                "from": 0,
-                "to": 0
-              }
-            }
-          ],
-          "properties": {
-            "controls": {
-              "comparison": {
-                "enabled": true,
-                "isArrowEnabled": true,
-                "labelConfig": {
-                  "isConditional": true
-                }
-              }
-            }
-          }
-        },
-        "permissions": [
-          {
-            "name": "VIEW",
-            "assigneeRule": {
-              "type": "allWorkspaceUsers"
-            }
-          }
-        ]
-      },
-      {
         "id": "revenue_trend_over_time",
         "title": "Revenue Trend Over Time",
         "description": "Weekly net sales (columns) and net orders (line): how revenue and order volume move together.",
@@ -21036,102 +20802,6 @@
           ],
           "filters": [],
           "properties": {}
-        },
-        "permissions": [
-          {
-            "name": "VIEW",
-            "assigneeRule": {
-              "type": "allWorkspaceUsers"
-            }
-          }
-        ]
-      },
-      {
-        "id": "sales_conversion_rate",
-        "title": "Orders per Active Customer (All Statuses)",
-        "description": "Orders in any status per active customer compared with the previous period.",
-        "content": {
-          "version": "2",
-          "visualizationUrl": "local:headline",
-          "buckets": [
-            {
-              "localIdentifier": "measures",
-              "items": [
-                {
-                  "measure": {
-                    "title": "Orders per Active Customer (All Statuses)",
-                    "localIdentifier": "af090190f4334a768fc217e9c17023fc",
-                    "definition": {
-                      "measureDefinition": {
-                        "item": {
-                          "identifier": {
-                            "type": "metric",
-                            "id": "sales_conversion_rate"
-                          }
-                        },
-                        "filters": []
-                      }
-                    }
-                  }
-                }
-              ]
-            },
-            {
-              "localIdentifier": "secondary_measures",
-              "items": [
-                {
-                  "measure": {
-                    "alias": "Previous period",
-                    "title": "Orders per Active Customer (All Statuses) - period ago",
-                    "localIdentifier": "af090190f4334a768fc217e9c17023fc_previous_period",
-                    "definition": {
-                      "previousPeriodMeasure": {
-                        "measureIdentifier": "af090190f4334a768fc217e9c17023fc",
-                        "dateDataSets": [
-                          {
-                            "dataSet": {
-                              "identifier": {
-                                "type": "dataset",
-                                "id": "date"
-                              }
-                            },
-                            "periodsAgo": 1
-                          }
-                        ]
-                      }
-                    }
-                  }
-                }
-              ]
-            }
-          ],
-          "sorts": [],
-          "filters": [
-            {
-              "relativeDateFilter": {
-                "dataSet": {
-                  "identifier": {
-                    "type": "dataset",
-                    "id": "date"
-                  }
-                },
-                "granularity": "GDC.time.quarter",
-                "from": -1,
-                "to": -1
-              }
-            }
-          ],
-          "properties": {
-            "controls": {
-              "comparison": {
-                "enabled": true,
-                "isArrowEnabled": true,
-                "labelConfig": {
-                  "isConditional": true
-                }
-              }
-            }
-          }
         },
         "permissions": [
           {
@@ -22744,8 +22414,8 @@
       },
       {
         "id": "spark_products_sold",
-        "title": "Products Sold: weekly trend",
-        "description": "Small weekly line of Products Sold for the selected period, shown under the Products Sold KPI.",
+        "title": "Units Sold: weekly trend",
+        "description": "Small weekly line of Units Sold for the selected period, shown under the Units Sold KPI.",
         "content": {
           "version": "2",
           "visualizationUrl": "local:line",
@@ -22756,7 +22426,7 @@
                 {
                   "measure": {
                     "localIdentifier": "m1",
-                    "title": "Products Sold",
+                    "title": "Units Sold",
                     "definition": {
                       "measureDefinition": {
                         "item": {
@@ -22940,8 +22610,8 @@
       },
       {
         "id": "top_10_customers_by_revenue_details",
-        "title": "Top 10 Customers by Sales (Details)",
-        "description": "The ten customers with the highest sales, with this period against the previous one for sales and orders.",
+        "title": "Top 10 Customers by Net Sales (Details)",
+        "description": "The ten customers with the highest net sales, with this period against the previous one for net sales and net orders.",
         "content": {
           "version": "2",
           "visualizationUrl": "local:table",
@@ -22951,7 +22621,7 @@
               "items": [
                 {
                   "measure": {
-                    "title": "Total Sales - period ago",
+                    "title": "Net Sales - period ago",
                     "localIdentifier": "50c4eb1f32f3435bba53634aa5203ad8_previous_period",
                     "definition": {
                       "previousPeriodMeasure": {
@@ -22973,14 +22643,14 @@
                 },
                 {
                   "measure": {
-                    "title": "Total Sales",
+                    "title": "Net Sales",
                     "localIdentifier": "50c4eb1f32f3435bba53634aa5203ad8",
                     "definition": {
                       "measureDefinition": {
                         "item": {
                           "identifier": {
                             "type": "metric",
-                            "id": "total_sales"
+                            "id": "net_sales"
                           }
                         },
                         "filters": []
@@ -22990,8 +22660,8 @@
                 },
                 {
                   "measure": {
-                    "alias": "Total Sales Δ%",
-                    "title": "Change of Total Sales and Total Sales - period ago",
+                    "alias": "Net Sales Δ%",
+                    "title": "Change of Net Sales and Net Sales - period ago",
                     "localIdentifier": "002b4e50878a444ea0fd40c8ef131426",
                     "format": "[<0][red]↓#,##0.00%;\n[>0][green]↑#,##0.00%",
                     "definition": {
@@ -23007,7 +22677,7 @@
                 },
                 {
                   "measure": {
-                    "title": "Orders (All Statuses) - period ago",
+                    "title": "Net Orders - period ago",
                     "localIdentifier": "26d6bd85379443619d6109592e42a575_previous_period",
                     "definition": {
                       "previousPeriodMeasure": {
@@ -23029,14 +22699,14 @@
                 },
                 {
                   "measure": {
-                    "title": "Orders (All Statuses)",
+                    "title": "Net Orders",
                     "localIdentifier": "26d6bd85379443619d6109592e42a575",
                     "definition": {
                       "measureDefinition": {
                         "item": {
                           "identifier": {
                             "type": "metric",
-                            "id": "number_of_orders"
+                            "id": "net_orders"
                           }
                         },
                         "filters": []
@@ -23047,7 +22717,7 @@
                 {
                   "measure": {
                     "alias": "Orders Δ%",
-                    "title": "Change of Orders (All Statuses) and Orders (All Statuses) - period ago",
+                    "title": "Change of Net Orders and Net Orders - period ago",
                     "localIdentifier": "0144a27623e44d79acfba3facfc43274",
                     "format": "[<0][red]↓#,##0.00%;\n[>0][green]↑#,##0.00%",
                     "definition": {
@@ -24107,7 +23777,7 @@
         "id": "mem_repeat_customers",
         "title": "Repeat customers means Customers with Multiple Orders",
         "strategy": "AUTO",
-        "instruction": "For repeat, returning or loyal customers and retention use Customers with Multiple Orders; for one-time buyers use Customers with Single Order. Do not use Customer Retention Rate, Returning Customers or New Customers.",
+        "instruction": "For repeat, returning or loyal customers and retention use Repeat Customer Rate for the share and Customers with Multiple Orders for the count; for one-time buyers use Customers with Single Order.",
         "isDisabled": false
       },
       {
@@ -26867,7 +26537,7 @@
                                       "verticalAlign": "bottom",
                                       "horizontalAlign": "center"
                                     },
-                                    "markdown": "**CUSTOMER RETENTION RATE**",
+                                    "markdown": "**REPEAT CUSTOMER RATE**",
                                     "proportion": 0.55
                                   },
                                   {

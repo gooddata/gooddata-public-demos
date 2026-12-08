@@ -8,8 +8,8 @@
 type: line_chart
 id: spark_products_sold
 
-title: "Products Sold: weekly trend"
-description: Small weekly line of Products Sold for the selected period, shown under the Products Sold KPI.
+title: "Units Sold: weekly trend"
+description: Small weekly line of Units Sold for the selected period, shown under the Units Sold KPI.
 
 query:
   fields:

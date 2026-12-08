@@ -8,8 +8,8 @@
 type: headline_chart
 id: kpi_products_sold
 
-title: Products Sold
-description: Number of different products sold compared with the previous period.
+title: Units Sold
+description: Units sold on processed orders compared with the previous period.
 
 query:
   fields:

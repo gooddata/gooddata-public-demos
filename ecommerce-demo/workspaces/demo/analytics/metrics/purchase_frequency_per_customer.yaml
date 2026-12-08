@@ -7,8 +7,7 @@ type: metric
 id: purchase_frequency_per_customer
 
 title: Purchase Frequency per Customer
-description: Average number of orders per customer, computed customer by customer. Meaningful when the view is broken down by customer or by date.
+description: Average number of net orders per customer, computed customer by customer. Meaningful when the view is broken down by customer or by date.
 
-maql: |
-  SELECT AVG({metric/number_of_orders}) BY {label/customer_id}
+maql: SELECT AVG({metric/net_orders}) BY {label/customer_id}
 format: "#,##0.00"

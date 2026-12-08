@@ -7,7 +7,7 @@ type: metric
 id: customer_lifetime_value_clv
 
 title: Customer Lifetime Value
-description: "Estimated value of a customer: average sales per customer × orders per customer."
+description: "Value of a customer: Average Order Value × Orders per Customer, for the selected period."
 
-maql: SELECT {metric/arpu} * ({metric/number_of_orders} / COUNT({label/customer_id}))
+maql: SELECT {metric/average_order_value} * {metric/orders_per_customer}
 format: "[>=1000000]$#,,.0 M;[>=1000]$#,.0 K;$#,##0"

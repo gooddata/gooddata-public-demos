@@ -6,8 +6,8 @@
 type: metric
 id: customer_retention_rate
 
-title: Customer Retention Rate
-description: Returning Customers divided by Active Customers. Close to 100 % in this data set because New Customers is usually empty; prefer Customers with Multiple Orders.
+title: Repeat Customer Rate
+description: "Share of active customers who placed more than one order: Customers with Multiple Orders divided by Active Customers."
 
-maql: select({metric/return_customers}/{metric/active_customers})
+maql: SELECT {metric/customers_with_multiple_orders} / {metric/active_customers}
 format: "#,##0.00%"

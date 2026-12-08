@@ -6,8 +6,8 @@
 type: metric
 id: products_sold
 
-title: Products Sold
-description: Number of different products that appear in processed orders.
+title: Units Sold
+description: Units sold on processed orders.
 
-maql: SELECT COUNT({label/product_id}, {label/order_line_id}) WHERE {label/order_status} = "Processed"
+maql: SELECT SUM({fact/order_unit_quantity}) WHERE {label/order_status} = "Processed"
 format: "#,##0"

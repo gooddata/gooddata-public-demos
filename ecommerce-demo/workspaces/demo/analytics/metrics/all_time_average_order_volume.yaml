@@ -6,8 +6,8 @@
 type: metric
 id: all_time_average_order_volume
 
-title: Net Sales per Order (All Time)
-description: Net sales divided by all orders over the whole history, ignoring date and other filters. A baseline for Net Sales per Order.
+title: Average Order Value (Period Average)
+description: Net sales divided by net orders for the whole selected period, ignoring the attributes in the view. The baseline line for weekly Average Order Value.
 
-maql: SELECT {metric/net_sales} / {metric/number_of_orders} BY ALL IN ALL OTHER DIMENSIONS
+maql: SELECT {metric/net_sales} / {metric/net_orders} BY ALL IN ALL OTHER DIMENSIONS
 format: "[>=1000000]$#,,.0 M;[>=1000]$#,.0 K;$#,##0"

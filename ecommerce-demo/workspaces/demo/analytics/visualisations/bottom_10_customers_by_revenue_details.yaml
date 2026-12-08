@@ -8,8 +8,8 @@
 type: table
 id: bottom_10_customers_by_revenue_details
 
-title: Bottom 10 Customers by Sales (Details)
-description: The ten customers with the lowest sales, with this period against the previous one for sales and orders.
+title: Bottom 10 Customers by Net Sales (Details)
+description: The ten customers with the lowest net sales, with this period against the previous one for net sales and net orders.
 
 query:
   fields:
@@ -17,9 +17,9 @@ query:
       type: PREVIOUS_PERIOD
       date_filter: date
       using: 50c4eb1f32f3435bba53634aa5203ad8
-    50c4eb1f32f3435bba53634aa5203ad8: metric/total_sales
+    50c4eb1f32f3435bba53634aa5203ad8: metric/net_sales
     002b4e50878a444ea0fd40c8ef131426:
-      title: Total Sales Δ%
+      title: Net Sales Δ%
       operator: CHANGE
       using:
         - 50c4eb1f32f3435bba53634aa5203ad8
@@ -28,7 +28,7 @@ query:
       type: PREVIOUS_PERIOD
       date_filter: date
       using: 26d6bd85379443619d6109592e42a575
-    26d6bd85379443619d6109592e42a575: metric/number_of_orders
+    26d6bd85379443619d6109592e42a575: metric/net_orders
     0144a27623e44d79acfba3facfc43274:
       title: Orders Δ%
       operator: CHANGE

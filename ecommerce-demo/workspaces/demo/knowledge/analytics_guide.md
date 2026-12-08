@@ -14,23 +14,23 @@ Gross Profit is Net Sales minus COGS. COGS is the cost of goods sold for process
 
 ## Which orders count: order status
 
-Every order has one status: Processed (paid and fulfilled), In Cart (started but not paid) or Canceled. Net Orders counts processed orders and is the standard order count. Orders (All Statuses) counts every order including carts and cancellations; use it for funnel, cart or cancellation questions. Net Delivered Orders is processed minus canceled orders, the last step of the Order Fulfillment Funnel. The Order Status Breakdown and Orders by Status Over Time charts on the Sales dashboard show the mix of statuses.
+Every order has one status: Processed (paid and fulfilled), In Cart (started but not paid) or Canceled. Net Orders counts processed orders and is the standard order count. Orders (All Statuses) counts every order including carts and cancellations; use it for funnel, cart or cancellation questions. The Order Fulfillment Funnel shows all orders, orders that left the cart (processed or canceled) and processed orders. The Order Status Breakdown and Orders by Status Over Time charts on the Sales dashboard show the mix of statuses.
 
 ## Average order value and net sales per order
 
-Average Order Value is Net Sales divided by Net Orders: what a completed order is worth on average. Net Sales per Order (All Statuses) divides by all orders including carts and canceled orders, so it is lower and only useful as a trend against its all-time average. For questions about basket value or order size in money, use Average Order Value. It is one of the four KPIs on the Sales dashboard. Orders often contain several products, so the average order value is in the thousands of dollars.
+Average Order Value is Net Sales divided by Net Orders: what a completed order is worth on average. The Average Order Value vs Period Average chart shows it week by week against its average for the selected period. For questions about basket value or order size in money, use Average Order Value. It is one of the four KPIs on the Sales dashboard. Orders often contain several products, so the average order value is in the thousands of dollars.
 
 ## Which date to use for time questions
 
 Use Date for all time filters and trends. Date is the order date for order lines, the return date for returns and the snapshot month for inventory, so sales, returns and stock line up on one timeline. Order Date and Return Date exist for questions about those events only. Customer Signup Date is when the customer account was created; use it only for signup questions. Dashboards default to the last quarter. Relative periods such as last quarter, this year or the last 12 months are always calculated on Date.
 
-## Repeat customers, retention and new customers
+## Repeat customers and retention
 
-To measure loyalty, use Customers with Multiple Orders (repeat buyers) and Customers with Single Order (one-time buyers). New Customers only counts customers who ordered on the day they signed up, which is rare in this data, so Customer Retention Rate stays near 100 % and Returning Customers is almost equal to Active Customers. Do not use those three for retention questions. The One-Time vs Repeat Customers chart on the Customers dashboard compares the two groups side by side.
+To measure loyalty or retention, use Repeat Customer Rate (the share of active customers with more than one order), Customers with Multiple Orders (repeat buyers) and Customers with Single Order (one-time buyers). The One-Time vs Repeat Customers chart on the Customers dashboard compares the two groups side by side.
 
 ## Customer value metrics
 
-Active Customers counts customers with at least one order in the period. Average Sales per Customer is Net Sales divided by Active Customers. Orders per Customer is Net Orders divided by Active Customers. Customer Lifetime Value estimates the value of a customer as average sales per customer times orders per customer. Top 10 and Bottom 10 Customers rank customers by net sales. These KPIs sit on the Customers dashboard with weekly trends. Spending per customer means Average Sales per Customer.
+Active Customers counts customers with at least one order in the period. Average Sales per Customer is Net Sales divided by Active Customers. Orders per Customer is Net Orders divided by Active Customers. Customer Lifetime Value is Average Order Value times Orders per Customer for the selected period. Top 10 and Bottom 10 Customers rank customers by net sales. These KPIs sit on the Customers dashboard with weekly trends. Spending per customer means Average Sales per Customer.
 
 ## Countries, states, cities and regions
 
@@ -38,7 +38,7 @@ Customers are in two countries: the United States and Canada. Customer Country a
 
 ## Products, brands, categories and ratings
 
-Products belong to five categories: Audio & Video Accessories, Clothing, Computers & Accessories, Furniture and Home Goods, and to 39 brands such as Adidas, Apple, IKEA and Nike. Product Rating is a star rating from * to *****; Average Product Rating averages the numeric 1–5 rating. Products Sold counts different products in processed orders; Average Product Price is the average unit selling price. The Product Performance Trends cards show each product's photo, weekly net sales, price, cost and rating.
+Products belong to five categories: Audio & Video Accessories, Clothing, Computers & Accessories, Furniture and Home Goods, and to 39 brands such as Adidas, Apple, IKEA and Nike. Product Rating is a star rating from * to *****; Average Product Rating averages the numeric 1–5 rating. Units Sold counts units on processed orders; Average Product Price is the average unit selling price. The Product Performance Trends cards show each product's photo, weekly net sales, price, cost and rating.
 
 ## Sales goal and the Sales growth target parameter
 
@@ -62,7 +62,7 @@ Total Returns is the money refunded for returned products. Return Rate (Units) d
 
 ## Inventory and stock levels
 
-Monthly Inventory holds one snapshot per product and month: Stock at Beginning of Month (BOM) and Stock at End of Month (EOM). Use it for stock level and inventory turnover questions, filtered by Inventory Month or Date. Inventory is not linked to customers, so it cannot be split by customer country. Inventory turnover compares units sold with average stock: low turnover means stock stays on the shelf for long. Stock levels are counts of units, not money; for current stock use Stock at End of Month of the latest month.
+Monthly Inventory holds monthly snapshots of Stock at Beginning of Month (BOM) and Stock at End of Month (EOM). Use it for stock level questions, filtered by Inventory Month or Date. Inventory is not linked to products or customers, so it cannot be split by product, category or customer country. Stock levels are counts of units, not money; for current stock use Stock at End of Month of the latest month.
 
 ## Which dashboard answers which question
 
