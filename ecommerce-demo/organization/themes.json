@@ -327,5 +327,1425 @@
             }
           }
         }
+      },
+  {
+    "themeId": "gdc_demo_theme_ecommerce_platform",
+    "content": {
+      "version": "2",
+      "palette": {
+        "primary": {
+          "base": "#D4F24A",
+          "contrast": "#0B0D10"
+        },
+        "error": {
+          "base": "#FB7185"
+        },
+        "warning": {
+          "base": "#FBBF24"
+        },
+        "success": {
+          "base": "#D4F24A"
+        },
+        "complementary": {
+          "c0": "#0B0D10",
+          "c1": "#14171C",
+          "c2": "#1B1F25",
+          "c3": "#252A31",
+          "c4": "#343A43",
+          "c5": "#4E5560",
+          "c6": "#747C88",
+          "c7": "#9BA3AE",
+          "c8": "#C9CED6",
+          "c9": "#F2F4F7"
+        }
+      },
+      "typography": {
+        "font": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfAZ9hiJ-Ek-_0ew.woff2",
+        "fontBold": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYAZ9hiJ-Ek-_0ew.woff2"
+      },
+      "button": {
+        "borderRadius": "8",
+        "dropShadow": false,
+        "textCapitalization": false
+      },
+      "modal": {
+        "title": {
+          "color": "#F2F4F7",
+          "lineColor": "#252A31"
+        },
+        "borderColor": "#252A31",
+        "borderRadius": "14",
+        "borderWidth": "1",
+        "dropShadow": true,
+        "outsideBackgroundColor": "rgba(0, 0, 0, 0.7)"
+      },
+      "tooltip": {
+        "color": "#F2F4F7",
+        "backgroundColor": "#1B1F25"
+      },
+      "chart": {
+        "backgroundColor": "#14171C",
+        "gridColor": "#1B1F25",
+        "axisColor": "#343A43",
+        "axisLabelColor": "#5B636E",
+        "axisValueColor": "#9BA3AE",
+        "legendValueColor": "#9BA3AE",
+        "plotLineColor": "#343A43",
+        "tooltipBackgroundColor": "#1B1F25",
+        "tooltipBorderColor": "#343A43",
+        "tooltipLabelColor": "#9BA3AE",
+        "tooltipValueColor": "#F2F4F7"
+      },
+      "table": {
+        "valueColor": "#C9CED6",
+        "nullValueColor": "#5B636E",
+        "hoverBackgroundColor": "#1B1F25",
+        "loadingIconColor": "#D4F24A",
+        "headerLabelColor": "#5B636E",
+        "headerHoverBackgroundColor": "#1B1F25",
+        "subtotalBackgroundColor": "#1B1F25",
+        "totalBackgroundColor": "#252A31",
+        "totalValueColor": "#F2F4F7"
+      },
+      "kpi": {
+        "primaryMeasureColor": "#0F172A",
+        "secondaryInfoColor": "#475569",
+        "value": {
+          "positiveColor": "#16A34A",
+          "negativeColor": "#DC2626"
+        }
+      },
+      "dashboards": {
+        "title": {
+          "color": "#F2F4F7",
+          "backgroundColor": "#0B0D10",
+          "borderColor": "#0B0D10"
+        },
+        "navigation": {
+          "title": {
+            "color": "#F2F4F7"
+          },
+          "backgroundColor": "#101317",
+          "borderColor": "#252A31",
+          "item": {
+            "color": "#9BA3AE",
+            "hoverColor": "#F2F4F7",
+            "selectedColor": "#D4F24A",
+            "selectedBackgroundColor": "#2A3312"
+          }
+        },
+        "filterBar": {
+          "backgroundColor": "#0B0D10",
+          "borderColor": "#252A31",
+          "filterButton": {
+            "backgroundColor": "#14171C"
+          }
+        },
+        "section": {
+          "title": {
+            "color": "#F2F4F7",
+            "lineColor": "#5C6B1E"
+          },
+          "description": {
+            "color": "#9BA3AE"
+          },
+          "backgroundColor": "#0B0D10"
+        },
+        "content": {
+          "backgroundColor": "#0B0D10",
+          "widget": {
+            "title": {
+              "color": "#F2F4F7",
+              "textAlign": "center"
+            },
+            "backgroundColor": "#161A20",
+            "borderColor": "#2A3038",
+            "borderRadius": "14",
+            "borderWidth": "1",
+            "dropShadow": false
+          },
+          "kpiWidget": {
+            "title": {
+              "color": "#9BA3AE",
+              "textAlign": "center"
+            },
+            "backgroundColor": "#161A20",
+            "borderColor": "#2A3038",
+            "borderRadius": "14",
+            "borderWidth": "1",
+            "dropShadow": false,
+            "kpi": {
+              "primaryMeasureColor": "#F2F4F7",
+              "secondaryInfoColor": "#9BA3AE",
+              "value": {
+                "positiveColor": "#D4F24A",
+                "negativeColor": "#FB7185"
+              }
+            }
+          }
+        }
+      },
+      "analyticalDesigner": {
+        "title": {
+          "color": "#0F172A"
+        }
+      },
+      "documents": {
+        "visualizationPalette": [
+          "#3DD6C4",
+          "#6C8CFF",
+          "#A98BFA",
+          "#F5C451",
+          "#3FA9E0",
+          "#F27A9B",
+          "#E4E7EC",
+          "#2A9D8F",
+          "#8A94A3",
+          "#F4A27A"
+        ],
+        "page": {
+          "backgroundColor": "#0B0D10"
+        },
+        "colors": {
+          "backgrounds": [
+            {
+              "id": "page",
+              "color": "#0B0D10"
+            },
+            {
+              "id": "card",
+              "color": "#14171C"
+            },
+            {
+              "id": "panel",
+              "color": "#1B1F25"
+            },
+            {
+              "id": "accent",
+              "color": "#D4F24A"
+            }
+          ],
+          "texts": [
+            {
+              "id": "default",
+              "color": "#F2F4F7"
+            },
+            {
+              "id": "muted",
+              "color": "#9BA3AE"
+            },
+            {
+              "id": "subtle",
+              "color": "#5B636E"
+            },
+            {
+              "id": "accent",
+              "color": "#D4F24A"
+            },
+            {
+              "id": "inverse",
+              "color": "#0B0D10"
+            }
+          ]
+        },
+        "textStyle": {
+          "typography": {
+            "fontFamily": "Inter, Helvetica Neue, Arial, sans-serif",
+            "fonts": [
+              {
+                "family": "Inter",
+                "url": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfAZ9hiJ-Ek-_0ew.woff2",
+                "weight": 400
+              },
+              {
+                "family": "Inter",
+                "url": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYAZ9hiJ-Ek-_0ew.woff2",
+                "weight": 700
+              }
+            ]
+          },
+          "heading": {
+            "color": "#F2F4F7",
+            "h1": {
+              "fontSize": 4.4,
+              "lineHeight": 5,
+              "color": "#F2F4F7"
+            },
+            "h2": {
+              "fontSize": 2.1,
+              "lineHeight": 2.7,
+              "color": "#F2F4F7"
+            },
+            "h3": {
+              "fontSize": 1.6,
+              "lineHeight": 2.1,
+              "color": "#F2F4F7"
+            },
+            "h4": {
+              "fontSize": 1.35,
+              "lineHeight": 1.8,
+              "color": "#F2F4F7"
+            },
+            "h5": {
+              "fontSize": 1.2,
+              "lineHeight": 1.6,
+              "color": "#F2F4F7"
+            },
+            "h6": {
+              "fontSize": 1.1,
+              "lineHeight": 1.5,
+              "color": "#F2F4F7"
+            }
+          },
+          "paragraph": {
+            "color": "#9BA3AE",
+            "largeText": {
+              "fontSize": 1.65,
+              "lineHeight": 2.3,
+              "color": "#F2F4F7"
+            },
+            "normalText": {
+              "fontSize": 1.35,
+              "lineHeight": 1.9,
+              "color": "#9BA3AE"
+            },
+            "smallText": {
+              "fontSize": 1.1,
+              "lineHeight": 1.5,
+              "color": "#5B636E"
+            }
+          }
+        }
+      },
+      "assets": {
+        "backgrounds": [
+          {
+            "id": "cover_bg",
+            "url": "https://www.gooddata.ai/img/pages/company/partnership.webp",
+            "title": "Cover background",
+            "altText": "Dark background with glowing GoodData rings"
+          },
+          {
+            "id": "section_bg",
+            "url": "https://www.gooddata.ai/img/pages/company/partnership.webp",
+            "title": "Section background",
+            "altText": "Dark background with glowing GoodData rings"
+          }
+        ],
+        "images": [
+          {
+            "id": "cover_bg",
+            "url": "https://www.gooddata.ai/img/pages/company/partnership.webp",
+            "title": "Cover background",
+            "altText": "Dark background with glowing GoodData rings"
+          },
+          {
+            "id": "section_bg",
+            "url": "https://www.gooddata.ai/img/pages/company/partnership.webp",
+            "title": "Section background",
+            "altText": "Dark background with glowing GoodData rings"
+          },
+          {
+            "id": "accent_bar",
+            "url": "https://placehold.co/1600x12/D4F24A/D4F24A/png",
+            "title": "Accent rule - lime",
+            "altText": "Lime accent rule"
+          },
+          {
+            "id": "logo",
+            "url": "data:image/png;base64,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",
+            "title": "GoodData logo",
+            "altText": "GoodData logo"
+          },
+          {
+            "id": "spacer",
+            "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=",
+            "title": "Spacer",
+            "altText": ""
+          }
+        ],
+        "logos": [
+          {
+            "id": "logo",
+            "url": "https://www.gooddata.ai/img/generic/logo-gd-w.svg",
+            "title": "GoodData logo",
+            "altText": "GoodData logo"
+          }
+        ]
+      },
+      "images": {
+        "logo": "url(data:image/png;base64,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)"
+      },
+      "header": {
+        "backgroundColor": "#101317",
+        "color": "#9BA3AE",
+        "activeColor": "#D4F24A"
       }
-  ]
+    }
+  },
+  {
+    "themeId": "gdc_demo_theme_bigbox_retailer",
+    "content": {
+      "version": "2",
+      "palette": {
+        "primary": {
+          "base": "#0F766E",
+          "contrast": "#FFFFFF"
+        },
+        "error": {
+          "base": "#D1435B"
+        },
+        "warning": {
+          "base": "#FBBF24"
+        },
+        "success": {
+          "base": "#2F9E7A"
+        },
+        "complementary": {
+          "c0": "#FFFFFF",
+          "c1": "#F5F7FA",
+          "c2": "#EDF1F5",
+          "c3": "#DFE5EC",
+          "c4": "#C5CED9",
+          "c5": "#94A0AE",
+          "c6": "#6B7886",
+          "c7": "#4A5664",
+          "c8": "#2A3440",
+          "c9": "#111827"
+        }
+      },
+      "typography": {
+        "font": "https://fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko20yygg_vb.woff2",
+        "fontBold": "https://fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko20yygg_vb.woff2"
+      },
+      "button": {
+        "borderRadius": "20",
+        "dropShadow": false,
+        "textCapitalization": false
+      },
+      "modal": {
+        "title": {
+          "color": "#111827",
+          "lineColor": "#DFE5EC"
+        },
+        "borderColor": "#E8EBF2",
+        "borderRadius": "16",
+        "borderWidth": "1",
+        "dropShadow": true,
+        "outsideBackgroundColor": "rgba(15, 23, 42, 0.45)"
+      },
+      "tooltip": {
+        "color": "#FFFFFF",
+        "backgroundColor": "#0F172A"
+      },
+      "chart": {
+        "backgroundColor": "#FFFFFF",
+        "gridColor": "#EEF1F6",
+        "axisColor": "#E8EBF2",
+        "axisLabelColor": "#7B8794",
+        "axisValueColor": "#4A5664",
+        "legendValueColor": "#4A5664",
+        "plotLineColor": "#C5CED9",
+        "tooltipBackgroundColor": "#0F172A",
+        "tooltipBorderColor": "#0F172A",
+        "tooltipLabelColor": "#CBD5E1",
+        "tooltipValueColor": "#FFFFFF"
+      },
+      "table": {
+        "valueColor": "#2A3440",
+        "nullValueColor": "#7B8794",
+        "hoverBackgroundColor": "#ECF4F3",
+        "loadingIconColor": "#0F766E",
+        "headerLabelColor": "#7B8794",
+        "headerHoverBackgroundColor": "#ECF4F3",
+        "subtotalBackgroundColor": "#F6F7FB",
+        "totalBackgroundColor": "#ECF4F3",
+        "totalValueColor": "#0F172A"
+      },
+      "kpi": {
+        "primaryMeasureColor": "#111827",
+        "secondaryInfoColor": "#4A5664",
+        "value": {
+          "positiveColor": "#2F9E7A",
+          "negativeColor": "#D1435B"
+        }
+      },
+      "dashboards": {
+        "title": {
+          "color": "#0F172A",
+          "backgroundColor": "#FFFFFF",
+          "borderColor": "#E8EBF2"
+        },
+        "navigation": {
+          "title": {
+            "color": "#FFFFFF"
+          },
+          "backgroundColor": "#0F5053",
+          "borderColor": "#08413C",
+          "item": {
+            "color": "#C3DDDB",
+            "hoverColor": "#FFFFFF",
+            "selectedColor": "#0F6360",
+            "selectedBackgroundColor": "#FFFFFF"
+          }
+        },
+        "filterBar": {
+          "backgroundColor": "#FFFFFF",
+          "borderColor": "#E8EBF2",
+          "filterButton": {
+            "backgroundColor": "#ECF4F3"
+          }
+        },
+        "section": {
+          "title": {
+            "color": "#0F172A",
+            "lineColor": "#CAE1DF"
+          },
+          "description": {
+            "color": "#475569"
+          },
+          "backgroundColor": "#F6F7FB"
+        },
+        "content": {
+          "backgroundColor": "#F6F7FB",
+          "widget": {
+            "title": {
+              "color": "#0F172A",
+              "textAlign": "center"
+            },
+            "backgroundColor": "#FFFFFF",
+            "borderColor": "#E8EBF2",
+            "borderRadius": "16",
+            "borderWidth": "1",
+            "dropShadow": true
+          },
+          "kpiWidget": {
+            "title": {
+              "color": "#0F4B4F",
+              "textAlign": "center"
+            },
+            "backgroundColor": "#F1F7F6",
+            "borderColor": "#CFE4E2",
+            "borderRadius": "16",
+            "borderWidth": "1",
+            "dropShadow": true,
+            "kpi": {
+              "primaryMeasureColor": "#0F172A",
+              "secondaryInfoColor": "#475569",
+              "value": {
+                "positiveColor": "#16A34A",
+                "negativeColor": "#DC2626"
+              }
+            }
+          }
+        }
+      },
+      "analyticalDesigner": {
+        "title": {
+          "color": "#0F172A"
+        }
+      },
+      "documents": {
+        "visualizationPalette": [
+          "#0F766E",
+          "#6C8CFF",
+          "#3DD6C4",
+          "#F5C451",
+          "#A98BFA",
+          "#F27A9B",
+          "#3FA9E0",
+          "#8A94A3",
+          "#2A9D8F",
+          "#F4A27A"
+        ],
+        "page": {
+          "backgroundColor": "#F6F7FB"
+        },
+        "colors": {
+          "backgrounds": [
+            {
+              "id": "page",
+              "color": "#F6F7FB"
+            },
+            {
+              "id": "card",
+              "color": "#FFFFFF"
+            },
+            {
+              "id": "panel",
+              "color": "#F1F7F6"
+            },
+            {
+              "id": "accent",
+              "color": "#0F766E"
+            }
+          ],
+          "texts": [
+            {
+              "id": "default",
+              "color": "#111827"
+            },
+            {
+              "id": "muted",
+              "color": "#4A5664"
+            },
+            {
+              "id": "subtle",
+              "color": "#7B8794"
+            },
+            {
+              "id": "accent",
+              "color": "#0F766E"
+            },
+            {
+              "id": "inverse",
+              "color": "#F6F7FB"
+            }
+          ]
+        },
+        "textStyle": {
+          "typography": {
+            "fontFamily": "Inter, Helvetica Neue, Arial, sans-serif",
+            "fonts": [
+              {
+                "family": "Inter",
+                "url": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfAZ9hiJ-Ek-_0ew.woff2",
+                "weight": 400
+              },
+              {
+                "family": "Inter",
+                "url": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYAZ9hiJ-Ek-_0ew.woff2",
+                "weight": 700
+              }
+            ]
+          },
+          "heading": {
+            "color": "#111827",
+            "h1": {
+              "fontSize": 4.4,
+              "lineHeight": 5,
+              "color": "#111827"
+            },
+            "h2": {
+              "fontSize": 2.1,
+              "lineHeight": 2.7,
+              "color": "#111827"
+            },
+            "h3": {
+              "fontSize": 1.6,
+              "lineHeight": 2.1,
+              "color": "#111827"
+            },
+            "h4": {
+              "fontSize": 1.35,
+              "lineHeight": 1.8,
+              "color": "#111827"
+            },
+            "h5": {
+              "fontSize": 1.2,
+              "lineHeight": 1.6,
+              "color": "#111827"
+            },
+            "h6": {
+              "fontSize": 1.1,
+              "lineHeight": 1.5,
+              "color": "#111827"
+            }
+          },
+          "paragraph": {
+            "color": "#4A5664",
+            "largeText": {
+              "fontSize": 1.65,
+              "lineHeight": 2.3,
+              "color": "#111827"
+            },
+            "normalText": {
+              "fontSize": 1.35,
+              "lineHeight": 1.9,
+              "color": "#4A5664"
+            },
+            "smallText": {
+              "fontSize": 1.1,
+              "lineHeight": 1.5,
+              "color": "#7B8794"
+            }
+          }
+        }
+      },
+      "header": {
+        "backgroundColor": "#062F2C",
+        "color": "#BCD9D6",
+        "activeColor": "#93C1BE"
+      },
+      "assets": {
+        "logos": [
+          {
+            "id": "logo",
+            "url": "https://placehold.co/600x150/FFFFFF/0F766E/png?text=Stockyard&font=poppins",
+            "title": "Stockyard logo",
+            "altText": "Stockyard logo"
+          }
+        ],
+        "backgrounds": [
+          {
+            "id": "cover_bg",
+            "url": "https://images.unsplash.com/photo-1578916171728-46686eac8d58?w=1600&h=900&fit=crop&q=80&fm=jpg",
+            "title": "Cover background",
+            "altText": "Big-box store aisle"
+          },
+          {
+            "id": "section_bg",
+            "url": "https://images.unsplash.com/photo-1578916171728-46686eac8d58?w=1600&h=900&fit=crop&q=80&fm=jpg",
+            "title": "Section background",
+            "altText": "Big-box store aisle"
+          }
+        ],
+        "images": [
+          {
+            "id": "cover_bg",
+            "url": "https://images.unsplash.com/photo-1578916171728-46686eac8d58?w=1600&h=900&fit=crop&q=80&fm=jpg",
+            "title": "Cover background",
+            "altText": "Big-box store aisle"
+          },
+          {
+            "id": "section_bg",
+            "url": "https://images.unsplash.com/photo-1578916171728-46686eac8d58?w=1600&h=900&fit=crop&q=80&fm=jpg",
+            "title": "Section background",
+            "altText": "Big-box store aisle"
+          },
+          {
+            "id": "accent_bar",
+            "url": "https://placehold.co/1600x12/0F766E/0F766E/png",
+            "title": "Accent rule",
+            "altText": "Accent rule"
+          },
+          {
+            "id": "logo",
+            "url": "https://placehold.co/600x150/FFFFFF/0F766E/png?text=Stockyard&font=poppins",
+            "title": "Stockyard logo",
+            "altText": "Stockyard logo"
+          },
+          {
+            "id": "spacer",
+            "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=",
+            "title": "Spacer",
+            "altText": ""
+          }
+        ]
+      },
+      "images": {
+        "logo": "url(data:image/png;base64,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)"
+      }
+    }
+  },
+  {
+    "themeId": "gdc_demo_theme_clothing_retailer",
+    "content": {
+      "version": "2",
+      "palette": {
+        "primary": {
+          "base": "#7C3AED",
+          "contrast": "#FFFFFF"
+        },
+        "error": {
+          "base": "#D1435B"
+        },
+        "warning": {
+          "base": "#FBBF24"
+        },
+        "success": {
+          "base": "#2F9E7A"
+        },
+        "complementary": {
+          "c0": "#FFFFFF",
+          "c1": "#F5F7FA",
+          "c2": "#EDF1F5",
+          "c3": "#DFE5EC",
+          "c4": "#C5CED9",
+          "c5": "#94A0AE",
+          "c6": "#6B7886",
+          "c7": "#4A5664",
+          "c8": "#2A3440",
+          "c9": "#111827"
+        }
+      },
+      "typography": {
+        "font": "https://fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko20yygg_vb.woff2",
+        "fontBold": "https://fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko20yygg_vb.woff2"
+      },
+      "button": {
+        "borderRadius": "20",
+        "dropShadow": false,
+        "textCapitalization": false
+      },
+      "modal": {
+        "title": {
+          "color": "#111827",
+          "lineColor": "#DFE5EC"
+        },
+        "borderColor": "#E8EBF2",
+        "borderRadius": "16",
+        "borderWidth": "1",
+        "dropShadow": true,
+        "outsideBackgroundColor": "rgba(15, 23, 42, 0.45)"
+      },
+      "tooltip": {
+        "color": "#FFFFFF",
+        "backgroundColor": "#0F172A"
+      },
+      "chart": {
+        "backgroundColor": "#FFFFFF",
+        "gridColor": "#EEF1F6",
+        "axisColor": "#E8EBF2",
+        "axisLabelColor": "#7B8794",
+        "axisValueColor": "#4A5664",
+        "legendValueColor": "#4A5664",
+        "plotLineColor": "#C5CED9",
+        "tooltipBackgroundColor": "#0F172A",
+        "tooltipBorderColor": "#0F172A",
+        "tooltipLabelColor": "#CBD5E1",
+        "tooltipValueColor": "#FFFFFF"
+      },
+      "table": {
+        "valueColor": "#2A3440",
+        "nullValueColor": "#7B8794",
+        "hoverBackgroundColor": "#F5EFFE",
+        "loadingIconColor": "#7C3AED",
+        "headerLabelColor": "#7B8794",
+        "headerHoverBackgroundColor": "#F5EFFE",
+        "subtotalBackgroundColor": "#F6F7FB",
+        "totalBackgroundColor": "#F5EFFE",
+        "totalValueColor": "#0F172A"
+      },
+      "kpi": {
+        "primaryMeasureColor": "#111827",
+        "secondaryInfoColor": "#4A5664",
+        "value": {
+          "positiveColor": "#2F9E7A",
+          "negativeColor": "#D1435B"
+        }
+      },
+      "dashboards": {
+        "title": {
+          "color": "#0F172A",
+          "backgroundColor": "#FFFFFF",
+          "borderColor": "#E8EBF2"
+        },
+        "navigation": {
+          "title": {
+            "color": "#FFFFFF"
+          },
+          "backgroundColor": "#502C9F",
+          "borderColor": "#442082",
+          "item": {
+            "color": "#DECEFA",
+            "hoverColor": "#FFFFFF",
+            "selectedColor": "#6633C6",
+            "selectedBackgroundColor": "#FFFFFF"
+          }
+        },
+        "filterBar": {
+          "backgroundColor": "#FFFFFF",
+          "borderColor": "#E8EBF2",
+          "filterButton": {
+            "backgroundColor": "#F5EFFE"
+          }
+        },
+        "section": {
+          "title": {
+            "color": "#0F172A",
+            "lineColor": "#E2D4FB"
+          },
+          "description": {
+            "color": "#475569"
+          },
+          "backgroundColor": "#F6F7FB"
+        },
+        "content": {
+          "backgroundColor": "#F6F7FB",
+          "widget": {
+            "title": {
+              "color": "#0F172A",
+              "textAlign": "center"
+            },
+            "backgroundColor": "#FFFFFF",
+            "borderColor": "#E8EBF2",
+            "borderRadius": "16",
+            "borderWidth": "1",
+            "dropShadow": true
+          },
+          "kpiWidget": {
+            "title": {
+              "color": "#4B2A95",
+              "textAlign": "center"
+            },
+            "backgroundColor": "#F7F3FE",
+            "borderColor": "#E5D8FB",
+            "borderRadius": "16",
+            "borderWidth": "1",
+            "dropShadow": true,
+            "kpi": {
+              "primaryMeasureColor": "#0F172A",
+              "secondaryInfoColor": "#475569",
+              "value": {
+                "positiveColor": "#16A34A",
+                "negativeColor": "#DC2626"
+              }
+            }
+          }
+        }
+      },
+      "analyticalDesigner": {
+        "title": {
+          "color": "#0F172A"
+        }
+      },
+      "documents": {
+        "visualizationPalette": [
+          "#7C3AED",
+          "#6C8CFF",
+          "#3DD6C4",
+          "#F5C451",
+          "#A98BFA",
+          "#F27A9B",
+          "#3FA9E0",
+          "#8A94A3",
+          "#2A9D8F",
+          "#F4A27A"
+        ],
+        "page": {
+          "backgroundColor": "#F6F7FB"
+        },
+        "colors": {
+          "backgrounds": [
+            {
+              "id": "page",
+              "color": "#F6F7FB"
+            },
+            {
+              "id": "card",
+              "color": "#FFFFFF"
+            },
+            {
+              "id": "panel",
+              "color": "#F7F3FE"
+            },
+            {
+              "id": "accent",
+              "color": "#7C3AED"
+            }
+          ],
+          "texts": [
+            {
+              "id": "default",
+              "color": "#111827"
+            },
+            {
+              "id": "muted",
+              "color": "#4A5664"
+            },
+            {
+              "id": "subtle",
+              "color": "#7B8794"
+            },
+            {
+              "id": "accent",
+              "color": "#7C3AED"
+            },
+            {
+              "id": "inverse",
+              "color": "#F6F7FB"
+            }
+          ]
+        },
+        "textStyle": {
+          "typography": {
+            "fontFamily": "Inter, Helvetica Neue, Arial, sans-serif",
+            "fonts": [
+              {
+                "family": "Inter",
+                "url": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfAZ9hiJ-Ek-_0ew.woff2",
+                "weight": 400
+              },
+              {
+                "family": "Inter",
+                "url": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYAZ9hiJ-Ek-_0ew.woff2",
+                "weight": 700
+              }
+            ]
+          },
+          "heading": {
+            "color": "#111827",
+            "h1": {
+              "fontSize": 4.4,
+              "lineHeight": 5,
+              "color": "#111827"
+            },
+            "h2": {
+              "fontSize": 2.1,
+              "lineHeight": 2.7,
+              "color": "#111827"
+            },
+            "h3": {
+              "fontSize": 1.6,
+              "lineHeight": 2.1,
+              "color": "#111827"
+            },
+            "h4": {
+              "fontSize": 1.35,
+              "lineHeight": 1.8,
+              "color": "#111827"
+            },
+            "h5": {
+              "fontSize": 1.2,
+              "lineHeight": 1.6,
+              "color": "#111827"
+            },
+            "h6": {
+              "fontSize": 1.1,
+              "lineHeight": 1.5,
+              "color": "#111827"
+            }
+          },
+          "paragraph": {
+            "color": "#4A5664",
+            "largeText": {
+              "fontSize": 1.65,
+              "lineHeight": 2.3,
+              "color": "#111827"
+            },
+            "normalText": {
+              "fontSize": 1.35,
+              "lineHeight": 1.9,
+              "color": "#4A5664"
+            },
+            "smallText": {
+              "fontSize": 1.1,
+              "lineHeight": 1.5,
+              "color": "#7B8794"
+            }
+          }
+        }
+      },
+      "header": {
+        "backgroundColor": "#32175F",
+        "color": "#DAC8FA",
+        "activeColor": "#C4A6F7"
+      },
+      "assets": {
+        "logos": [
+          {
+            "id": "logo",
+            "url": "https://placehold.co/600x150/FFFFFF/7C3AED/png?text=Thread%20%26%20Co.&font=poppins",
+            "title": "Thread & Co. logo",
+            "altText": "Thread & Co. logo"
+          }
+        ],
+        "backgrounds": [
+          {
+            "id": "cover_bg",
+            "url": "https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?w=1600&h=900&fit=crop&q=80&fm=jpg",
+            "title": "Cover background",
+            "altText": "Shirts on a clothing rail"
+          },
+          {
+            "id": "section_bg",
+            "url": "https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?w=1600&h=900&fit=crop&q=80&fm=jpg",
+            "title": "Section background",
+            "altText": "Shirts on a clothing rail"
+          }
+        ],
+        "images": [
+          {
+            "id": "cover_bg",
+            "url": "https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?w=1600&h=900&fit=crop&q=80&fm=jpg",
+            "title": "Cover background",
+            "altText": "Shirts on a clothing rail"
+          },
+          {
+            "id": "section_bg",
+            "url": "https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?w=1600&h=900&fit=crop&q=80&fm=jpg",
+            "title": "Section background",
+            "altText": "Shirts on a clothing rail"
+          },
+          {
+            "id": "accent_bar",
+            "url": "https://placehold.co/1600x12/7C3AED/7C3AED/png",
+            "title": "Accent rule",
+            "altText": "Accent rule"
+          },
+          {
+            "id": "logo",
+            "url": "https://placehold.co/600x150/FFFFFF/7C3AED/png?text=Thread%20%26%20Co.&font=poppins",
+            "title": "Thread & Co. logo",
+            "altText": "Thread & Co. logo"
+          },
+          {
+            "id": "spacer",
+            "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=",
+            "title": "Spacer",
+            "altText": ""
+          }
+        ]
+      },
+      "images": {
+        "logo": "url(data:image/png;base64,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)"
+      }
+    }
+  },
+  {
+    "themeId": "gdc_demo_theme_electronics_retailer",
+    "content": {
+      "version": "2",
+      "palette": {
+        "primary": {
+          "base": "#F43F5E",
+          "contrast": "#FFFFFF"
+        },
+        "error": {
+          "base": "#FB7185"
+        },
+        "warning": {
+          "base": "#FBBF24"
+        },
+        "success": {
+          "base": "#F43F5E"
+        },
+        "complementary": {
+          "c0": "#0B0D10",
+          "c1": "#14171C",
+          "c2": "#1B1F25",
+          "c3": "#252A31",
+          "c4": "#343A43",
+          "c5": "#4E5560",
+          "c6": "#747C88",
+          "c7": "#9BA3AE",
+          "c8": "#C9CED6",
+          "c9": "#F2F4F7"
+        }
+      },
+      "typography": {
+        "font": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfAZ9hiJ-Ek-_0ew.woff2",
+        "fontBold": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYAZ9hiJ-Ek-_0ew.woff2"
+      },
+      "button": {
+        "borderRadius": "8",
+        "dropShadow": false,
+        "textCapitalization": false
+      },
+      "modal": {
+        "title": {
+          "color": "#F2F4F7",
+          "lineColor": "#252A31"
+        },
+        "borderColor": "#252A31",
+        "borderRadius": "14",
+        "borderWidth": "1",
+        "dropShadow": true,
+        "outsideBackgroundColor": "rgba(0, 0, 0, 0.7)"
+      },
+      "tooltip": {
+        "color": "#F2F4F7",
+        "backgroundColor": "#1B1F25"
+      },
+      "chart": {
+        "backgroundColor": "#14171C",
+        "gridColor": "#1B1F25",
+        "axisColor": "#343A43",
+        "axisLabelColor": "#5B636E",
+        "axisValueColor": "#9BA3AE",
+        "legendValueColor": "#9BA3AE",
+        "plotLineColor": "#343A43",
+        "tooltipBackgroundColor": "#1B1F25",
+        "tooltipBorderColor": "#343A43",
+        "tooltipLabelColor": "#9BA3AE",
+        "tooltipValueColor": "#F2F4F7"
+      },
+      "table": {
+        "valueColor": "#C9CED6",
+        "nullValueColor": "#5B636E",
+        "hoverBackgroundColor": "#1B1F25",
+        "loadingIconColor": "#F43F5E",
+        "headerLabelColor": "#5B636E",
+        "headerHoverBackgroundColor": "#1B1F25",
+        "subtotalBackgroundColor": "#1B1F25",
+        "totalBackgroundColor": "#252A31",
+        "totalValueColor": "#F2F4F7"
+      },
+      "kpi": {
+        "primaryMeasureColor": "#0F172A",
+        "secondaryInfoColor": "#475569",
+        "value": {
+          "positiveColor": "#16A34A",
+          "negativeColor": "#DC2626"
+        }
+      },
+      "dashboards": {
+        "title": {
+          "color": "#F2F4F7",
+          "backgroundColor": "#0B0D10",
+          "borderColor": "#0B0D10"
+        },
+        "navigation": {
+          "title": {
+            "color": "#F2F4F7"
+          },
+          "backgroundColor": "#101317",
+          "borderColor": "#252A31",
+          "item": {
+            "color": "#9BA3AE",
+            "hoverColor": "#F2F4F7",
+            "selectedColor": "#F43F5E",
+            "selectedBackgroundColor": "#35161E"
+          }
+        },
+        "filterBar": {
+          "backgroundColor": "#0B0D10",
+          "borderColor": "#252A31",
+          "filterButton": {
+            "backgroundColor": "#14171C"
+          }
+        },
+        "section": {
+          "title": {
+            "color": "#F2F4F7",
+            "lineColor": "#742433"
+          },
+          "description": {
+            "color": "#9BA3AE"
+          },
+          "backgroundColor": "#0B0D10"
+        },
+        "content": {
+          "backgroundColor": "#0B0D10",
+          "widget": {
+            "title": {
+              "color": "#F2F4F7",
+              "textAlign": "center"
+            },
+            "backgroundColor": "#161A20",
+            "borderColor": "#2A3038",
+            "borderRadius": "14",
+            "borderWidth": "1",
+            "dropShadow": false
+          },
+          "kpiWidget": {
+            "title": {
+              "color": "#9BA3AE",
+              "textAlign": "center"
+            },
+            "backgroundColor": "#161A20",
+            "borderColor": "#2A3038",
+            "borderRadius": "14",
+            "borderWidth": "1",
+            "dropShadow": false,
+            "kpi": {
+              "primaryMeasureColor": "#F2F4F7",
+              "secondaryInfoColor": "#9BA3AE",
+              "value": {
+                "positiveColor": "#F43F5E",
+                "negativeColor": "#FB7185"
+              }
+            }
+          }
+        }
+      },
+      "analyticalDesigner": {
+        "title": {
+          "color": "#0F172A"
+        }
+      },
+      "documents": {
+        "visualizationPalette": [
+          "#F43F5E",
+          "#3DD6C4",
+          "#6C8CFF",
+          "#A98BFA",
+          "#F5C451",
+          "#3FA9E0",
+          "#E4E7EC",
+          "#2A9D8F",
+          "#8A94A3",
+          "#F4A27A"
+        ],
+        "page": {
+          "backgroundColor": "#0B0D10"
+        },
+        "colors": {
+          "backgrounds": [
+            {
+              "id": "page",
+              "color": "#0B0D10"
+            },
+            {
+              "id": "card",
+              "color": "#14171C"
+            },
+            {
+              "id": "panel",
+              "color": "#1B1F25"
+            },
+            {
+              "id": "accent",
+              "color": "#F43F5E"
+            }
+          ],
+          "texts": [
+            {
+              "id": "default",
+              "color": "#F2F4F7"
+            },
+            {
+              "id": "muted",
+              "color": "#9BA3AE"
+            },
+            {
+              "id": "subtle",
+              "color": "#5B636E"
+            },
+            {
+              "id": "accent",
+              "color": "#F43F5E"
+            },
+            {
+              "id": "inverse",
+              "color": "#0B0D10"
+            }
+          ]
+        },
+        "textStyle": {
+          "typography": {
+            "fontFamily": "Inter, Helvetica Neue, Arial, sans-serif",
+            "fonts": [
+              {
+                "family": "Inter",
+                "url": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfAZ9hiJ-Ek-_0ew.woff2",
+                "weight": 400
+              },
+              {
+                "family": "Inter",
+                "url": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYAZ9hiJ-Ek-_0ew.woff2",
+                "weight": 700
+              }
+            ]
+          },
+          "heading": {
+            "color": "#F2F4F7",
+            "h1": {
+              "fontSize": 4.4,
+              "lineHeight": 5,
+              "color": "#F2F4F7"
+            },
+            "h2": {
+              "fontSize": 2.1,
+              "lineHeight": 2.7,
+              "color": "#F2F4F7"
+            },
+            "h3": {
+              "fontSize": 1.6,
+              "lineHeight": 2.1,
+              "color": "#F2F4F7"
+            },
+            "h4": {
+              "fontSize": 1.35,
+              "lineHeight": 1.8,
+              "color": "#F2F4F7"
+            },
+            "h5": {
+              "fontSize": 1.2,
+              "lineHeight": 1.6,
+              "color": "#F2F4F7"
+            },
+            "h6": {
+              "fontSize": 1.1,
+              "lineHeight": 1.5,
+              "color": "#F2F4F7"
+            }
+          },
+          "paragraph": {
+            "color": "#9BA3AE",
+            "largeText": {
+              "fontSize": 1.65,
+              "lineHeight": 2.3,
+              "color": "#F2F4F7"
+            },
+            "normalText": {
+              "fontSize": 1.35,
+              "lineHeight": 1.9,
+              "color": "#9BA3AE"
+            },
+            "smallText": {
+              "fontSize": 1.1,
+              "lineHeight": 1.5,
+              "color": "#5B636E"
+            }
+          }
+        }
+      },
+      "header": {
+        "backgroundColor": "#101317",
+        "color": "#9BA3AE",
+        "activeColor": "#F43F5E"
+      },
+      "assets": {
+        "logos": [
+          {
+            "id": "logo",
+            "url": "https://placehold.co/600x150/0B0D10/F43F5E/png?text=Voltix&font=poppins",
+            "title": "Voltix logo",
+            "altText": "Voltix logo"
+          }
+        ],
+        "backgrounds": [
+          {
+            "id": "cover_bg",
+            "url": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=1600&h=900&fit=crop&q=80&fm=jpg",
+            "title": "Cover background",
+            "altText": "Close-up of an electronics circuit board"
+          },
+          {
+            "id": "section_bg",
+            "url": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=1600&h=900&fit=crop&q=80&fm=jpg",
+            "title": "Section background",
+            "altText": "Close-up of an electronics circuit board"
+          }
+        ],
+        "images": [
+          {
+            "id": "cover_bg",
+            "url": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=1600&h=900&fit=crop&q=80&fm=jpg",
+            "title": "Cover background",
+            "altText": "Close-up of an electronics circuit board"
+          },
+          {
+            "id": "section_bg",
+            "url": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=1600&h=900&fit=crop&q=80&fm=jpg",
+            "title": "Section background",
+            "altText": "Close-up of an electronics circuit board"
+          },
+          {
+            "id": "accent_bar",
+            "url": "https://placehold.co/1600x12/F43F5E/F43F5E/png",
+            "title": "Accent rule",
+            "altText": "Accent rule"
+          },
+          {
+            "id": "logo",
+            "url": "https://placehold.co/600x150/0B0D10/F43F5E/png?text=Voltix&font=poppins",
+            "title": "Voltix logo",
+            "altText": "Voltix logo"
+          },
+          {
+            "id": "spacer",
+            "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=",
+            "title": "Spacer",
+            "altText": ""
+          }
+        ]
+      },
+      "images": {
+        "logo": "url(data:image/png;base64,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)"
+      }
+    }
+  }
+]

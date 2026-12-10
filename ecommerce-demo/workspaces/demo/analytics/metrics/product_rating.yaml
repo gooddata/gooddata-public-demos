@@ -7,7 +7,7 @@ type: metric
 id: product_rating
 
 title: Average Product Rating
-description: Metric that computes the average of the product rating (numeric) across products, for use in analyses and comparisons.
+description: Average customer rating of products, from 1 to 5.
 
 maql: SELECT AVG({fact/rating})
 format: "#,##0.00"

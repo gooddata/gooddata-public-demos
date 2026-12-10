@@ -9,47 +9,183 @@ id: sales
 version: "2"
 
 title: 2. Sales
-description: Dashboard focused on sales performance, including net sales, orders paid, gross profit, and sales conversion rate. Provides net sales breakdown and goal versus actual, revenue forecast and trends by category, order status breakdown with completed and canceled orders, and orders by status over time. Suitable for sales overview, sales performance monitoring, and revenue and order analysis.
-
-cross_filtering: false
+description: "Sales performance against the goal: net sales vs goal, orders paid, average order value and gross margin with weekly trends, the path from total to net sales, a forecast, category trends and order status. Set the goal with the Sales growth target (%) parameter."
 
 sections:
+  - widgets:
+      - id: hero_sales_defaultTabId
+        content: |-
+          ### Sales performance
+          How net sales track against the goal, and where they come from.  
+          💡 *Change **Sales growth target (%)** in the filter bar to move the goal.*
+        columns: 7
+        rows: 4
+      - id: askai_sales_defaultTabId
+        content: |-
+          ### ✦ Ask AI (top bar) about your sales
+          - *Which category explains the gap to the sales goal?*
+          - *Forecast net sales for the next 4 weeks.*
+        columns: 5
+        rows: 4
   - title: Sales Performance Overview
-    description: Monitor overall sales performance through key sales performance indicators
+    description: Net sales against the goal, orders paid, average order value and gross margin for the selected period.
     widgets:
-      - id: widget_net_sales
-        visualization: net_sales_headline
-        title: Net Sales
+      - container: kpi_sales_0
         columns: 3
-        rows: 10
-        date: date
-        interactions:
-          - click_on: 759c22e84d114c55aa40707b16d79d1d
-            open_visualization: sales_details
-      - id: widget_orders_paid
-        visualization: orders_processed_headline
-        title: Orders Paid
+        layout_direction: column
+        enable_section_headers: false
+        sections:
+          - widgets:
+              - id: kpi_sales_0_value
+                visualization: kpi_net_sales_vs_goal
+                title: Net Sales vs Goal
+                description: false
+                columns: 3
+                rows: 8
+                date: date
+                interactions:
+                  - click_on: 759c22e84d114c55aa40707b16d79d1d
+                    open_visualization: total_sales_over_time
+              - id: kpi_sales_0_trend
+                visualization: spark_net_sales
+                title: false
+                description: false
+                columns: 3
+                rows: 5
+                date: date
+                interactions:
+                  - click_on: m1
+                    open_visualization: sales_metrics_by_day
+                  - click_on: m2
+                    open_visualization: sales_metrics_by_day
+                  - click_on: m1
+                    open_visualization: daily_profile_net_sales
+                  - click_on: m2
+                    open_visualization: daily_profile_net_sales
+                ignored_drill_downs:
+                  - template: default
+                    on: attribute/date.week
+                  - hierarchy: 72a9b29c-d982-4a9d-b226-ebcd060801dc
+                    on: attribute/date.week
+                  - hierarchy: c26bc638-4c0e-4729-90ee-142530f882d1
+                    on: attribute/date.week
+      - container: kpi_sales_1
         columns: 3
-        rows: 10
-        date: date
-        interactions:
-          - click_on: eb334cab51954b9f83184eead11308bc
-            open_visualization: sales_details
-      - id: widget_gross_profit
-        visualization: gross_profit_headline
-        title: Gross Profit
+        layout_direction: column
+        enable_section_headers: false
+        sections:
+          - widgets:
+              - id: kpi_sales_1_value
+                visualization: orders_processed_headline
+                title: Net Orders
+                description: false
+                columns: 3
+                rows: 8
+                date: date
+                interactions:
+                  - click_on: eb334cab51954b9f83184eead11308bc
+                    open_visualization: order_status_breakdown
+              - id: kpi_sales_1_trend
+                visualization: spark_net_orders
+                title: false
+                description: false
+                columns: 3
+                rows: 5
+                date: date
+                interactions:
+                  - click_on: m1
+                    open_visualization: sales_metrics_by_day
+                  - click_on: m2
+                    open_visualization: sales_metrics_by_day
+                  - click_on: m1
+                    open_visualization: daily_profile_net_orders
+                  - click_on: m2
+                    open_visualization: daily_profile_net_orders
+                ignored_drill_downs:
+                  - template: default
+                    on: attribute/date.week
+                  - hierarchy: 72a9b29c-d982-4a9d-b226-ebcd060801dc
+                    on: attribute/date.week
+                  - hierarchy: c26bc638-4c0e-4729-90ee-142530f882d1
+                    on: attribute/date.week
+      - container: kpi_sales_2
         columns: 3
-        rows: 10
-        date: date
-        interactions:
-          - click_on: e406fb1d6f5c472687b65b28eac4a4cb
-            open_visualization: gross_profit_trend
-      - id: widget_sales_conversion_rate
-        visualization: sales_conversion_rate
-        title: Sales Conversion Rate (%)
+        layout_direction: column
+        enable_section_headers: false
+        sections:
+          - widgets:
+              - id: kpi_sales_2_value
+                visualization: kpi_average_order_value
+                title: Average Order Value
+                description: false
+                columns: 3
+                rows: 8
+                date: date
+                interactions:
+                  - click_on: 759c22e84d114c55aa40707b16d79d1d
+                    open_visualization: order_volume_over_time
+              - id: kpi_sales_2_trend
+                visualization: spark_average_order_value
+                title: false
+                description: false
+                columns: 3
+                rows: 5
+                date: date
+                interactions:
+                  - click_on: m1
+                    open_visualization: sales_metrics_by_day
+                  - click_on: m2
+                    open_visualization: sales_metrics_by_day
+                  - click_on: m1
+                    open_visualization: daily_profile_average_order_value
+                  - click_on: m2
+                    open_visualization: daily_profile_average_order_value
+                ignored_drill_downs:
+                  - template: default
+                    on: attribute/date.week
+                  - hierarchy: 72a9b29c-d982-4a9d-b226-ebcd060801dc
+                    on: attribute/date.week
+                  - hierarchy: c26bc638-4c0e-4729-90ee-142530f882d1
+                    on: attribute/date.week
+      - container: kpi_sales_3
         columns: 3
-        rows: 11
-        date: date
+        layout_direction: column
+        enable_section_headers: false
+        sections:
+          - widgets:
+              - id: kpi_sales_3_value
+                visualization: kpi_gross_margin
+                title: Gross Margin
+                description: false
+                columns: 3
+                rows: 8
+                date: date
+                interactions:
+                  - click_on: 759c22e84d114c55aa40707b16d79d1d
+                    open_visualization: sales_details
+              - id: kpi_sales_3_trend
+                visualization: spark_gross_profit_margin
+                title: false
+                description: false
+                columns: 3
+                rows: 5
+                date: date
+                interactions:
+                  - click_on: m1
+                    open_visualization: sales_metrics_by_day
+                  - click_on: m2
+                    open_visualization: sales_metrics_by_day
+                  - click_on: m1
+                    open_visualization: daily_profile_gross_profit_margin
+                  - click_on: m2
+                    open_visualization: daily_profile_gross_profit_margin
+                ignored_drill_downs:
+                  - template: default
+                    on: attribute/date.week
+                  - hierarchy: 72a9b29c-d982-4a9d-b226-ebcd060801dc
+                    on: attribute/date.week
+                  - hierarchy: c26bc638-4c0e-4729-90ee-142530f882d1
+                    on: attribute/date.week
   - title: Sales Breakdown
     description: Analyze sales performance in detail with a breakdown of revenue, costs, discounts, and returns. Track progress against sales goals and compare current net sales with last year to uncover growth patterns.
     widgets:
@@ -62,7 +198,7 @@ sections:
           - widgets:
               - id: widget_sales_goal
                 visualization: net_sales_goal
-                title: Sales Goal
+                title: Net Sales vs Goal (Bullet)
                 columns: 4
                 rows: 15
                 date: date
@@ -90,32 +226,32 @@ sections:
           - widgets:
               - id: widget_overall_revenue_forecast
                 visualization: overall_revenue_forecast
-                title: Overall Revenue Forecast
+                title: Net Sales Forecast
                 columns: 8
                 rows: 15
                 date: date
                 zoom_data: true
                 ignored_drill_downs:
                   - template: default
-                    on: attribute/date.day
+                    on: attribute/date.week
                   - hierarchy: 72a9b29c-d982-4a9d-b226-ebcd060801dc
-                    on: attribute/date.day
+                    on: attribute/date.week
               - id: widget_sales_trends_tabs
                 visualizations:
                   - id: widget_sales_performance_tab
                     visualization: sales_performance_by_product_category_over_time
-                    title: Sales Performance by Product Category Over Time
+                    title: Net Sales by Category Over Time
                     date: date
                     ignored_drill_downs:
                       - hierarchy: ad14f0ed-9ba5-44ff-bd35-46ac2775a7ea
                         on: attribute/product_category
                   - id: widget_total_net_sales_tab
                     visualization: total_net_sales_current_vs_last_year
-                    title: "Total Net Sales: Current vs. Last Year"
+                    title: "Net Sales: This Year vs Last Year"
                     date: date
                   - id: widget_average_orders_tab
                     visualization: average_orders_breakdown
-                    title: Average Orders Breakdown
+                    title: Running Average of Orders by Category
                     date: date
                 columns: 8
                 rows: 21
@@ -135,7 +271,7 @@ sections:
         visualizations:
           - id: widget_completed_canceled_tab
             visualization: completed_vs_canceled_orders_trend
-            title: Completed vs. Canceled Orders Trend
+            title: Completed vs Canceled Orders
             date: date
             zoom_data: true
           - id: widget_orders_by_status_tab
@@ -145,9 +281,47 @@ sections:
             zoom_data: true
         columns: 8
         rows: 20
+  - title: Category Performance
+    description: Where net sales come from by product category, with a live snapshot of the headline numbers.
+    widgets:
+      - id: 7aff8b58-1b8e-4d6b-a9a5-914dfa721d8b
+        visualization: total_net_sales_by_product_category_bar
+        title: Net Sales by Product Category (Ranked)
+        columns: 7
+        rows: 24
+        date: date
+      - container: category_side_panel
+        columns: 5
+        rows: 24
+        layout_direction: column
+        enable_section_headers: false
+        sections:
+          - widgets:
+              - id: widget_sales_snapshot
+                content: |-
+                  ### 🎯 Goal tracker
+                  ---
+                  **Net sales** {metric/net_sales}
+
+                  **Goal** {metric/net_sales_goal}
+
+                  **Gross profit** {metric/gross_profit} · **margin** {metric/gross_profit_margin}
+
+                  **Orders** {metric/net_orders}
+
+                  ---
+                  *Move the goal with **Sales growth target (%)** in the filter bar.*
+                columns: 5
+                rows: 9
+              - id: widget_product_sales_vs_margin
+                visualization: product_sales_vs_margin_scatter
+                title: "Products: Net Sales vs Gross Margin"
+                columns: 5
+                rows: 15
+                date: date
 
 filters:
-  date_quarter:
+  0_dateFilter:
     type: date_filter
     granularity: QUARTER
     from: -1
@@ -168,3 +342,7 @@ filters:
     using: label/customer_city
     parents:
       - customer_country_filter
+
+permissions:
+  VIEW:
+    all: true

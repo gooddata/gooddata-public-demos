@@ -6,8 +6,8 @@
 type: metric
 id: arpu
 
-title: Average Revenue per User
-description: Average Revenue per User (ARPU) measures the average revenue generated per active customer, providing insights into customer value and business performance.
+title: Average Sales per Customer
+description: "Net sales divided by active customers (ARPU): how much an active customer spent in the period."
 
 maql: SELECT {metric/net_sales}/{metric/active_customers}
 format: |-

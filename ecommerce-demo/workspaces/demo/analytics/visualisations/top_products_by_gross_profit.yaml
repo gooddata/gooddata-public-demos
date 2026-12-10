@@ -9,7 +9,7 @@ type: bar_chart
 id: top_products_by_gross_profit
 
 title: Top Products by Gross Profit
-description: Displays the top 10 products ranked by gross profit to highlight the most financially impactful items in the catalog.
+description: The ten products with the highest gross profit.
 
 query:
   fields:

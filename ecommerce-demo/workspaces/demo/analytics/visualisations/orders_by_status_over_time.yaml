@@ -9,7 +9,7 @@ type: column_chart
 id: orders_by_status_over_time
 
 title: Orders by Status Over Time
-description: Displays the weekly volume of orders by status—Processed, In Cart, and Canceled—over time. It helps monitor order trends and assess how customer behavior shifts across different stages of the purchase process.
+description: "Weekly orders stacked by status: processed, in cart and canceled."
 
 query:
   fields:

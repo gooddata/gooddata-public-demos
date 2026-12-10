@@ -1,0 +1,17 @@
+# A parameter is a named, typed value that metrics reference instead of hardcoding a literal.
+# Changing the parameter's default changes every metric that references it, without editing their MAQL.
+# Read more about parameters:
+# https://www.gooddata.ai/docs/cloud/experimental-features/numeric-parameters/
+
+type: parameter
+id: sales-growth-target
+
+title: Sales growth target (%)
+description: Growth over the previous period that the Net Sales Goal aims for, in percent.
+
+definition:
+  type: NUMBER
+  defaultValue: 10
+  constraints:
+    min: 0
+    max: 100

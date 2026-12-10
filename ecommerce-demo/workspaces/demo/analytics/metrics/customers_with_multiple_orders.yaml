@@ -7,7 +7,7 @@ type: metric
 id: customers_with_multiple_orders
 
 title: Customers with Multiple Orders
-description: Count of distinct customers who have placed more than one order in the context period. Supports identification of repeat buyers, analysis of customers with multiple orders, and segmentation of repeat or loyal customers.
+description: Number of customers who placed more than one order in the period (repeat buyers).
 
 maql: |
   SELECT COUNT({label/customer_id})

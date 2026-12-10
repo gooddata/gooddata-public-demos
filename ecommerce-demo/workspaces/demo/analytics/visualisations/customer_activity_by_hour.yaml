@@ -9,7 +9,7 @@ type: column_chart
 id: customer_activity_by_hour
 
 title: Customer Activity by Hour
-description: Displays how customer activity is distributed across different hours of the day, helping identify peak engagement times and optimize operations or marketing efforts.
+description: "Active customers by hour of the day the order was placed: peak shopping hours."
 
 query:
   fields:

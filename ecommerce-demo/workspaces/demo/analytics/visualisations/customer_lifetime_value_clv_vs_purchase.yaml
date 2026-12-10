@@ -8,8 +8,8 @@
 type: scatter_chart
 id: customer_lifetime_value_clv_vs_purchase
 
-title: Customer Lifetime Value (CLV) vs. Purchase Frequency
-description: Compares Customer Lifetime Value (CLV) with Purchase Frequency. Each dot represents a customer group, helping identify loyal high-value customers and spot behavioral trends.
+title: Customer Lifetime Value vs Purchase Frequency
+description: "One dot per day: customer lifetime value against purchase frequency, to spot days with high-value, frequent buyers."
 
 query:
   fields:

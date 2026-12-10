@@ -9,7 +9,7 @@ type: column_chart
 id: customer_activity_over_time
 
 title: Customer Activity Over Time
-description: Shows daily counts of new vs. returning customers over time. It highlights customer acquisition and retention trends, helping evaluate the balance between attracting new users and maintaining loyalty among existing one
+description: Weekly active customers, orders and returned units side by side.
 
 query:
   fields:

@@ -63,3 +63,38 @@ if two objects of the same kind have the same `id`.
   [upload.http](./upload.http). A change in the YAML does not update them.
 - `workspaces/demo/ldm_v2.5.0.json` and `workspaces/demo/workspaceAnalytics_aio.json` are deprecated. Other GoodData
   deployments still read them. Do not use them for new work.
+- `organization/`, `workspaces/demo/knowledge/` and each workspace's `workspaceSettings.json` and
+  `workspaceDataFilterSettings.json` are for provisioning (see below). The UI build does not read them.
+
+# Multitenant demo: Ecommerce platform and three retailers
+
+On the Snowflake demo schema (`GOODDATA_DEMO_DATABASE.ECOMMERCE_DEMO_SCHEMA`): one parent workspace for the main
+company and one child workspace per retailer. The children have no objects of their own: they inherit everything from
+the parent and differ only by their workspace data filter (WDF) values, theme and name.
+
+| Folder in `workspaces/` | Workspace ID | Name | `WDF__CLIENT_ID` | `WDF__PRODUCT_CATEGORY` |
+|---|---|---|---|---|
+| `demo` (parent) | `demo` | Ecommerce platform | all | all |
+| `client_bigboxretailer` | `demo_ecommerce_merchant_bigboxretailer` | BigBox Retailer | `merchant__bigboxretailer` | Home Goods, Furniture, Computers & Accessories |
+| `client_clothing` | `demo_ecommerce_merchant_clothing` | Clothing Retailer | `merchant__clothing` | Clothing, Home Goods, Audio & Video Accessories |
+| `client_electronics` | `demo_ecommerce_merchant_electronics` | Electronics Retailer | `merchant__electronics` | Computers & Accessories, Audio & Video Accessories |
+
+| File or folder | What it is |
+|---|---|
+| `workspaces/demo/ldm.json` | Logical data model of the parent, with titles and descriptions. |
+| `workspaces/demo/workspaceAnalytics.json` | Analytics model of the parent: 47 metrics (incl. `spark_extremes_*` helpers that label the best/worst week on KPI sparklines), 102 visualizations, the 4 dashboards (1. Overview, 2. Sales, 3. Customers, 4. Products) with their parameter controls, filter groups, cross-filtering and section headers, 5 computed attributes (Customer Value Tier, Customer Loyalty Segment, Product Sales Tier, Product Rating Band, Order Size), 2 parameters (Sales growth target, Top N), attribute hierarchies, 14 AI memory items and the Ecommerce Business Report. Dashboards, metrics and visualizations are shared view-only with all workspace users. |
+| `workspaces/demo/analytics/` | The same parent as analytics as code (YAML), for the sample data in the UI (see above). YAML cannot hold the AI memory items, the report or some dashboard settings, so `workspaceAnalytics.json` has more. |
+| `workspaces/demo/knowledge/` | AI Knowledge documents of the parent: Analytics Guide and a generic Risk Analysis method, one concept per H2 section, 500–800 characters so each section is one chunk. |
+| `workspaces/*/workspaceSettings.json` | The active theme and color palette of each workspace. |
+| `organization/` | `themes.json` and `colorPalettes.json`: the Dark Lime theme for Ecommerce platform (`gdc_demo_theme_ecommerce_platform`) and one modern theme per retailer (`gdc_demo_theme_bigbox_retailer`, `gdc_demo_theme_clothing_retailer`, `gdc_demo_theme_electronics_retailer`): accent-shade top bar and sidebar, floating rounded cards, accent-tinted KPI tiles, Plus Jakarta Sans, industry photo report backgrounds; same layout, different accent. Each has a matching `gdc_demo_colorPalette_*` chart palette. The older `gdc_demo_theme_*` and `gdc_demo_colorPalette_*` entries are kept as they were. |
+
+## Provision the whole demo
+
+[`upload.http`](upload.http) creates the data source, the parent workspace with its data filters, LDM, analytics
+model and settings, and then the three retailer workspaces with their data filter values and settings. Two things are
+not in it and are provisioned separately:
+
+- the themes and color palettes from `organization/themes.json` and `colorPalettes.json`, which the workspace settings
+  refer to, so they must exist in the organization first;
+- the AI Knowledge documents from `workspaces/demo/knowledge/`, uploaded to the parent workspace with
+  `PUT /api/v1/ai/workspaces/{workspaceId}/knowledge/documents` (multipart, fields `file` and `title`).

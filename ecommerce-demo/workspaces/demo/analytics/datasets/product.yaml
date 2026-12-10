@@ -9,7 +9,7 @@ id: product
 table_path: ECOMMERCE_DEMO_SCHEMA/product
 
 title: Product
-description: Product
+description: "One row per product: name, brand, category, image and customer rating."
 tags:
   - Product
 
@@ -20,71 +20,94 @@ fields:
     type: attribute
     source_column: product_brand
     data_type: STRING
-    title: Product brand
-    description: Product brand
+    title: Product Brand
+    description: Brand of the product, for example Adidas, Apple, IKEA or Nike (39 brands).
     tags:
       - Product
+    is_nullable: true
+    null_value_join_replacement: _
   product_category:
     type: attribute
     source_column: product_category
     data_type: STRING
-    title: Product category
-    description: Product category
+    title: Product Category
+    description: "Product category: Audio & Video Accessories, Clothing, Computers & Accessories, Furniture or Home Goods."
     tags:
       - Product
+    is_nullable: true
+    null_value_join_replacement: _
   product_id:
     type: attribute
     source_column: product_id
     data_type: STRING
-    title: Product id
-    description: Product id
+    title: Product
+    description: Unique product. Displays as the product name; has an image label for product cards.
     tags:
       - Product
+    is_nullable: false
+    null_value_join_replacement: _
     labels:
       product_id_image_web:
         source_column: ls__product_id__product_id_image_web
         data_type: STRING
-        title: Product id image web
-        description: Product id image web
+        title: Product Image (Picture)
+        description: Product photo rendered as an image, for product cards and image tables.
         tags:
           - Product
         value_type: IMAGE
+        is_nullable: true
+        null_value_join_replacement: _
       product_name:
         source_column: ls__product_id__product_name
         data_type: STRING
-        title: Product name
-        description: Product name
+        title: Product Name
+        description: Name of the product.
         tags:
           - Product
+        is_nullable: true
+        null_value_join_replacement: _
   product_image:
     type: attribute
     source_column: product_image
     data_type: STRING
-    title: Product image
-    description: Product image
+    title: Product Image
+    description: Link to the product photo.
     tags:
       - Product
+    is_nullable: true
+    null_value_join_replacement: _
     labels:
       product_image_web:
         source_column: ls__product_image__product_image_web
         data_type: STRING
-        title: Product image web
-        description: Product image web
+        title: Product Image (Link)
+        description: Web address of the product photo.
         tags:
           - Product
+        is_nullable: true
+        null_value_join_replacement: _
   product_rating:
     type: attribute
     source_column: product_rating
     data_type: STRING
-    title: Product rating
-    description: Rating category or label for the product (dimension for filtering and grouping).
+    title: Product Rating
+    description: Customer rating of the product shown as stars, from * (1) to ***** (5). For grouping and filtering; use the Average Product Rating metric for averages.
     tags:
       - Product
+    is_nullable: true
+    null_value_join_replacement: _
   rating:
     type: fact
     source_column: rating
     data_type: NUMERIC
-    title: Rating
-    description: Rating
+    title: Rating (1–5)
+    description: Numeric customer rating of the product from 1 to 5. Average it for the product rating score.
     tags:
       - Product
+    is_nullable: true
+    null_value_join_replacement: "0"
+
+workspace_data_filters:
+  - filter_id: WDF__PRODUCT_CATEGORY
+    source_column: wdf__product_category
+    data_type: STRING

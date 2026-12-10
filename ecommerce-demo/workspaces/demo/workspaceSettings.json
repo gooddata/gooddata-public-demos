@@ -1,8 +1,8 @@
 {
-    "colorPalette": {
-      "colorPaletteId": "gdc_demo_colorPalette_lime"
-    },
-    "theme": {
-      "themeId": "gdc_demo_theme_lime"
-    }
+  "colorPalette": {
+    "colorPaletteId": "gdc_demo_colorPalette_ecommerce_platform"
+  },
+  "theme": {
+    "themeId": "gdc_demo_theme_ecommerce_platform"
   }
+}

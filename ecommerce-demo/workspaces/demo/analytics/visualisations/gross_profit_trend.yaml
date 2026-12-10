@@ -9,7 +9,7 @@ type: line_chart
 id: gross_profit_trend
 
 title: Gross Profit Trend
-description: Displays weekly gross profit values with a five-week forecast.
+description: Gross profit per week. Opens from the Gross Profit KPI.
 
 query:
   fields:

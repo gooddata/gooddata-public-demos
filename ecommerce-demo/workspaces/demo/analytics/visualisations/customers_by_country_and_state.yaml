@@ -8,8 +8,8 @@
 type: geo_chart
 id: customers_by_country_and_state
 
-title: Customers by Country and State
-description: Displays the distribution of active customers by country and state, allowing quick identification of key markets and regions with the highest customer concentration
+title: Customers by Location (Map)
+description: Map of customer cities sized by active customers, split by country.
 
 query:
   fields:
@@ -27,4 +27,6 @@ segment_by:
   - 358f10b4220f4b708a14843e333b24b8
 
 config:
+  legend_position: bottom
+  basemap: standard-dark
   group_nearby_points: false

@@ -6,9 +6,9 @@
 type: metric
 id: revenue_by_product
 
-title: Revenue by Product
-description: Net sales (revenue) attributed to each product when the result is sliced by product. Serves as the basis for ranking products by revenue, showing revenue by product, and for the top products metric.
+title: Net Sales by Product
+description: Net sales of each product; the basis for ranking products by revenue.
 
 maql: |
   SELECT SUM({metric/net_sales}) BY {label/product_id}
-format: "#,##0.00"
+format: "[>=1000000]$#,,.0 M;[>=1000]$#,.0 K;$#,##0"

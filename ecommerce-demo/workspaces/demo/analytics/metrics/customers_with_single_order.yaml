@@ -7,7 +7,7 @@ type: metric
 id: customers_with_single_order
 
 title: Customers with Single Order
-description: Count of distinct customers who have placed exactly one order in the context period. Supports identification of one-time buyers, analysis of customers with a single order, and segmentation of one-time customers for retention or follow-up.
+description: Number of customers who placed exactly one order in the period (one-time buyers).
 
 maql: |
   SELECT COUNT({label/customer_id})
@@ -15,4 +15,4 @@ maql: |
       SELECT COUNT({label/order_id})
       BY {label/customer_id}
   ) = 1
-format: "#,##0.00"
+format: "#,##0"

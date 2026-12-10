@@ -8,8 +8,8 @@
 type: combo_chart
 id: from_search_to_sale_active_customers_vs_orders
 
-title: "From Search to Sale: Active Customers vs. Orders Placed"
-description: Shows the relationship between active website customers and the number of successfully processed orders
+title: Active Customers vs Orders
+description: Weekly active customers (line) against orders placed (columns).
 
 query:
   fields:
@@ -42,6 +42,7 @@ config:
   data_points: false
   data_labels: false
   legend_position: top
+  xaxis_name_visible: false
   xaxis_rotation: "30"
   yaxis_primary_type: line
   yaxis_primary_rotation: "90"

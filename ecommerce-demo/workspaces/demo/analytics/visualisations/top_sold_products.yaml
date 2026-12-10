@@ -8,21 +8,21 @@
 type: bar_chart
 id: top_sold_products
 
-title: Top Sold Products
-description: highlights the top 10 best-selling products based on net order volume. It provides a clear comparison of which items are leading in sales performance, helping identify high-demand products.
+title: Top N Sold Products
+description: The Top N products by net orders; N is set with the Top N parameter on the filter bar.
 
 query:
   fields:
-    aff217f5be79438aa7053d7e15c7a3a7: metric/net_orders
+    aff217f5be79438aa7053d7e15c7a3a7: metric/net_orders_top_n
     f8b013634b8d4d56b68031bcd8ce7b63:
       title: Product name
       using: label/product_name
 
-  filter_by:
-    aff217f5be79438aa7053d7e15c7a3a7_filter:
-      type: ranking_filter
-      using: aff217f5be79438aa7053d7e15c7a3a7
-      top: 10
+  sort_by:
+    - type: metric_sort
+      direction: DESC
+      metrics:
+        - aff217f5be79438aa7053d7e15c7a3a7
 
 metrics:
   - aff217f5be79438aa7053d7e15c7a3a7
@@ -32,4 +32,5 @@ view_by:
 
 config:
   xaxis_name_visible: false
+  xaxis_labels: false
   yaxis_name_visible: false

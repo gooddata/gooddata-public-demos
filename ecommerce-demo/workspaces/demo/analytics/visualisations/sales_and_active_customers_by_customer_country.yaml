@@ -1,0 +1,31 @@
+# A visualization is a visual representation of a user's analytical view of the data.
+# You build visualizations from metrics, attributes, and optionally filters that are combined in a way to visualize a particular aspect of your data.
+# The visualizations are executed over and over as fresh data gets loaded.
+# Interpreting the content of a visualization is up to the user (the consumer of the visualization).
+# Read more about visualisations:
+# https://www.gooddata.com/developers/cloud-native/doc/cloud/create-visualizations/concepts/visualization/
+
+type: bar_chart
+id: sales_and_active_customers_by_customer_country_089ecfae
+
+title: Net Sales and Active Customers by Country
+description: "Net sales and active customers by customer country: how much each market buys and how many customers it has."
+
+query:
+  fields:
+    m_sales: metric/net_sales
+    m_customers: metric/active_customers
+    d_country: label/customer_country
+
+  sort_by:
+    - type: metric_sort
+      direction: DESC
+      metrics:
+        - m_sales
+
+metrics:
+  - m_sales
+  - m_customers
+
+view_by:
+  - d_country

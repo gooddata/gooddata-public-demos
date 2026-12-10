@@ -6,8 +6,8 @@
 type: metric
 id: net_sales
 
-title: Total Net Sales
-description: Calculates the total sales revenue after accounting for discounts and returns, providing a true measure of revenue generated from actual completed sales.
+title: Net Sales
+description: "Revenue that stays with the business: Total Sales of processed orders minus discounts and refunds for returns. The main revenue measure; use it whenever someone asks for revenue or sales."
 
 maql: |-
   SELECT {metric/total_sales} - IFNULL({metric/total_discounts}, 0) 

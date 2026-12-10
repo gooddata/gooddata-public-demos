@@ -7,7 +7,7 @@ type: metric
 id: total_sales
 
 title: Total Sales
-description: Measures total revenue from processed orders, providing insights into sales performance and potential profitability.
+description: Gross revenue of processed orders (unit price × quantity), before discounts and returns.
 
 maql: SELECT {metric/order_amount} WHERE {label/order_status} = "Processed"
 format: |-

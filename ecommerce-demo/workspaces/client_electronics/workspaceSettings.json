@@ -1,8 +1,8 @@
 {
   "colorPalette": {
-    "colorPaletteId": "gdc_demo_colorPalette_contrast"
+    "colorPaletteId": "gdc_demo_colorPalette_electronics_retailer"
   },
   "theme": {
-    "themeId": "gdc_demo_theme_green_dark"
+    "themeId": "gdc_demo_theme_electronics_retailer"
   }
 }

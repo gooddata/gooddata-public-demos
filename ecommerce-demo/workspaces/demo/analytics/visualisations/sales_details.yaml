@@ -9,7 +9,7 @@ type: table
 id: sales_details
 
 title: Sales Details
-description: Breaks down sales and profit metrics by country and product category for comparative analysis.
+description: Net sales, gross profit and gross margin by customer country and product category.
 
 query:
   fields:

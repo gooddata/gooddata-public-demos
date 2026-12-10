@@ -8,8 +8,8 @@
 type: bullet_chart
 id: net_sales_goal
 
-title: Net Sales Goal
-description: Monitors real-time achievement of net sales goals to support revenue planning and accountability.
+title: Net Sales vs Goal (Bullet)
+description: Net sales against the Net Sales Goal on one bar; the marker is the goal.
 
 query:
   fields:

@@ -5,11 +5,11 @@
 # Read more about visualisations:
 # https://www.gooddata.com/developers/cloud-native/doc/cloud/create-visualizations/concepts/visualization/
 
-type: column_chart
+type: bar_chart
 id: net_sales_share_by_top_5_city
 
-title: Net Sales Share by Top 5 City
-description: Breakdown of total net sales by customer location (top five cities).
+title: Top 5 Cities by Net Sales
+description: The five customer cities with the highest net sales.
 
 query:
   fields:
@@ -25,18 +25,21 @@ query:
       using: 06bf7f5066ce4fdf9bbc1b4bd3fe0b10
       top: 5
 
+  sort_by:
+    - type: metric_sort
+      direction: DESC
+      metrics:
+        - 06bf7f5066ce4fdf9bbc1b4bd3fe0b10
+
 metrics:
   - 06bf7f5066ce4fdf9bbc1b4bd3fe0b10
 
-segment_by:
+view_by:
   - d9b3216e82ec48dd9181437ffe90c0ae
 
 config:
+  legend_enabled: false
   data_labels: true
-  data_totals: false
-  legend_position: top
-  stack_measures_to_100: true
+  xaxis_visible: false
   yaxis_name_visible: false
-  yaxis_labels: false
   grid_enabled: false
-  disable_drill_down: true

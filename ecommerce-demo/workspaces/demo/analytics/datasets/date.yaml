@@ -7,30 +7,26 @@ type: date
 id: date
 
 title: Date
-description: |-
-  Date dimension. Granularity attribute definitions:
-  Day of Year = ordinal day in year, 1–366; Hour of Day = hour of day, 0–23;
-  Minute of Hour = minute within hour, 0–59; Week/Year = week number in year;
-  Day of Month = day of month, 1–31; Week of Year = week of year, 1–53.
+description: "Main date for all activity and the one to use by default: the order date for order lines, the return date for returns and the snapshot month for inventory. Dashboard date filters and trends use this date."
 tags:
   - Date
 
 granularities:
   - MINUTE
-  - HOUR
-  - DAY
-  - WEEK
-  - MONTH
-  - QUARTER
-  - YEAR
   - MINUTE_OF_HOUR
+  - HOUR
   - HOUR_OF_DAY
+  - DAY
   - DAY_OF_WEEK
   - DAY_OF_MONTH
   - DAY_OF_YEAR
+  - WEEK
   - WEEK_OF_YEAR
+  - MONTH
   - MONTH_OF_YEAR
+  - QUARTER
   - QUARTER_OF_YEAR
+  - YEAR
 
 title_base: ""
 title_pattern: "%titleBase - %granularityTitle"

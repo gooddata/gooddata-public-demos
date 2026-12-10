@@ -9,7 +9,7 @@ type: scatter_chart
 id: product_pricing_breakdown
 
 title: Product Pricing Breakdown
-description: Compares average unit cost vs. average unit price across products, segmented by clusters to identify pricing patterns.
+description: "One dot per product: unit cost against unit price, grouped into price clusters."
 
 query:
   fields:
@@ -36,4 +36,3 @@ config:
   clustering_enabled: true
   clustering_amount: 4
   clustering_threshold: 0.1
-  legend_enabled: false

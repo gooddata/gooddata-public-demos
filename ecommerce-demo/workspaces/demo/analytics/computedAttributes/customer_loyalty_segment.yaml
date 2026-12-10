@@ -1,0 +1,20 @@
+# A computed attribute turns numbers into named groups, for example "Small", "Medium", "Large".
+# Write the break points in MAQL - the first matching branch wins - and use it like any attribute.
+# Read more about MAQL:
+# https://www.gooddata.com/developers/cloud-native/doc/cloud/create-metrics/maql/
+
+type: computed_attribute
+id: customer_loyalty_segment
+
+title: Customer Loyalty Segment
+description: "Customers bucketed by Net Orders (completed orders): Frequent (40+), Regular (15–39), Occasional (under 15). Lifetime: ignores dashboard filters, so the segment doesn't change with the selected period."
+tags:
+  - Computed attributes
+
+maql: |-
+  SELECT CASE
+    WHEN (SELECT {metric/net_orders} WITHOUT PARENT FILTER) >= 40 THEN "Frequent"
+    WHEN (SELECT {metric/net_orders} WITHOUT PARENT FILTER) >= 15 THEN "Regular"
+    ELSE "Occasional"
+  END BY {attribute/customer_id}
+metric_type: UNSPECIFIED

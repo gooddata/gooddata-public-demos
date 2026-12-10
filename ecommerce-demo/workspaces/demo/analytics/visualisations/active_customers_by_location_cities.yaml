@@ -8,8 +8,8 @@
 type: geo_chart
 id: active_customers_by_location_cities
 
-title: Active Customers by Location
-description: Map visualization of active customers and order count by city, with color coding by country. Enables geographic analysis of where customers are concentrated, identification of key cities and regions by customer and order volume, and a spatial view of customer and order distribution.
+title: Active Customers by City (Map)
+description: "Map of customer cities: point size shows active customers, colour shows orders, split by country."
 
 query:
   fields:
@@ -27,3 +27,7 @@ view_by:
 
 segment_by:
   - 584ca23215324f5ea478b84262c5a307
+
+config:
+  basemap: standard-dark
+  group_nearby_points: false

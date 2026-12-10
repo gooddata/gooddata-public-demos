@@ -8,8 +8,8 @@
 type: area_chart
 id: sales_performance_by_product_category_over_time
 
-title: Sales Performance by Product Category Over Time
-description: Visualizes how net sales fluctuate across different product categories over time, helping uncover seasonal patterns, peak-selling periods, and category-specific trends.
+title: Net Sales by Category Over Time
+description: "Weekly net sales stacked by product category: seasonality and which categories drive the total."
 
 query:
   fields:
@@ -34,7 +34,8 @@ segment_by:
   - 4aec3042fbc2497ca400a0b3ab1f8a0b
 
 config:
-  chart_fill:
-    type: outline
+  chart_fill: {}
   legend_position: top
+  xaxis_name_visible: false
   xaxis_rotation: "45"
+  yaxis_name_visible: false

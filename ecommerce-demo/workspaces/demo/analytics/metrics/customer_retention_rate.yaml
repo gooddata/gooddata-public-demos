@@ -6,8 +6,8 @@
 type: metric
 id: customer_retention_rate
 
-title: Customer Retention Rate
-description: Measures the percentage of customers who continue purchasing from a business over a specific period, indicating loyalty and satisfaction.
+title: Repeat Customer Rate
+description: "Share of active customers who placed more than one order: Customers with Multiple Orders divided by Active Customers."
 
-maql: select({metric/return_customers}/{metric/active_customers})
+maql: SELECT {metric/customers_with_multiple_orders} / {metric/active_customers}
 format: "#,##0.00%"

@@ -8,8 +8,8 @@
 type: column_chart
 id: total_sales_over_time
 
-title: Total Sales Over Time
-description: Tracks monthly trends in Gross Profit, COGS, Discounts, and Returns to show how each component contributes to total sales.
+title: Sales Components Over Time
+description: "Monthly gross profit, COGS, discounts and returns: how total sales split into profit and costs over time."
 
 query:
   fields:

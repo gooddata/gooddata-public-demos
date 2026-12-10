@@ -1,8 +1,8 @@
 {
   "colorPalette": {
-    "colorPaletteId": "gdc_demo_colorPalette_fresh"
+    "colorPaletteId": "gdc_demo_colorPalette_bigbox_retailer"
   },
   "theme": {
-    "themeId": "gdc_demo_theme_indigo_dark"
+    "themeId": "gdc_demo_theme_bigbox_retailer"
   }
 }

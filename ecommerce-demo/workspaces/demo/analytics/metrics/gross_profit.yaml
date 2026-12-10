@@ -7,7 +7,7 @@ type: metric
 id: gross_profit
 
 title: Gross Profit
-description: Measures profitability by calculating the difference between net sales and cost of goods sold, indicating financial health.
+description: "Net Sales minus COGS: what is left after paying for the goods sold."
 
 maql: SELECT {metric/net_sales} - {metric/cogs}
 format: |-

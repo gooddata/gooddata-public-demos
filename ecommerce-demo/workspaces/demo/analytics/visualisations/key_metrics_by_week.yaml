@@ -1,0 +1,61 @@
+# A visualization is a visual representation of a user's analytical view of the data.
+# You build visualizations from metrics, attributes, and optionally filters that are combined in a way to visualize a particular aspect of your data.
+# The visualizations are executed over and over as fresh data gets loaded.
+# Interpreting the content of a visualization is up to the user (the consumer of the visualization).
+# Read more about visualisations:
+# https://www.gooddata.com/developers/cloud-native/doc/cloud/create-visualizations/concepts/visualization/
+
+type: table
+id: key_metrics_by_week
+
+title: Key Metrics by Week
+description: Net sales, orders, customers, profit, order value, margin, units and sales per customer for each week of the selected period, with the period total.
+
+query:
+  fields:
+    m_net_sales: metric/net_sales
+    m_net_orders: metric/net_orders
+    m_active_customers: metric/active_customers
+    m_gross_profit: metric/gross_profit
+    m_average_order_value: metric/average_order_value
+    m_gross_margin: metric/gross_profit_margin
+    m_units_sold: metric/products_sold
+    m_average_sales_per_customer: metric/arpu
+    a_week:
+      title: Week
+      using: label/date.week
+
+  sort_by:
+    - type: attribute_sort
+      by: a_week
+      direction: ASC
+
+metrics:
+  - m_net_sales
+  - m_net_orders
+  - m_active_customers
+  - m_gross_profit
+  - m_average_order_value
+  - m_gross_margin
+  - m_units_sold
+  - m_average_sales_per_customer
+
+view_by:
+  - field: a_week
+    totals:
+      - type: NAT
+        using: m_net_sales
+      - type: NAT
+        using: m_net_orders
+      - type: NAT
+        using: m_active_customers
+      - type: NAT
+        using: m_gross_profit
+      - type: NAT
+        using: m_average_order_value
+      - type: NAT
+        using: m_gross_margin
+      - type: NAT
+        using: m_units_sold
+      - type: NAT
+        using: m_average_sales_per_customer

@@ -1,0 +1,29 @@
+type: scatter_chart
+id: product_sales_vs_margin_scatter
+
+title: "Products: Net Sales vs Gross Margin"
+description: "One dot per product (margin axis capped at -100%…100%; a few outliers sit outside): net sales against gross margin, coloured by product category. Top right = sells well and earns well; bottom right = volume drivers with thin margins."
+
+query:
+  fields:
+    m1: metric/net_sales
+    m2: metric/gross_profit_margin
+    a1: label/product_name
+    a2: label/product_category
+
+metrics:
+  - m1
+  - m2
+
+view_by:
+  - a1
+
+segment_by:
+  - a2
+
+config:
+  legend_position: bottom
+  xaxis_min: 0
+  yaxis_min: -1
+  yaxis_max: 1
+  data_labels: false

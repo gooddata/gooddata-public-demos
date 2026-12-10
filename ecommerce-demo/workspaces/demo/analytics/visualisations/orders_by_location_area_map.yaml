@@ -8,8 +8,8 @@
 type: geo_area_chart
 id: orders_by_location_area_map
 
-title: Orders by Location (Area map)
-description: Displays the distribution of orders by state, allowing quick identification of key markets and regions with the highest order volume.
+title: Orders by State (Map)
+description: Area map of North America shaded by the number of orders per state or province.
 
 query:
   fields:
@@ -23,4 +23,5 @@ view_by:
   - 76484c0466bd4f60926e6914afedce66
 
 config:
+  basemap: standard-dark
   viewport: continent_na

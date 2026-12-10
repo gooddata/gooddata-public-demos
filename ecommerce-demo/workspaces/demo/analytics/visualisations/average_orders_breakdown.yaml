@@ -8,7 +8,8 @@
 type: line_chart
 id: average_orders_breakdown
 
-title: Average Orders Breakdown
+title: Running Average of Orders by Category
+description: Running average of weekly orders, split by product category.
 
 query:
   fields:

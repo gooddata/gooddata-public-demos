@@ -6,32 +6,27 @@
 type: date
 id: return_date
 
-title: Return date
-description: |-
-  Return date dimension. Granularity attribute definitions:
-  Inventory month dimension. Granularity attribute definitions:
-  Day of Year = ordinal day in year, 1–366; Hour of Day  = hour of day, 0–23;
-  Minute of Hour = minute within hour, 0–59; Week/Year = week number in year;
-  Day of Month = day of month, 1–31; Week of Year  = week of year, 1–53.
+title: Return Date
+description: Date the return was requested, on returns only. Prefer Date unless a question is specifically about when products were returned.
 tags:
   - Return date
 
 granularities:
   - MINUTE
-  - HOUR
-  - DAY
-  - WEEK
-  - MONTH
-  - QUARTER
-  - YEAR
   - MINUTE_OF_HOUR
+  - HOUR
   - HOUR_OF_DAY
+  - DAY
   - DAY_OF_WEEK
   - DAY_OF_MONTH
   - DAY_OF_YEAR
+  - WEEK
   - WEEK_OF_YEAR
+  - MONTH
   - MONTH_OF_YEAR
+  - QUARTER
   - QUARTER_OF_YEAR
+  - YEAR
 
 title_base: ""
 title_pattern: "%titleBase - %granularityTitle"

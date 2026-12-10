@@ -1,0 +1,16 @@
+# A metric is a computational expression of numerical data (facts or other metrics).
+# Use MAQL to create reusable multidimensional queries that combine multiple facts and attributes.
+# Read more about MAQL:
+# https://www.gooddata.com/developers/cloud-native/doc/cloud/create-metrics/maql/
+
+type: metric
+id: return_rate_units
+
+title: Return Rate (Units)
+description: Units returned divided by units sold on processed orders.
+tags:
+  - kpi
+  - returns
+
+maql: SELECT IFNULL(SUM({fact/return_unit_quantity}) / (SELECT SUM({fact/order_unit_quantity}) WHERE {label/order_status} = "Processed"), 0)
+format: 0.0%

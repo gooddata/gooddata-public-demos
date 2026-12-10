@@ -8,8 +8,8 @@ id: monthlyinventory
 
 table_path: ECOMMERCE_DEMO_SCHEMA/monthlyinventory
 
-title: Monthly inventory
-description: Monthly inventory snapshot by product, tracking quantity at beginning of month (BOM) and end of month (EOM) for stock and turnover analysis.
+title: Monthly Inventory
+description: "Monthly stock snapshot per product: quantity at the beginning (BOM) and end (EOM) of the month, for stock level and inventory turnover analysis."
 tags:
   - Monthly inventory
 
@@ -20,40 +20,45 @@ fields:
     type: attribute
     source_column: monthly_inventory_id
     data_type: STRING
-    title: Monthly inventory id
-    description: Monthly inventory id
+    title: Inventory Snapshot
+    description: Unique monthly inventory record (one product in one month).
     tags:
       - Monthly inventory
+    is_nullable: false
+    null_value_join_replacement: _
   monthly_quantity_bom:
     type: fact
     source_column: monthly_quantity_bom
     data_type: NUMERIC
-    title: Monthly quantity bom
-    description: Monthly quantity bom
+    title: Stock at Beginning of Month
+    description: Units of the product in stock on the first day of the month (BOM).
     tags:
       - Monthly inventory
+    is_nullable: true
+    null_value_join_replacement: "0"
   monthly_quantity_eom:
     type: fact
     source_column: monthly_quantity_eom
     data_type: NUMERIC
-    title: Monthly quantity eom
-    description: Monthly quantity eom
+    title: Stock at End of Month
+    description: Units of the product in stock on the last day of the month (EOM).
     tags:
       - Monthly inventory
+    is_nullable: true
+    null_value_join_replacement: "0"
 
 references:
   - dataset: date
     sources:
       - source_column: date
-        data_type: TIMESTAMP
+        data_type: TIMESTAMP_TZ
         target: date
+        is_nullable: true
+        null_value_join_replacement: 2010-01-01 00:00:00
   - dataset: inventory_month
     sources:
       - source_column: inventory_month
         data_type: DATE
         target: inventory_month
-  - dataset: product
-    sources:
-      - source_column: product__product_id
-        data_type: STRING
-        target: product_id
+        is_nullable: true
+        null_value_join_replacement: 2010-01-01

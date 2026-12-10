@@ -1,0 +1,33 @@
+# A visualization is a visual representation of a user's analytical view of the data.
+# You build visualizations from metrics, attributes, and optionally filters that are combined in a way to visualize a particular aspect of your data.
+# The visualizations are executed over and over as fresh data gets loaded.
+# Interpreting the content of a visualization is up to the user (the consumer of the visualization).
+# Read more about visualisations:
+# https://www.gooddata.com/developers/cloud-native/doc/cloud/create-visualizations/concepts/visualization/
+
+type: line_chart
+id: daily_profile_arpu
+
+title: "Average Sales per Customer: Daily Profile for the Week"
+description: Average Sales per Customer for each weekday, Monday to Sunday. Opens from a week on the Average Sales per Customer trend on the dashboards.
+
+query:
+  fields:
+    m1: metric/arpu
+    a1:
+      title: Weekday
+      using: label/date.dayOfWeek
+
+metrics:
+  - m1
+
+view_by:
+  - a1
+
+config:
+  legend_enabled: false
+  data_labels: true
+  xaxis_name_visible: false
+  yaxis_name_visible: false
+  colors:
+    m1: 1

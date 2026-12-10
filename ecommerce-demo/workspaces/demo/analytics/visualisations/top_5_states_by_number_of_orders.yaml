@@ -8,14 +8,13 @@
 type: column_chart
 id: top_5_states_by_number_of_orders
 
-title: Top 5 States by Number of Orders
-description: Column chart of the top 5 states ranked by order count, with cities as segments within each state. Supports identification of top states by orders, which states have the most orders, and order volume comparison by state and city.
+title: Top 5 States by Orders
+description: The five states or provinces with the most orders.
 
 query:
   fields:
     98a708e621154c42904f6ab93d2d0dc5: metric/number_of_orders
     f039f95866b843c58eae59a486aee43a: label/customer_state
-    e374a2ffae42463c9d971c666062c816: label/customer_city
 
   filter_by:
     98a708e621154c42904f6ab93d2d0dc5_filter:
@@ -35,8 +34,8 @@ metrics:
 view_by:
   - f039f95866b843c58eae59a486aee43a
 
-segment_by:
-  - e374a2ffae42463c9d971c666062c816
-
 config:
-  legend_position: top
+  legend_enabled: false
+  data_labels: true
+  xaxis_name_visible: false
+  grid_enabled: false

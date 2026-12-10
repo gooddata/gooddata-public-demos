@@ -9,7 +9,7 @@ type: combo_chart
 id: revenue_trend_over_time
 
 title: Revenue Trend Over Time
-description: Tracks the daily trend of total net sales (columns) alongside net orders (line) for the entire market, providing insights into revenue patterns and fluctuations in customer purchasing activity over time.
+description: "Weekly net sales (columns) and net orders (line): how revenue and order volume move together."
 
 query:
   fields:
@@ -19,7 +19,7 @@ query:
     455307b5590a49b28fafa89999446b15: metric/net_orders
     f37382df24334dd5ae7756dbd9cc9137:
       title: Date
-      using: label/date.day
+      using: label/date.week
 
   filter_by:
     customer_country_filter:

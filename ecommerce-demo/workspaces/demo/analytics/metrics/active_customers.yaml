@@ -7,7 +7,7 @@ type: metric
 id: active_customers
 
 title: Active Customers
-description: Measures the total number of unique customers with orders, providing insights into active engagement and business performance.
+description: Number of distinct customers with at least one order line in the period.
 
 maql: SELECT (COUNT({label/customer_id},{label/order_line_id}))
 format: "#,##0"

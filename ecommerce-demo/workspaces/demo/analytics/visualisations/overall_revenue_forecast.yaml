@@ -8,13 +8,13 @@
 type: line_chart
 id: overall_revenue_forecast
 
-title: Overall Revenue Forecast
-description: Line chart of daily net sales over time with a 7-day forecast extension. Shows historical net sales trend and projected values for the next week. Supports revenue forecasting, net sales trend and projection analysis, and short-term sales projection for planning.
+title: Net Sales Forecast
+description: Weekly net sales with a 4-week forecast and its confidence band.
 
 query:
   fields:
     0282c89727d946a5894408ff0ec5d08a: metric/net_sales
-    201cb9fad4504784abd75c9e60198a3f: label/date.day
+    201cb9fad4504784abd75c9e60198a3f: label/date.week
 
 metrics:
   - 0282c89727d946a5894408ff0ec5d08a
@@ -23,6 +23,8 @@ view_by:
   - 201cb9fad4504784abd75c9e60198a3f
 
 config:
+  xaxis_name_visible: false
+  yaxis_name_visible: false
   forecast_enabled: true
-  forecast_confidence: 0.7
-  forecast_period: 7
+  forecast_confidence: 0.8
+  forecast_period: 4

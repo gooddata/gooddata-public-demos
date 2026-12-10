@@ -8,8 +8,8 @@
 type: table
 id: product_performance_by_orders_and_returns
 
-title: Product Performance by Orders & Returns
-description: Ranks products by orders with ratings and return impact.
+title: Product Performance by Orders and Returns
+description: Products ranked by net sales with their rating, orders and returns.
 
 query:
   fields:

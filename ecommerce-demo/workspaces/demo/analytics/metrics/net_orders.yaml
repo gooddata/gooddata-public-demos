@@ -7,7 +7,7 @@ type: metric
 id: net_orders
 
 title: Net Orders
-description: Measures total processed orders, offering key insights into sales performance and customer engagement trends.
+description: Number of processed (paid and fulfilled) orders. The standard order count on dashboards.
 
 maql: SELECT {metric/number_of_orders} WHERE {label/order_status} = "Processed"
 format: "#,##0"

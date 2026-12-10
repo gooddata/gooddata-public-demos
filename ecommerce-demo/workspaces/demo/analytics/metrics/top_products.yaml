@@ -6,8 +6,8 @@
 type: metric
 id: top_products
 
-title: Top Products
-description: Ranks products by net sales (revenue) when sliced by product. Higher rank corresponds to higher revenue. Supports identification of top products by sales, best-selling products by revenue, and revenue-based product ranking.
+title: Product Revenue Rank
+description: "Rank of the product by net sales: 1 is the best-selling product by revenue."
 
 maql: "Select rank({metric/revenue_by_product}) DESC "
-format: "#,##0.00"
+format: "#,##0"

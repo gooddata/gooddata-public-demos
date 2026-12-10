@@ -1,0 +1,20 @@
+# A computed attribute turns numbers into named groups, for example "Small", "Medium", "Large".
+# Write the break points in MAQL - the first matching branch wins - and use it like any attribute.
+# Read more about MAQL:
+# https://www.gooddata.com/developers/cloud-native/doc/cloud/create-metrics/maql/
+
+type: computed_attribute
+id: product_rating_band
+
+title: Product Rating Band
+description: "Products bucketed by average Product Rating: Top Rated (4.0+), Average (2.5–4.0), Low Rated (under 2.5)."
+tags:
+  - Computed attributes
+
+maql: |-
+  SELECT CASE
+    WHEN {metric/product_rating} >= 4 THEN "Top Rated"
+    WHEN {metric/product_rating} >= 2.5 THEN "Average"
+    ELSE "Low Rated"
+  END BY {attribute/product_id}
+metric_type: UNSPECIFIED

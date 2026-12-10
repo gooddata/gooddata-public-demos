@@ -8,8 +8,8 @@
 type: donut_chart
 id: customers_breakdown
 
-title: Customers Breakdown
-description: Shows counts of new vs. returning customers by picked period.
+title: One-Time vs Repeat Customers
+description: Customers with a single order against customers with multiple orders in the period.
 
 query:
   fields:

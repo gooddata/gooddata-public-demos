@@ -1,0 +1,21 @@
+# A computed attribute turns numbers into named groups, for example "Small", "Medium", "Large".
+# Write the break points in MAQL - the first matching branch wins - and use it like any attribute.
+# Read more about MAQL:
+# https://www.gooddata.com/developers/cloud-native/doc/cloud/create-metrics/maql/
+
+type: computed_attribute
+id: customer_value_tier
+
+title: Customer Value Tier
+description: "Customers bucketed by their Net Sales: VIP (600K+, top ~10%), High (320K–600K), Mid (160K–320K), Low (under 160K). Lifetime value: ignores dashboard filters, so a customer keeps their tier whatever period you look at. Recomputed with every data load."
+tags:
+  - Computed attributes
+
+maql: |-
+  SELECT CASE
+    WHEN (SELECT {metric/net_sales} WITHOUT PARENT FILTER) >= 600000 THEN "VIP"
+    WHEN (SELECT {metric/net_sales} WITHOUT PARENT FILTER) >= 320000 THEN "High"
+    WHEN (SELECT {metric/net_sales} WITHOUT PARENT FILTER) >= 160000 THEN "Mid"
+    ELSE "Low"
+  END BY {attribute/customer_id}
+metric_type: UNSPECIFIED

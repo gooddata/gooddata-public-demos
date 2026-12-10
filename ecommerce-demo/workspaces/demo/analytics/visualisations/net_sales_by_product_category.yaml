@@ -9,7 +9,7 @@ type: pie_chart
 id: net_sales_by_product_category
 
 title: Net Sales by Product Category
-description: Breaks down net sales by category as a percentage of total sales.
+description: Share of net sales by product category.
 
 query:
   fields:
