@@ -43,6 +43,9 @@ sections:
                 columns: 3
                 rows: 8
                 date: date
+                interactions:
+                  - click_on: 759c22e84d114c55aa40707b16d79d1d
+                    open_visualization: total_sales_over_time
               - id: kpi_sales_0_trend
                 visualization: spark_net_sales
                 title: false
@@ -50,6 +53,22 @@ sections:
                 columns: 3
                 rows: 5
                 date: date
+                interactions:
+                  - click_on: m1
+                    open_visualization: sales_metrics_by_day
+                  - click_on: m2
+                    open_visualization: sales_metrics_by_day
+                  - click_on: m1
+                    open_visualization: daily_profile_net_sales
+                  - click_on: m2
+                    open_visualization: daily_profile_net_sales
+                ignored_drill_downs:
+                  - template: default
+                    on: attribute/date.week
+                  - hierarchy: 72a9b29c-d982-4a9d-b226-ebcd060801dc
+                    on: attribute/date.week
+                  - hierarchy: c26bc638-4c0e-4729-90ee-142530f882d1
+                    on: attribute/date.week
       - container: kpi_sales_1
         columns: 3
         layout_direction: column
@@ -58,14 +77,14 @@ sections:
           - widgets:
               - id: kpi_sales_1_value
                 visualization: orders_processed_headline
-                title: Orders Paid
+                title: Net Orders
                 description: false
                 columns: 3
                 rows: 8
                 date: date
                 interactions:
                   - click_on: eb334cab51954b9f83184eead11308bc
-                    open_visualization: sales_details
+                    open_visualization: order_status_breakdown
               - id: kpi_sales_1_trend
                 visualization: spark_net_orders
                 title: false
@@ -73,6 +92,22 @@ sections:
                 columns: 3
                 rows: 5
                 date: date
+                interactions:
+                  - click_on: m1
+                    open_visualization: sales_metrics_by_day
+                  - click_on: m2
+                    open_visualization: sales_metrics_by_day
+                  - click_on: m1
+                    open_visualization: daily_profile_net_orders
+                  - click_on: m2
+                    open_visualization: daily_profile_net_orders
+                ignored_drill_downs:
+                  - template: default
+                    on: attribute/date.week
+                  - hierarchy: 72a9b29c-d982-4a9d-b226-ebcd060801dc
+                    on: attribute/date.week
+                  - hierarchy: c26bc638-4c0e-4729-90ee-142530f882d1
+                    on: attribute/date.week
       - container: kpi_sales_2
         columns: 3
         layout_direction: column
@@ -86,6 +121,9 @@ sections:
                 columns: 3
                 rows: 8
                 date: date
+                interactions:
+                  - click_on: 759c22e84d114c55aa40707b16d79d1d
+                    open_visualization: order_volume_over_time
               - id: kpi_sales_2_trend
                 visualization: spark_average_order_value
                 title: false
@@ -93,6 +131,22 @@ sections:
                 columns: 3
                 rows: 5
                 date: date
+                interactions:
+                  - click_on: m1
+                    open_visualization: sales_metrics_by_day
+                  - click_on: m2
+                    open_visualization: sales_metrics_by_day
+                  - click_on: m1
+                    open_visualization: daily_profile_average_order_value
+                  - click_on: m2
+                    open_visualization: daily_profile_average_order_value
+                ignored_drill_downs:
+                  - template: default
+                    on: attribute/date.week
+                  - hierarchy: 72a9b29c-d982-4a9d-b226-ebcd060801dc
+                    on: attribute/date.week
+                  - hierarchy: c26bc638-4c0e-4729-90ee-142530f882d1
+                    on: attribute/date.week
       - container: kpi_sales_3
         columns: 3
         layout_direction: column
@@ -106,6 +160,9 @@ sections:
                 columns: 3
                 rows: 8
                 date: date
+                interactions:
+                  - click_on: 759c22e84d114c55aa40707b16d79d1d
+                    open_visualization: sales_details
               - id: kpi_sales_3_trend
                 visualization: spark_gross_profit_margin
                 title: false
@@ -113,6 +170,22 @@ sections:
                 columns: 3
                 rows: 5
                 date: date
+                interactions:
+                  - click_on: m1
+                    open_visualization: sales_metrics_by_day
+                  - click_on: m2
+                    open_visualization: sales_metrics_by_day
+                  - click_on: m1
+                    open_visualization: daily_profile_gross_profit_margin
+                  - click_on: m2
+                    open_visualization: daily_profile_gross_profit_margin
+                ignored_drill_downs:
+                  - template: default
+                    on: attribute/date.week
+                  - hierarchy: 72a9b29c-d982-4a9d-b226-ebcd060801dc
+                    on: attribute/date.week
+                  - hierarchy: c26bc638-4c0e-4729-90ee-142530f882d1
+                    on: attribute/date.week
   - title: Sales Breakdown
     description: Analyze sales performance in detail with a breakdown of revenue, costs, discounts, and returns. Track progress against sales goals and compare current net sales with last year to uncover growth patterns.
     widgets:
@@ -125,7 +198,7 @@ sections:
           - widgets:
               - id: widget_sales_goal
                 visualization: net_sales_goal
-                title: Sales Goal
+                title: Net Sales vs Goal (Bullet)
                 columns: 4
                 rows: 15
                 date: date

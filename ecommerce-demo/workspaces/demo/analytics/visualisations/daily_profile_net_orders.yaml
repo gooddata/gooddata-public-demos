@@ -9,7 +9,7 @@ type: line_chart
 id: daily_profile_net_orders
 
 title: "Net Orders: Daily Profile for the Week"
-description: Net Orders for each weekday, Monday to Sunday. Opens from a week on the Net Orders trend on the Overview dashboard.
+description: Net Orders for each weekday, Monday to Sunday. Opens from a week on the Net Orders trend on the dashboards.
 
 query:
   fields:

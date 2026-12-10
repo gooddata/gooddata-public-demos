@@ -1,0 +1,61 @@
+# A visualization is a visual representation of a user's analytical view of the data.
+# You build visualizations from metrics, attributes, and optionally filters that are combined in a way to visualize a particular aspect of your data.
+# The visualizations are executed over and over as fresh data gets loaded.
+# Interpreting the content of a visualization is up to the user (the consumer of the visualization).
+# Read more about visualisations:
+# https://www.gooddata.com/developers/cloud-native/doc/cloud/create-visualizations/concepts/visualization/
+
+type: table
+id: customer_metrics_by_day
+
+title: Customer Metrics by Day
+description: Net Sales, Net Orders, Active Customers, Customers with Multiple Orders, Repeat Customer Rate, Average Sales per Customer, Orders per Customer for each day with the weekday and the total. Opens from a week on the KPI trends of the Customers dashboard and shows the days of that week. Customers with Multiple Orders and Repeat Customer Rate count repeat orders within the period, so they are empty for single days and shown in the total row.
+
+query:
+  fields:
+    m_net_sales: metric/net_sales
+    m_net_orders: metric/net_orders
+    m_active_customers: metric/active_customers
+    m_customers_with_multiple_orders: metric/customers_with_multiple_orders
+    m_customer_retention_rate: metric/customer_retention_rate
+    m_arpu: metric/arpu
+    m_orders_per_customer: metric/orders_per_customer
+    a_day:
+      title: Day
+      using: label/date.day
+    a_weekday:
+      title: Weekday
+      using: label/date.dayOfWeek
+
+  sort_by:
+    - type: attribute_sort
+      by: a_day
+      direction: ASC
+
+metrics:
+  - m_net_sales
+  - m_net_orders
+  - m_active_customers
+  - m_customers_with_multiple_orders
+  - m_customer_retention_rate
+  - m_arpu
+  - m_orders_per_customer
+
+view_by:
+  - field: a_day
+    totals:
+      - type: NAT
+        using: m_net_sales
+      - type: NAT
+        using: m_net_orders
+      - type: NAT
+        using: m_active_customers
+      - type: NAT
+        using: m_customers_with_multiple_orders
+      - type: NAT
+        using: m_customer_retention_rate
+      - type: NAT
+        using: m_arpu
+      - type: NAT
+        using: m_orders_per_customer
+  - a_weekday

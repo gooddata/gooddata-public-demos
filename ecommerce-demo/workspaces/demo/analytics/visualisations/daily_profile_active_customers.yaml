@@ -9,7 +9,7 @@ type: line_chart
 id: daily_profile_active_customers
 
 title: "Active Customers: Daily Profile for the Week"
-description: Active Customers for each weekday, Monday to Sunday. Opens from a week on the Active Customers trend on the Overview dashboard.
+description: Active Customers for each weekday, Monday to Sunday. Opens from a week on the Active Customers trend on the dashboards.
 
 query:
   fields:

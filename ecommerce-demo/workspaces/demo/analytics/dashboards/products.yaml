@@ -43,6 +43,9 @@ sections:
                 columns: 3
                 rows: 8
                 date: date
+                interactions:
+                  - click_on: 759c22e84d114c55aa40707b16d79d1d
+                    open_visualization: product_pricing_breakdown
               - id: kpi_products_0_trend
                 visualization: spark_average_product_price
                 title: false
@@ -50,6 +53,22 @@ sections:
                 columns: 3
                 rows: 5
                 date: date
+                interactions:
+                  - click_on: m1
+                    open_visualization: product_metrics_by_day
+                  - click_on: m2
+                    open_visualization: product_metrics_by_day
+                  - click_on: m1
+                    open_visualization: daily_profile_average_product_price
+                  - click_on: m2
+                    open_visualization: daily_profile_average_product_price
+                ignored_drill_downs:
+                  - template: default
+                    on: attribute/date.week
+                  - hierarchy: 72a9b29c-d982-4a9d-b226-ebcd060801dc
+                    on: attribute/date.week
+                  - hierarchy: c26bc638-4c0e-4729-90ee-142530f882d1
+                    on: attribute/date.week
       - container: kpi_products_1
         columns: 3
         layout_direction: column
@@ -73,6 +92,22 @@ sections:
                 columns: 3
                 rows: 5
                 date: date
+                interactions:
+                  - click_on: m1
+                    open_visualization: product_metrics_by_day
+                  - click_on: m2
+                    open_visualization: product_metrics_by_day
+                  - click_on: m1
+                    open_visualization: daily_profile_net_orders
+                  - click_on: m2
+                    open_visualization: daily_profile_net_orders
+                ignored_drill_downs:
+                  - template: default
+                    on: attribute/date.week
+                  - hierarchy: 72a9b29c-d982-4a9d-b226-ebcd060801dc
+                    on: attribute/date.week
+                  - hierarchy: c26bc638-4c0e-4729-90ee-142530f882d1
+                    on: attribute/date.week
       - container: kpi_products_2
         columns: 3
         layout_direction: column
@@ -88,7 +123,7 @@ sections:
                 date: date
                 interactions:
                   - click_on: e406fb1d6f5c472687b65b28eac4a4cb
-                    open_visualization: gross_profit_trend
+                    open_visualization: gross_profit_by_product_category
               - id: kpi_products_2_trend
                 visualization: spark_gross_profit
                 title: false
@@ -96,6 +131,22 @@ sections:
                 columns: 3
                 rows: 5
                 date: date
+                interactions:
+                  - click_on: m1
+                    open_visualization: product_metrics_by_day
+                  - click_on: m2
+                    open_visualization: product_metrics_by_day
+                  - click_on: m1
+                    open_visualization: daily_profile_gross_profit
+                  - click_on: m2
+                    open_visualization: daily_profile_gross_profit
+                ignored_drill_downs:
+                  - template: default
+                    on: attribute/date.week
+                  - hierarchy: 72a9b29c-d982-4a9d-b226-ebcd060801dc
+                    on: attribute/date.week
+                  - hierarchy: c26bc638-4c0e-4729-90ee-142530f882d1
+                    on: attribute/date.week
       - container: kpi_products_3
         columns: 3
         layout_direction: column
@@ -104,11 +155,14 @@ sections:
           - widgets:
               - id: kpi_products_3_value
                 visualization: kpi_products_sold
-                title: Products Sold
+                title: Units Sold
                 description: false
                 columns: 3
                 rows: 8
                 date: date
+                interactions:
+                  - click_on: 759c22e84d114c55aa40707b16d79d1d
+                    open_visualization: top_sold_products
               - id: kpi_products_3_trend
                 visualization: spark_products_sold
                 title: false
@@ -116,6 +170,18 @@ sections:
                 columns: 3
                 rows: 5
                 date: date
+                interactions:
+                  - click_on: m1
+                    open_visualization: product_metrics_by_day
+                  - click_on: m1
+                    open_visualization: daily_profile_products_sold
+                ignored_drill_downs:
+                  - template: default
+                    on: attribute/date.week
+                  - hierarchy: 72a9b29c-d982-4a9d-b226-ebcd060801dc
+                    on: attribute/date.week
+                  - hierarchy: c26bc638-4c0e-4729-90ee-142530f882d1
+                    on: attribute/date.week
   - title: Sales, Customers & Profitability
     description: Provides a consolidated view of key sales, customer, and profitability metrics to track performance, identify trends, and support decision-making.
     widgets:
@@ -134,7 +200,7 @@ sections:
         zoom_data: true
       - id: widget_order_volume_over_time
         visualization: order_volume_over_time
-        title: Net Sales per Order vs All-Time Average
+        title: Average Order Value vs Period Average
         columns: 7
         rows: 20
         date: date
@@ -199,7 +265,7 @@ sections:
                 visualizations:
                   - id: widget_top_sold_products_tab
                     visualization: top_sold_products
-                    title: Top Sold Products
+                    title: Top N Sold Products
                     date: date
                   - id: widget_top_products_gross_profit_tab
                     visualization: top_products_by_gross_profit

@@ -99,7 +99,7 @@ tabs:
               - widgets:
                   - id: kpi_overview_1_value
                     visualization: orders_processed_headline
-                    title: Orders
+                    title: Net Orders
                     description: false
                     columns: 3
                     rows: 9
@@ -278,7 +278,7 @@ tabs:
                             date: date
                           - id: widget_customer_breakdown
                             visualization: customers_breakdown
-                            title: Customer Breakdown
+                            title: One-Time vs Repeat Customers
                             columns: 3
                             rows: 20
                             date: date
@@ -376,7 +376,7 @@ tabs:
                 widgets:
                   - id: widget_order_volume_category_rating
                     visualization: order_value_by_category_and_customer_rating
-                    title: Order Volume by Category and Rating
+                    title: Order Amount by Category and Rating
                     columns: 4
                     rows: 22
                     date: date
@@ -514,7 +514,7 @@ tabs:
               - widgets:
                   - id: kpi_us_tab_1_value
                     visualization: orders_processed_headline
-                    title: Orders
+                    title: Net Orders
                     description: false
                     columns: 3
                     rows: 8
@@ -656,7 +656,7 @@ tabs:
               - widgets:
                   - id: widget_us_order_volume_category
                     visualization: order_value_by_category_and_customer_rating
-                    title: Order Volume by Category and Rating
+                    title: Order Amount by Category and Rating
                     columns: 4
                     rows: 22
                     date: date
@@ -693,7 +693,7 @@ tabs:
                     date: date
                   - id: widget_us_order_volume_over_time
                     visualization: order_volume_over_time
-                    title: Net Sales per Order vs All-Time Average
+                    title: Average Order Value vs Period Average
                     columns: 8
                     rows: 22
                     date: date
@@ -803,7 +803,7 @@ tabs:
               - widgets:
                   - id: kpi_canada_tab_1_value
                     visualization: orders_processed_headline
-                    title: Orders
+                    title: Net Orders
                     description: false
                     columns: 3
                     rows: 8
@@ -947,7 +947,7 @@ tabs:
               - widgets:
                   - id: widget_canada_order_volume_category
                     visualization: order_value_by_category_and_customer_rating
-                    title: Order Volume by Category and Rating
+                    title: Order Amount by Category and Rating
                     columns: 4
                     rows: 22
                     date: date
@@ -984,7 +984,7 @@ tabs:
                     date: date
                   - id: widget_canada_order_volume_over_time
                     visualization: order_volume_over_time
-                    title: Net Sales per Order vs All-Time Average
+                    title: Average Order Value vs Period Average
                     columns: 8
                     rows: 22
                     date: date

@@ -30,7 +30,7 @@ To measure loyalty or retention, use Repeat Customer Rate (the share of active c
 
 ## Customer value metrics
 
-Active Customers counts customers with at least one order in the period. Average Sales per Customer is Net Sales divided by Active Customers. Orders per Customer is Net Orders divided by Active Customers. Customer Lifetime Value is Average Order Value times Orders per Customer for the selected period. Top 10 and Bottom 10 Customers rank customers by net sales. These KPIs sit on the Customers dashboard with weekly trends. Spending per customer means Average Sales per Customer.
+Active Customers counts customers with at least one order in the period. Average Sales per Customer is Net Sales divided by Active Customers. Orders per Customer is Net Orders divided by Active Customers. Customer Lifetime Value is Average Order Value times Orders per Customer for the selected period. Top 10 and Bottom 10 Customers rank customers by net sales. The Customers dashboard KPIs, with weekly trends, are Customers with Multiple Orders, Repeat Customer Rate, Average Sales per Customer and Orders per Customer. Spending per customer means Average Sales per Customer.
 
 ## Countries, states, cities and regions
 

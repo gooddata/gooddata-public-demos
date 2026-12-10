@@ -1,0 +1,61 @@
+# A visualization is a visual representation of a user's analytical view of the data.
+# You build visualizations from metrics, attributes, and optionally filters that are combined in a way to visualize a particular aspect of your data.
+# The visualizations are executed over and over as fresh data gets loaded.
+# Interpreting the content of a visualization is up to the user (the consumer of the visualization).
+# Read more about visualisations:
+# https://www.gooddata.com/developers/cloud-native/doc/cloud/create-visualizations/concepts/visualization/
+
+type: table
+id: product_metrics_by_day
+
+title: Product Metrics by Day
+description: Net Sales, Net Orders, Units Sold, Average Product Price, Gross Profit, Gross Margin, Return Rate (Units) for each day with the weekday and the total. Opens from a week on the KPI trends of the Products dashboard and shows the days of that week.
+
+query:
+  fields:
+    m_net_sales: metric/net_sales
+    m_net_orders: metric/net_orders
+    m_products_sold: metric/products_sold
+    m_average_product_price: metric/average_product_price
+    m_gross_profit: metric/gross_profit
+    m_gross_profit_margin: metric/gross_profit_margin
+    m_return_rate_units: metric/return_rate_units
+    a_day:
+      title: Day
+      using: label/date.day
+    a_weekday:
+      title: Weekday
+      using: label/date.dayOfWeek
+
+  sort_by:
+    - type: attribute_sort
+      by: a_day
+      direction: ASC
+
+metrics:
+  - m_net_sales
+  - m_net_orders
+  - m_products_sold
+  - m_average_product_price
+  - m_gross_profit
+  - m_gross_profit_margin
+  - m_return_rate_units
+
+view_by:
+  - field: a_day
+    totals:
+      - type: NAT
+        using: m_net_sales
+      - type: NAT
+        using: m_net_orders
+      - type: NAT
+        using: m_products_sold
+      - type: NAT
+        using: m_average_product_price
+      - type: NAT
+        using: m_gross_profit
+      - type: NAT
+        using: m_gross_profit_margin
+      - type: NAT
+        using: m_return_rate_units
+  - a_weekday

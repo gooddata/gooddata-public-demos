@@ -9,7 +9,7 @@ type: line_chart
 id: daily_profile_gross_profit
 
 title: "Gross Profit: Daily Profile for the Week"
-description: Gross Profit for each weekday, Monday to Sunday. Opens from a week on the Gross Profit trend on the Overview dashboard.
+description: Gross Profit for each weekday, Monday to Sunday. Opens from a week on the Gross Profit trend on the dashboards.
 
 query:
   fields:

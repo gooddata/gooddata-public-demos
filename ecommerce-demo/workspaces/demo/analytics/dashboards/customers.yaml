@@ -45,7 +45,7 @@ sections:
                 date: date
                 interactions:
                   - click_on: d5c013a351ca42318c1d9d81a81d32ff
-                    open_visualization: order_details
+                    open_visualization: customers_breakdown
               - id: kpi_customers_0_trend
                 visualization: spark_customers_with_multiple_orders
                 title: false
@@ -53,6 +53,18 @@ sections:
                 columns: 3
                 rows: 5
                 date: date
+                interactions:
+                  - click_on: m1
+                    open_visualization: customer_metrics_by_day
+                  - click_on: m2
+                    open_visualization: customer_metrics_by_day
+                ignored_drill_downs:
+                  - template: default
+                    on: attribute/date.week
+                  - hierarchy: 72a9b29c-d982-4a9d-b226-ebcd060801dc
+                    on: attribute/date.week
+                  - hierarchy: c26bc638-4c0e-4729-90ee-142530f882d1
+                    on: attribute/date.week
       - container: kpi_customers_1
         columns: 3
         layout_direction: column
@@ -60,19 +72,34 @@ sections:
         sections:
           - widgets:
               - id: kpi_customers_1_value
-                visualization: customer_lifetime_value_headline
-                title: Customer Lifetime Value
+                visualization: customer_retention_rate
+                title: Repeat Customer Rate
                 description: false
                 columns: 3
                 rows: 8
                 date: date
+                interactions:
+                  - click_on: 0b28ab87a0b947ba840501b2874dbde4
+                    open_visualization: customers_breakdown
               - id: kpi_customers_1_trend
-                visualization: spark_customer_lifetime_value_clv
+                visualization: spark_customer_retention_rate
                 title: false
                 description: false
                 columns: 3
                 rows: 5
                 date: date
+                interactions:
+                  - click_on: m1
+                    open_visualization: customer_metrics_by_day
+                  - click_on: m2
+                    open_visualization: customer_metrics_by_day
+                ignored_drill_downs:
+                  - template: default
+                    on: attribute/date.week
+                  - hierarchy: 72a9b29c-d982-4a9d-b226-ebcd060801dc
+                    on: attribute/date.week
+                  - hierarchy: c26bc638-4c0e-4729-90ee-142530f882d1
+                    on: attribute/date.week
       - container: kpi_customers_2
         columns: 3
         layout_direction: column
@@ -96,6 +123,22 @@ sections:
                 columns: 3
                 rows: 5
                 date: date
+                interactions:
+                  - click_on: m1
+                    open_visualization: customer_metrics_by_day
+                  - click_on: m2
+                    open_visualization: customer_metrics_by_day
+                  - click_on: m1
+                    open_visualization: daily_profile_arpu
+                  - click_on: m2
+                    open_visualization: daily_profile_arpu
+                ignored_drill_downs:
+                  - template: default
+                    on: attribute/date.week
+                  - hierarchy: 72a9b29c-d982-4a9d-b226-ebcd060801dc
+                    on: attribute/date.week
+                  - hierarchy: c26bc638-4c0e-4729-90ee-142530f882d1
+                    on: attribute/date.week
       - container: kpi_customers_3
         columns: 3
         layout_direction: column
@@ -109,6 +152,9 @@ sections:
                 columns: 3
                 rows: 8
                 date: date
+                interactions:
+                  - click_on: 1df9a9af3c734b5da9f719b62d1b06c3
+                    open_visualization: customer_orders_and_sales_details
               - id: kpi_customers_3_trend
                 visualization: spark_orders_per_customer
                 title: false
@@ -116,6 +162,22 @@ sections:
                 columns: 3
                 rows: 5
                 date: date
+                interactions:
+                  - click_on: m1
+                    open_visualization: customer_metrics_by_day
+                  - click_on: m2
+                    open_visualization: customer_metrics_by_day
+                  - click_on: m1
+                    open_visualization: daily_profile_orders_per_customer
+                  - click_on: m2
+                    open_visualization: daily_profile_orders_per_customer
+                ignored_drill_downs:
+                  - template: default
+                    on: attribute/date.week
+                  - hierarchy: 72a9b29c-d982-4a9d-b226-ebcd060801dc
+                    on: attribute/date.week
+                  - hierarchy: c26bc638-4c0e-4729-90ee-142530f882d1
+                    on: attribute/date.week
   - title: Customer Breakdown
     description: Visualize where customers are located and how their orders and product preferences vary by region.
     widgets:
@@ -219,7 +281,7 @@ sections:
                     date: date
                   - id: widget_top_10_details_tab
                     visualization: top_10_customers_by_revenue_details
-                    title: Top 10 Customers by Sales (Details)
+                    title: Top 10 Customers by Net Sales (Details)
                     date: date
                 columns: 6
                 rows: 22
@@ -227,7 +289,7 @@ sections:
                 visualizations:
                   - id: widget_bottom_10_details_tab
                     visualization: bottom_10_customers_by_revenue_details
-                    title: Bottom 10 Customers by Sales (Details)
+                    title: Bottom 10 Customers by Net Sales (Details)
                     date: date
                   - id: widget_bottom_10_revenue_tab
                     visualization: bottom_10_customers_by_revenue

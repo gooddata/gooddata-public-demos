@@ -9,7 +9,7 @@ type: line_chart
 id: daily_profile_arpu
 
 title: "Average Sales per Customer: Daily Profile for the Week"
-description: Average Sales per Customer for each weekday, Monday to Sunday. Opens from a week on the Average Sales per Customer trend on the Overview dashboard.
+description: Average Sales per Customer for each weekday, Monday to Sunday. Opens from a week on the Average Sales per Customer trend on the dashboards.
 
 query:
   fields:
