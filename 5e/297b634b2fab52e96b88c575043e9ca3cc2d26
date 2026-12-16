@@ -1,0 +1,19 @@
+ecommerce-demo/README.md
+  s_e4ff97e1ba3470::t_f4bd9f39adaa8e 21-22,46,53,72
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5e297b634b2fab52e96b88c575043e9ca3cc2d26",
+  "prompts": {},
+  "sessions": {
+    "s_e4ff97e1ba3470": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "27b85418-6546-4687-99c6-812ea3d750b0",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "xMort <petr.dolejsi@gooddata.com>"
+    }
+  }
+}
